@@ -12,11 +12,11 @@ TagManager:
   - 
   - Water
   - UI
-  - Ground
-  - 
-  - 
-  - 
-  - 
+  - 'Background '
+  - 'Tilemap_BG '
+  - 'Ground '
+  - 'Player '
+  - 'Foreground '
   - 
   - 
   - 
@@ -41,6 +41,21 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2369196641
+    locked: 0
+  - name: Tilemap_BG
+    uniqueID: 375930871
+    locked: 0
+  - name: Ground
+    uniqueID: 2114789387
+    locked: 0
+  - name: Player
+    uniqueID: 3788056757
+    locked: 0
+  - name: Foreground
+    uniqueID: 4290009219
     locked: 0
   m_RenderingLayers:
   - Default
