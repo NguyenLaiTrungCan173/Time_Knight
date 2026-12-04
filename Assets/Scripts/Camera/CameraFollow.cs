@@ -27,22 +27,30 @@ public class CameraFollow : MonoBehaviour
 
     private Vector3 velocity = Vector3.zero;
     private Vector3 desiredPosition;
+    private float fixedCameraY;
+    private PlayerController playerController;
 
     private void Awake()
     {
+        fixedCameraY = transform.position.y;
+
         // Auto-find player nếu không assign
         if (target == null)
         {
             var player = GameObject.FindWithTag("Player");
             if (player != null) target = player.transform;
         }
+
+        CachePlayerController();
     }
 
     private void LateUpdate()
     {
         if (target == null) return;
 
+        UpdateGroundHeight();
         Vector3 targetPos = target.position + offset;
+        targetPos.y = fixedCameraY;
 
         // Deadzone check
         if (useDeadzone)
@@ -75,9 +83,38 @@ public class CameraFollow : MonoBehaviour
     public void SnapToTarget()
     {
         if (target == null) return;
-        transform.position = target.position + offset;
+        UpdateGroundHeight();
+        Vector3 targetPosition = target.position + offset;
+        targetPosition.y = fixedCameraY;
+        if (useBounds)
+        {
+            targetPosition.x = Mathf.Clamp(targetPosition.x, minX, maxX);
+            targetPosition.y = Mathf.Clamp(targetPosition.y, minY, maxY);
+        }
+        transform.position = targetPosition;
         velocity = Vector3.zero;
     }
 
-    public void SetTarget(Transform newTarget) => target = newTarget;
+    public void SetTarget(Transform newTarget)
+    {
+        target = newTarget;
+        CachePlayerController();
+    }
+
+    private void CachePlayerController()
+    {
+        playerController = target != null ? target.GetComponent<PlayerController>() : null;
+        if (playerController == null && target != null)
+            playerController = target.GetComponentInParent<PlayerController>();
+    }
+
+    private void UpdateGroundHeight()
+    {
+        // Keep the last floor height while airborne; update it only while grounded.
+        if (playerController != null && playerController.IsGrounded)
+            fixedCameraY = target.position.y + offset.y;
+
+        if (useBounds)
+            fixedCameraY = Mathf.Clamp(fixedCameraY, minY, maxY);
+    }
 }

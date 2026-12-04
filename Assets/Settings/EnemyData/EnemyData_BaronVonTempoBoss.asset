@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: "\u0110\u1EE9c \xF4ng qu\xFD t\u1ED9c"
   enemyType: 2
-  maxHealth: 3200
+  maxHealth: 2000
   attackDamage: 2
   moveSpeed: 2.8
   chaseSpeed: 4.2

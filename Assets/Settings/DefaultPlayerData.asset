@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: DefaultPlayerData
   m_EditorClassIdentifier: Assembly-CSharp::PlayerData
   moveSpeed: 7
-  jumpForce: 12
+  jumpForce: 10
   maxHealth: 6
-  attackDamage: 50
+  attackDamage: 300
   attackCooldown: 0.5
   attackRange: 1.5
   attackAngle: 60
