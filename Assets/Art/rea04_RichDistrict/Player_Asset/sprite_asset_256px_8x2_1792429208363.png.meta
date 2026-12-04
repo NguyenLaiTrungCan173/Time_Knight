@@ -1,0 +1,575 @@
+fileFormatVersion: 2
+guid: 88e951f6dfd825f4b91f90d0a986199a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4061839801549371075
+    second: sprite_asset_256px_8x2_1792429208363_0
+  - first:
+      213: -7541442649460385776
+    second: sprite_asset_256px_8x2_1792429208363_1
+  - first:
+      213: 5553376331502422863
+    second: sprite_asset_256px_8x2_1792429208363_2
+  - first:
+      213: 6802471574317322248
+    second: sprite_asset_256px_8x2_1792429208363_3
+  - first:
+      213: 7688739705103747762
+    second: sprite_asset_256px_8x2_1792429208363_4
+  - first:
+      213: -8010725230181410306
+    second: sprite_asset_256px_8x2_1792429208363_5
+  - first:
+      213: -3450203976922874156
+    second: sprite_asset_256px_8x2_1792429208363_6
+  - first:
+      213: -785333386785929860
+    second: sprite_asset_256px_8x2_1792429208363_7
+  - first:
+      213: 6520553129936142880
+    second: sprite_asset_256px_8x2_1792429208363_8
+  - first:
+      213: -8010120862792799288
+    second: sprite_asset_256px_8x2_1792429208363_9
+  - first:
+      213: -8428513117381097605
+    second: player_hurt_death_0
+  - first:
+      213: -1080307345106426851
+    second: player_hurt_death_1
+  - first:
+      213: -3091900094569977869
+    second: player_hurt_death_2
+  - first:
+      213: -3459072431202760413
+    second: player_hurt_death_3
+  - first:
+      213: 6273756412610940513
+    second: player_hurt_death_4
+  - first:
+      213: -2420333355333137315
+    second: player_hurt_death_5
+  - first:
+      213: 6872018858602821529
+    second: player_hurt_death_6
+  - first:
+      213: -4100518662637072722
+    second: player_hurt_death_7
+  - first:
+      213: 1517220903466872359
+    second: player_hurt_death_8
+  - first:
+      213: -577270584670357231
+    second: player_hurt_death_9
+  - first:
+      213: 4481549070860650025
+    second: player_hurt_death_10
+  - first:
+      213: 7777909222998314103
+    second: player_hurt_death_11
+  - first:
+      213: -3846139219470000431
+    second: player_hurt_death_12
+  - first:
+      213: 7855177473775051246
+    second: player_hurt_death_13
+  - first:
+      213: -7840718624015044946
+    second: player_hurt_death_14
+  - first:
+      213: -4623914242807450032
+    second: player_hurt_death_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: player_hurt_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7787c5d9f7e70b80800000000000000
+      internalID: -8428513117381097605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14afae713af101f0800000000000000
+      internalID: -1080307345106426851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7e82ede3d5715d0800000000000000
+      internalID: -3091900094569977869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32900d563f7eeffc0800000000000000
+      internalID: -3459072431202760413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e010da73cd01750800000000000000
+      internalID: 6273756412610940513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cc65503af396ed0800000000000000
+      internalID: -2420333355333137315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9977ecc0eb05e5f50800000000000000
+      internalID: 6872018858602821529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae48a670080817c0800000000000000
+      internalID: -4100518662637072722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ea0f48f504e0510800000000000000
+      internalID: 1517220903466872359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119f075367f1df7f0800000000000000
+      internalID: -577270584670357231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926812cb229a13e30800000000000000
+      internalID: 4481549070860650025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c8c0caa3fa0fb60800000000000000
+      internalID: 7777909222998314103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dedac2f1c4cf9ac0800000000000000
+      internalID: -3846139219470000431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1230c3b42330d60800000000000000
+      internalID: 7855177473775051246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae2bcf04fb203390800000000000000
+      internalID: -7840718624015044946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_hurt_death_15
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056b795ae7e84dfb0800000000000000
+      internalID: -4623914242807450032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      player_hurt_death_0: -8428513117381097605
+      player_hurt_death_1: -1080307345106426851
+      player_hurt_death_10: 4481549070860650025
+      player_hurt_death_11: 7777909222998314103
+      player_hurt_death_12: -3846139219470000431
+      player_hurt_death_13: 7855177473775051246
+      player_hurt_death_14: -7840718624015044946
+      player_hurt_death_15: -4623914242807450032
+      player_hurt_death_2: -3091900094569977869
+      player_hurt_death_3: -3459072431202760413
+      player_hurt_death_4: 6273756412610940513
+      player_hurt_death_5: -2420333355333137315
+      player_hurt_death_6: 6872018858602821529
+      player_hurt_death_7: -4100518662637072722
+      player_hurt_death_8: 1517220903466872359
+      player_hurt_death_9: -577270584670357231
+      sprite_asset_256px_8x2_1792429208363_0: 4061839801549371075
+      sprite_asset_256px_8x2_1792429208363_1: -7541442649460385776
+      sprite_asset_256px_8x2_1792429208363_2: 5553376331502422863
+      sprite_asset_256px_8x2_1792429208363_3: 6802471574317322248
+      sprite_asset_256px_8x2_1792429208363_4: 7688739705103747762
+      sprite_asset_256px_8x2_1792429208363_5: -8010725230181410306
+      sprite_asset_256px_8x2_1792429208363_6: -3450203976922874156
+      sprite_asset_256px_8x2_1792429208363_7: -785333386785929860
+      sprite_asset_256px_8x2_1792429208363_8: 6520553129936142880
+      sprite_asset_256px_8x2_1792429208363_9: -8010120862792799288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

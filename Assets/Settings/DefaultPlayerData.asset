@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03e2452008cd92148afd3b56d9a5a7f4, type: 3}
+  m_Name: DefaultPlayerData
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerData
+  moveSpeed: 7
+  jumpForce: 12
+  maxHealth: 6
+  attackDamage: 50
+  attackCooldown: 0.5
+  attackRange: 1.5
+  attackAngle: 60
+  knockbackForce: 5
+  knockbackDuration: 0.2
+  invincibilityDuration: 0.8
+  groundCheckRadius: 0.2
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64

@@ -1,0 +1,971 @@
+fileFormatVersion: 2
+guid: 9166a5add057e404b95278619f8c3481
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7188190330713158741
+    second: CrazedServant_Sheet_0
+  - first:
+      213: -4965369400076394796
+    second: CrazedServant_Sheet_1
+  - first:
+      213: -618622702589426958
+    second: CrazedServant_Sheet_2
+  - first:
+      213: -2836194452153750748
+    second: CrazedServant_Sheet_3
+  - first:
+      213: 7611991531006016387
+    second: CrazedServant_Sheet_4
+  - first:
+      213: -548540037688015510
+    second: CrazedServant_Sheet_5
+  - first:
+      213: 7852493632237372618
+    second: CrazedServant_Sheet_6
+  - first:
+      213: 4848520688956568681
+    second: CrazedServant_Sheet_7
+  - first:
+      213: -5649498431891226059
+    second: CrazedServant_Sheet_8
+  - first:
+      213: 7855926032282065288
+    second: CrazedServant_Sheet_9
+  - first:
+      213: -8905706408768185956
+    second: CrazedServant_Sheet_10
+  - first:
+      213: -3526890850970431163
+    second: CrazedServant_Sheet_11
+  - first:
+      213: -1258941890986352820
+    second: CrazedServant_Sheet_12
+  - first:
+      213: -3889994402519061727
+    second: CrazedServant_Sheet_13
+  - first:
+      213: 2821463778843297405
+    second: CrazedServant_Sheet_14
+  - first:
+      213: 7260444821019890171
+    second: CrazedServant_Sheet_15
+  - first:
+      213: -5702590477002545281
+    second: CrazedServant_Sheet_16
+  - first:
+      213: -1574153508803475765
+    second: CrazedServant_Sheet_17
+  - first:
+      213: -6953551826906710376
+    second: CrazedServant_Sheet_18
+  - first:
+      213: -4023548093403813158
+    second: CrazedServant_Sheet_19
+  - first:
+      213: 2081919803204269803
+    second: CrazedServant_Sheet_20
+  - first:
+      213: -2266973926907399891
+    second: CrazedServant_Sheet_21
+  - first:
+      213: -8659097425698581830
+    second: CrazedServant_Sheet_22
+  - first:
+      213: 8364129267421794244
+    second: CrazedServant_Sheet_23
+  - first:
+      213: -7357217318919567546
+    second: CrazedServant_Sheet_24
+  - first:
+      213: 6389943104312757958
+    second: CrazedServant_Sheet_25
+  - first:
+      213: -1360096298064894306
+    second: CrazedServant_Sheet_26
+  - first:
+      213: -1221090091701960802
+    second: CrazedServant_Sheet_27
+  - first:
+      213: -8093295344570591557
+    second: CrazedServant_Sheet_28
+  - first:
+      213: -7387075904658771316
+    second: CrazedServant_Sheet_29
+  - first:
+      213: 877853023515590775
+    second: CrazedServant_Sheet_30
+  - first:
+      213: -1839853026719950240
+    second: CrazedServant_Sheet_31
+  - first:
+      213: -4986677321265543078
+    second: CrazedServant_Sheet_32
+  - first:
+      213: 3238287794029107287
+    second: CrazedServant_Sheet_33
+  - first:
+      213: 9078627246951635440
+    second: CrazedServant_Sheet_34
+  - first:
+      213: 508799820632439763
+    second: CrazedServant_Sheet_35
+  - first:
+      213: -4628023510994842820
+    second: CrazedServant_Sheet_36
+  - first:
+      213: 1918149386398739247
+    second: CrazedServant_Sheet_37
+  - first:
+      213: 3955049862899105161
+    second: CrazedServant_Sheet_38
+  - first:
+      213: -6899842106861052754
+    second: CrazedServant_Sheet_39
+  - first:
+      213: 8696290641710134011
+    second: CrazedServant_Sheet_40
+  - first:
+      213: -3630333455707124621
+    second: CrazedServant_Sheet_41
+  - first:
+      213: -930245197272019958
+    second: CrazedServant_Sheet_42
+  - first:
+      213: 260883556150643524
+    second: CrazedServant_Sheet_43
+  - first:
+      213: 7629526371367638939
+    second: CrazedServant_Sheet_44
+  - first:
+      213: 7693475015091032959
+    second: CrazedServant_Sheet_45
+  - first:
+      213: 6754022945696633360
+    second: CrazedServant_Sheet_46
+  - first:
+      213: 6970093853453370773
+    second: CrazedServant_Sheet_47
+  - first:
+      213: 5393765285565255937
+    second: CrazedServant_Sheet_48
+  - first:
+      213: 6506670928460114943
+    second: CrazedServant_Sheet_49
+  - first:
+      213: 4870729636682806340
+    second: CrazedServant_Sheet_50
+  - first:
+      213: 7707036989621018404
+    second: CrazedServant_Sheet_51
+  - first:
+      213: -1448622453957862650
+    second: CrazedServant_Sheet_52
+  - first:
+      213: 2536879694571342129
+    second: CrazedServant_Sheet_53
+  - first:
+      213: -8579561079532672308
+    second: CrazedServant_Sheet_54
+  - first:
+      213: -6557378662950712055
+    second: CrazedServant_Sheet_55
+  - first:
+      213: 2492660600327642419
+    second: CrazedServant_Sheet_56
+  - first:
+      213: -3910080916641705887
+    second: CrazedServant_Sheet_57
+  - first:
+      213: -3946900870625511739
+    second: CrazedServant_Sheet_58
+  - first:
+      213: 9198657649285426763
+    second: CrazedServant_Sheet_59
+  - first:
+      213: -3099042174870850111
+    second: CrazedServant_Sheet_60
+  - first:
+      213: 3512561433721255951
+    second: CrazedServant_Sheet_61
+  - first:
+      213: 1500196750567642277
+    second: CrazedServant_Sheet_62
+  - first:
+      213: 3463660988943138865
+    second: CrazedServant_Sheet_63
+  - first:
+      213: -8360836965405266794
+    second: CrazedServant_Sheet_64
+  - first:
+      213: -6734199741590692119
+    second: CrazedServant_Sheet_65
+  - first:
+      213: 168058411418449151
+    second: CrazedServant_Sheet_66
+  - first:
+      213: -6585223934467203972
+    second: CrazedServant_Sheet_67
+  - first:
+      213: -8416194221234368967
+    second: CrazedServant_Sheet_68
+  - first:
+      213: 8130958992782031765
+    second: CrazedServant_Sheet_69
+  - first:
+      213: 8168570141100960640
+    second: CrazedServant_Sheet_70
+  - first:
+      213: 5168425606915930666
+    second: CrazedServant_Sheet_71
+  - first:
+      213: -690259900077276683
+    second: CrazedServant_Sheet_72
+  - first:
+      213: -4965139007945288575
+    second: CrazedServant_Sheet_73
+  - first:
+      213: -4528962075188936625
+    second: CrazedServant_Sheet_74
+  - first:
+      213: -5078331567647364035
+    second: CrazedServant_Sheet_75
+  - first:
+      213: 5580850711505661396
+    second: CrazedServant_Sheet_76
+  - first:
+      213: 2929775430708290172
+    second: CrazedServant_Sheet_77
+  - first:
+      213: 752097523008773843
+    second: CrazedServant_Sheet_78
+  - first:
+      213: -2992651415275940503
+    second: CrazedServant_Sheet_79
+  - first:
+      213: 1928157314262101780
+    second: CrazedServant_Sheet_80
+  - first:
+      213: 4651252559065389640
+    second: CrazedServant_Sheet_81
+  - first:
+      213: -7054959879045271459
+    second: CrazedServant_Sheet_82
+  - first:
+      213: 7449990857935496463
+    second: CrazedServant_Sheet_83
+  - first:
+      213: 2733191498954404538
+    second: CrazedServant_Sheet_84
+  - first:
+      213: -4235963714981200523
+    second: CrazedServant_Sheet_85
+  - first:
+      213: -5294969145620484033
+    second: CrazedServant_Sheet_86
+  - first:
+      213: 7794344736400746438
+    second: CrazedServant_Sheet_87
+  - first:
+      213: 6866001266558619119
+    second: CrazedServant_Sheet_88
+  - first:
+      213: 5184209846682734711
+    second: CrazedServant_Sheet_89
+  - first:
+      213: -5476519023546647352
+    second: CrazedServant_Sheet_90
+  - first:
+      213: 3233576639301322069
+    second: CrazedServant_Sheet_91
+  - first:
+      213: -7842631372930073127
+    second: CrazedServant_Sheet_92
+  - first:
+      213: -1692783326003531984
+    second: CrazedServant_Sheet_93
+  - first:
+      213: -7475046742682436596
+    second: CrazedServant_Sheet_94
+  - first:
+      213: 2035447987203748832
+    second: CrazedServant_Sheet_95
+  - first:
+      213: 8793639957104055765
+    second: idle_0
+  - first:
+      213: -8296385383580801948
+    second: walk_0
+  - first:
+      213: 3218353051568008401
+    second: walk_1
+  - first:
+      213: 6971375644381031630
+    second: walk_2
+  - first:
+      213: 827538889749247048
+    second: attack_0
+  - first:
+      213: -5010287565412364656
+    second: attack_1
+  - first:
+      213: -5463148037355797382
+    second: attack_2
+  - first:
+      213: -5182820943178688908
+    second: attack_3
+  - first:
+      213: 7402079830906333199
+    second: attack_4
+  - first:
+      213: 1372099006290288469
+    second: attack_5
+  - first:
+      213: -5569035362507985257
+    second: attack_6
+  - first:
+      213: -5789285544991574940
+    second: attack_7
+  - first:
+      213: -3582916166963785052
+    second: hurt_0
+  - first:
+      213: 3604192591476135790
+    second: dead_0
+  - first:
+      213: -2991312472683628695
+    second: dead_1
+  - first:
+      213: 4404202361452085733
+    second: dead_2
+  - first:
+      213: -2479182351684794062
+    second: dead_3
+  - first:
+      213: -2436804021803932963
+    second: dead_4
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 95
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d55ed543f8490a70800000000000000
+      internalID: 8793639957104055765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4646ce323715ddc80800000000000000
+      internalID: -8296385383580801948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_1
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc61808c03e9ac20800000000000000
+      internalID: 3218353051568008401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_2
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc242f663d4fb060800000000000000
+      internalID: 6971375644381031630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_0
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84433595c320c7b00800000000000000
+      internalID: 827538889749247048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_1
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 480
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e0a014102e77ab0800000000000000
+      internalID: -5010287565412364656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7409061ecffe24b0800000000000000
+      internalID: -5463148037355797382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_3
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476116bdfcbe218b0800000000000000
+      internalID: -5182820943178688908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_4
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f086148636879b660800000000000000
+      internalID: 7402079830906333199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_5
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f599ac6ccaa0310800000000000000
+      internalID: 1372099006290288469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_6
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e6f1408dfc6b2b0800000000000000
+      internalID: -5569035362507985257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_7
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 240
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4643973487358afa0800000000000000
+      internalID: -5789285544991574940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a29e10babce64ec0800000000000000
+      internalID: -3582916166963785052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67970de01aa40230800000000000000
+      internalID: 3604192591476135790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_1
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9673f7d9729bc76d0800000000000000
+      internalID: -2991312472683628695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_2
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1c94996bede1d30800000000000000
+      internalID: 4404202361452085733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_3
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239096259cc289dd0800000000000000
+      internalID: -2479182351684794062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_4
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 280
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2222527abbe2ed0800000000000000
+      internalID: -2436804021803932963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CrazedServant_Sheet_0: 7188190330713158741
+      CrazedServant_Sheet_1: -4965369400076394796
+      CrazedServant_Sheet_10: -8905706408768185956
+      CrazedServant_Sheet_11: -3526890850970431163
+      CrazedServant_Sheet_12: -1258941890986352820
+      CrazedServant_Sheet_13: -3889994402519061727
+      CrazedServant_Sheet_14: 2821463778843297405
+      CrazedServant_Sheet_15: 7260444821019890171
+      CrazedServant_Sheet_16: -5702590477002545281
+      CrazedServant_Sheet_17: -1574153508803475765
+      CrazedServant_Sheet_18: -6953551826906710376
+      CrazedServant_Sheet_19: -4023548093403813158
+      CrazedServant_Sheet_2: -618622702589426958
+      CrazedServant_Sheet_20: 2081919803204269803
+      CrazedServant_Sheet_21: -2266973926907399891
+      CrazedServant_Sheet_22: -8659097425698581830
+      CrazedServant_Sheet_23: 8364129267421794244
+      CrazedServant_Sheet_24: -7357217318919567546
+      CrazedServant_Sheet_25: 6389943104312757958
+      CrazedServant_Sheet_26: -1360096298064894306
+      CrazedServant_Sheet_27: -1221090091701960802
+      CrazedServant_Sheet_28: -8093295344570591557
+      CrazedServant_Sheet_29: -7387075904658771316
+      CrazedServant_Sheet_3: -2836194452153750748
+      CrazedServant_Sheet_30: 877853023515590775
+      CrazedServant_Sheet_31: -1839853026719950240
+      CrazedServant_Sheet_32: -4986677321265543078
+      CrazedServant_Sheet_33: 3238287794029107287
+      CrazedServant_Sheet_34: 9078627246951635440
+      CrazedServant_Sheet_35: 508799820632439763
+      CrazedServant_Sheet_36: -4628023510994842820
+      CrazedServant_Sheet_37: 1918149386398739247
+      CrazedServant_Sheet_38: 3955049862899105161
+      CrazedServant_Sheet_39: -6899842106861052754
+      CrazedServant_Sheet_4: 7611991531006016387
+      CrazedServant_Sheet_40: 8696290641710134011
+      CrazedServant_Sheet_41: -3630333455707124621
+      CrazedServant_Sheet_42: -930245197272019958
+      CrazedServant_Sheet_43: 260883556150643524
+      CrazedServant_Sheet_44: 7629526371367638939
+      CrazedServant_Sheet_45: 7693475015091032959
+      CrazedServant_Sheet_46: 6754022945696633360
+      CrazedServant_Sheet_47: 6970093853453370773
+      CrazedServant_Sheet_48: 5393765285565255937
+      CrazedServant_Sheet_49: 6506670928460114943
+      CrazedServant_Sheet_5: -548540037688015510
+      CrazedServant_Sheet_50: 4870729636682806340
+      CrazedServant_Sheet_51: 7707036989621018404
+      CrazedServant_Sheet_52: -1448622453957862650
+      CrazedServant_Sheet_53: 2536879694571342129
+      CrazedServant_Sheet_54: -8579561079532672308
+      CrazedServant_Sheet_55: -6557378662950712055
+      CrazedServant_Sheet_56: 2492660600327642419
+      CrazedServant_Sheet_57: -3910080916641705887
+      CrazedServant_Sheet_58: -3946900870625511739
+      CrazedServant_Sheet_59: 9198657649285426763
+      CrazedServant_Sheet_6: 7852493632237372618
+      CrazedServant_Sheet_60: -3099042174870850111
+      CrazedServant_Sheet_61: 3512561433721255951
+      CrazedServant_Sheet_62: 1500196750567642277
+      CrazedServant_Sheet_63: 3463660988943138865
+      CrazedServant_Sheet_64: -8360836965405266794
+      CrazedServant_Sheet_65: -6734199741590692119
+      CrazedServant_Sheet_66: 168058411418449151
+      CrazedServant_Sheet_67: -6585223934467203972
+      CrazedServant_Sheet_68: -8416194221234368967
+      CrazedServant_Sheet_69: 8130958992782031765
+      CrazedServant_Sheet_7: 4848520688956568681
+      CrazedServant_Sheet_70: 8168570141100960640
+      CrazedServant_Sheet_71: 5168425606915930666
+      CrazedServant_Sheet_72: -690259900077276683
+      CrazedServant_Sheet_73: -4965139007945288575
+      CrazedServant_Sheet_74: -4528962075188936625
+      CrazedServant_Sheet_75: -5078331567647364035
+      CrazedServant_Sheet_76: 5580850711505661396
+      CrazedServant_Sheet_77: 2929775430708290172
+      CrazedServant_Sheet_78: 752097523008773843
+      CrazedServant_Sheet_79: -2992651415275940503
+      CrazedServant_Sheet_8: -5649498431891226059
+      CrazedServant_Sheet_80: 1928157314262101780
+      CrazedServant_Sheet_81: 4651252559065389640
+      CrazedServant_Sheet_82: -7054959879045271459
+      CrazedServant_Sheet_83: 7449990857935496463
+      CrazedServant_Sheet_84: 2733191498954404538
+      CrazedServant_Sheet_85: -4235963714981200523
+      CrazedServant_Sheet_86: -5294969145620484033
+      CrazedServant_Sheet_87: 7794344736400746438
+      CrazedServant_Sheet_88: 6866001266558619119
+      CrazedServant_Sheet_89: 5184209846682734711
+      CrazedServant_Sheet_9: 7855926032282065288
+      CrazedServant_Sheet_90: -5476519023546647352
+      CrazedServant_Sheet_91: 3233576639301322069
+      CrazedServant_Sheet_92: -7842631372930073127
+      CrazedServant_Sheet_93: -1692783326003531984
+      CrazedServant_Sheet_94: -7475046742682436596
+      CrazedServant_Sheet_95: 2035447987203748832
+      attack_0: 827538889749247048
+      attack_1: -5010287565412364656
+      attack_2: -5463148037355797382
+      attack_3: -5182820943178688908
+      attack_4: 7402079830906333199
+      attack_5: 1372099006290288469
+      attack_6: -5569035362507985257
+      attack_7: -5789285544991574940
+      dead_0: 3604192591476135790
+      dead_1: -2991312472683628695
+      dead_2: 4404202361452085733
+      dead_3: -2479182351684794062
+      dead_4: -2436804021803932963
+      hurt_0: -3582916166963785052
+      idle_0: 8793639957104055765
+      walk_0: -8296385383580801948
+      walk_1: 3218353051568008401
+      walk_2: 6971375644381031630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

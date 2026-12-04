@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: ff39e95ad2ca9a849a25c134990525a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1099474949257086128
+    second: Noble2_Sheet_0
+  - first:
+      213: 4729298194179756696
+    second: Noble2_Sheet_1
+  - first:
+      213: -2088983940971920017
+    second: Noble2_Sheet_2
+  - first:
+      213: -1098641435022537406
+    second: Noble2_Sheet_3
+  - first:
+      213: 8711713441741652982
+    second: Noble2_Sheet_4
+  - first:
+      213: 6472634411985843506
+    second: Noble2_Sheet_5
+  - first:
+      213: 6123151447941410270
+    second: Noble2_Sheet_6
+  - first:
+      213: 1301384650350133694
+    second: Noble2_Sheet_7
+  - first:
+      213: 7976078626842037930
+    second: Noble2_Sheet_8
+  - first:
+      213: -3127727702849842535
+    second: Noble2_Sheet_9
+  - first:
+      213: 8980600034474414974
+    second: Noble2_Sheet_10
+  - first:
+      213: -471977739790110810
+    second: Noble2_Sheet_11
+  - first:
+      213: 6488259919857649699
+    second: Noble2_Sheet_12
+  - first:
+      213: 5013180255950804521
+    second: Noble2_Sheet_13
+  - first:
+      213: -4151604293691938227
+    second: Noble2_Sheet_14
+  - first:
+      213: 2554834968608514218
+    second: Noble2_Sheet_15
+  - first:
+      213: -2034953374145405184
+    second: Noble2_Sheet_16
+  - first:
+      213: -4576686576839607456
+    second: Noble2_Sheet_17
+  - first:
+      213: 1611133610346960413
+    second: Noble2_Sheet_18
+  - first:
+      213: -392402728705859128
+    second: Noble2_Sheet_19
+  - first:
+      213: -4450067344478855742
+    second: Noble2_Sheet_20
+  - first:
+      213: -4671805516605624702
+    second: Noble2_Sheet_21
+  - first:
+      213: 512415181303291117
+    second: Noble2_Sheet_22
+  - first:
+      213: 626532350290055279
+    second: Noble2_Sheet_23
+  - first:
+      213: 7659261916829415844
+    second: Noble2_Sheet_24
+  - first:
+      213: 4732912287788118744
+    second: Noble2_Sheet_25
+  - first:
+      213: 8104899479751629219
+    second: Noble2_Sheet_26
+  - first:
+      213: -3618116950576143644
+    second: Noble2_Sheet_27
+  - first:
+      213: 8712365356414242834
+    second: Noble2_Sheet_28
+  - first:
+      213: -5912260652794285891
+    second: Noble2_Sheet_29
+  - first:
+      213: 3010334364164264352
+    second: Noble2_Sheet_30
+  - first:
+      213: -8558190063909037966
+    second: Noble2_Sheet_31
+  - first:
+      213: -4161328565327831545
+    second: Noble2_Sheet_32
+  - first:
+      213: 188961148149697386
+    second: Noble2_Sheet_33
+  - first:
+      213: -5654897406943234671
+    second: Noble2_Sheet_34
+  - first:
+      213: -4717439142158631770
+    second: Noble2_Sheet_35
+  - first:
+      213: 6345429604605130606
+    second: Noble2_Sheet_36
+  - first:
+      213: -5508402974597609385
+    second: Noble2_Sheet_37
+  - first:
+      213: -8638446578058584290
+    second: Noble2_Sheet_38
+  - first:
+      213: 5194143669943548152
+    second: Noble2_Sheet_39
+  - first:
+      213: -8814856855413687124
+    second: Noble2_Sheet_40
+  - first:
+      213: 3003694327384764491
+    second: Noble2_Sheet_41
+  - first:
+      213: 689156962402581075
+    second: Noble2_Sheet_42
+  - first:
+      213: -5392265056295563377
+    second: Noble2_Sheet_43
+  - first:
+      213: -9057654713046047459
+    second: Noble2_Sheet_44
+  - first:
+      213: 3956056405940554051
+    second: Noble2_Sheet_45
+  - first:
+      213: -3916454357348034182
+    second: Noble2_Sheet_46
+  - first:
+      213: 718781264958547053
+    second: Noble2_Sheet_47
+  - first:
+      213: -4724483323589068272
+    second: Noble2_Sheet_48
+  - first:
+      213: -2947557321699304987
+    second: Noble2_Sheet_49
+  - first:
+      213: -8368428570037511724
+    second: Noble2_Sheet_50
+  - first:
+      213: -1137031291349239556
+    second: Noble2_Sheet_51
+  - first:
+      213: 3036854256754277803
+    second: Noble2_Sheet_52
+  - first:
+      213: -6629074623514486404
+    second: Noble2_Sheet_53
+  - first:
+      213: 8346538256732639921
+    second: Noble2_Sheet_54
+  - first:
+      213: -8132252731489397577
+    second: Noble2_Sheet_55
+  - first:
+      213: -7872450415832965248
+    second: Noble2_Sheet_56
+  - first:
+      213: 2793153906124802336
+    second: Noble2_Sheet_57
+  - first:
+      213: 1979626334891100551
+    second: Noble2_Sheet_58
+  - first:
+      213: 3114974380435526224
+    second: Noble2_Sheet_59
+  - first:
+      213: 903968385960494791
+    second: Noble2_Sheet_60
+  - first:
+      213: -864811395470600927
+    second: Noble2_Sheet_61
+  - first:
+      213: 6291521768345097189
+    second: Noble2_Sheet_62
+  - first:
+      213: 1025685333160060452
+    second: Noble2_Sheet_63
+  - first:
+      213: -3281161109754879824
+    second: Noble2_Sheet_64
+  - first:
+      213: -4327746464977272659
+    second: Noble2_Sheet_65
+  - first:
+      213: 5470750657333743372
+    second: Noble2_Sheet_66
+  - first:
+      213: 4999548075258566925
+    second: Noble2_Sheet_67
+  - first:
+      213: -466182484073048874
+    second: Noble2_Sheet_68
+  - first:
+      213: 1366591759449173518
+    second: Noble2_Sheet_69
+  - first:
+      213: -616207966785156616
+    second: Noble2_Sheet_70
+  - first:
+      213: -6649772306102885492
+    second: Noble2_Sheet_71
+  - first:
+      213: -633070594807519460
+    second: Noble2_Sheet_72
+  - first:
+      213: 2061794528870976443
+    second: Noble2_Sheet_73
+  - first:
+      213: 4109546732610708870
+    second: Noble2_Sheet_74
+  - first:
+      213: -7632359362829121094
+    second: Noble2_Sheet_75
+  - first:
+      213: 7722453348768094211
+    second: Noble2_Sheet_76
+  - first:
+      213: 531539581772271473
+    second: Noble2_Sheet_77
+  - first:
+      213: 3896980962604678054
+    second: Noble2_Sheet_78
+  - first:
+      213: -4713561977995056233
+    second: Noble2_Sheet_79
+  - first:
+      213: -456121424641719288
+    second: Noble2_Sheet_80
+  - first:
+      213: -5771983378171025133
+    second: Noble2_Sheet_81
+  - first:
+      213: -1765111300346491584
+    second: Noble2_Sheet_82
+  - first:
+      213: 327160797200282058
+    second: Noble2_Sheet_83
+  - first:
+      213: 4353011255783501090
+    second: Noble2_Sheet_84
+  - first:
+      213: -8666793667708706925
+    second: Noble2_Sheet_85
+  - first:
+      213: -5093672116426117518
+    second: Noble2_Sheet_86
+  - first:
+      213: 7939615669824838896
+    second: Noble2_Sheet_87
+  - first:
+      213: 2561159545699040477
+    second: Noble2_Sheet_88
+  - first:
+      213: 6740859025729789777
+    second: Noble2_Sheet_89
+  - first:
+      213: -1119426844255214007
+    second: Noble2_Sheet_90
+  - first:
+      213: -7554893419438513116
+    second: Noble2_Sheet_91
+  - first:
+      213: 4337617208250966021
+    second: Noble2_Sheet_92
+  - first:
+      213: 4354894350121418340
+    second: Noble2_Sheet_93
+  - first:
+      213: 7126919530529015456
+    second: Noble2_Sheet_94
+  - first:
+      213: 5309548739688278586
+    second: Noble2_Sheet_95
+  - first:
+      213: -5564510174996190917
+    second: Noble2_Sheet_96
+  - first:
+      213: 2131068484351604424
+    second: Noble2_Sheet_97
+  - first:
+      213: 5157664643502694942
+    second: Noble2_Sheet_98
+  - first:
+      213: 6548179080382935794
+    second: Noble2_Sheet_99
+  - first:
+      213: 8192185860737873889
+    second: Noble2_Sheet_100
+  - first:
+      213: -7417030711645045629
+    second: Noble2_Sheet_101
+  - first:
+      213: 1028529914484722681
+    second: Noble2_Sheet_102
+  - first:
+      213: -1025197902779735469
+    second: Noble2_Sheet_103
+  - first:
+      213: 6950769591121163775
+    second: Noble2_Sheet_104
+  - first:
+      213: 4277025829602832675
+    second: Noble2_Sheet_105
+  - first:
+      213: 3979803828773218086
+    second: Noble2_Sheet_106
+  - first:
+      213: -528789356809451967
+    second: Noble2_Sheet_107
+  - first:
+      213: -3238939997798384319
+    second: Noble2_Sheet_108
+  - first:
+      213: -4499271427106773188
+    second: Noble2_Sheet_109
+  - first:
+      213: -3200074268044484247
+    second: Noble2_Sheet_110
+  - first:
+      213: -7535861316510019905
+    second: Noble2_Sheet_111
+  - first:
+      213: 7518962109072873217
+    second: Noble2_Sheet_112
+  - first:
+      213: 33164782986455231
+    second: Noble2_Sheet_113
+  - first:
+      213: -5878494678906576
+    second: Noble2_Sheet_114
+  - first:
+      213: -4688506210910705641
+    second: Noble2_Sheet_115
+  - first:
+      213: 7908847668086270660
+    second: Noble2_Sheet_116
+  - first:
+      213: 4309805662744333769
+    second: Noble2_Sheet_117
+  - first:
+      213: 5572261442352518230
+    second: Noble2_Sheet_118
+  - first:
+      213: 4797653662379247031
+    second: Noble2_Sheet_119
+  - first:
+      213: -4299979122978251588
+    second: Noble2_Sheet_120
+  - first:
+      213: 2278541883117004222
+    second: Noble2_Sheet_121
+  - first:
+      213: -3203905151158276278
+    second: Noble2_Sheet_122
+  - first:
+      213: 8793639957104055765
+    second: idle_0
+  - first:
+      213: 6084859605308855041
+    second: idle_1
+  - first:
+      213: 8603369663158992956
+    second: idle_2
+  - first:
+      213: -8296385383580801948
+    second: walk_0
+  - first:
+      213: 3218353051568008401
+    second: walk_1
+  - first:
+      213: 6971375644381031630
+    second: walk_2
+  - first:
+      213: -3714987382563562326
+    second: walk_3
+  - first:
+      213: 827538889749247048
+    second: attack_0
+  - first:
+      213: -5010287565412364656
+    second: attack_1
+  - first:
+      213: -5463148037355797382
+    second: attack_2
+  - first:
+      213: -5182820943178688908
+    second: attack_3
+  - first:
+      213: 7402079830906333199
+    second: attack_4
+  - first:
+      213: 1372099006290288469
+    second: attack_5
+  - first:
+      213: -3582916166963785052
+    second: hurt_0
+  - first:
+      213: 1642290761556927327
+    second: hurt_1
+  - first:
+      213: 6819390902422994280
+    second: hurt_2
+  - first:
+      213: 6079887152930431857
+    second: hurt_3
+  - first:
+      213: 3604192591476135790
+    second: dead_0
+  - first:
+      213: -2991312472683628695
+    second: dead_1
+  - first:
+      213: 4404202361452085733
+    second: dead_2
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 105
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 780
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d55ed543f8490a70800000000000000
+      internalID: 8793639957104055765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 780
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103de827293c17450800000000000000
+      internalID: 6084859605308855041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 780
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30c6f3402f456770800000000000000
+      internalID: 8603369663158992956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_0
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 780
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4646ce323715ddc80800000000000000
+      internalID: -8296385383580801948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_1
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 780
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc61808c03e9ac20800000000000000
+      internalID: 3218353051568008401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc242f663d4fb060800000000000000
+      internalID: 6971375644381031630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 520
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac9d3d88a6b17cc0800000000000000
+      internalID: -3714987382563562326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_0
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 520
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84433595c320c7b00800000000000000
+      internalID: 827538889749247048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 520
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e0a014102e77ab0800000000000000
+      internalID: -5010287565412364656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_2
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 520
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7409061ecffe24b0800000000000000
+      internalID: -5463148037355797382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476116bdfcbe218b0800000000000000
+      internalID: -5182820943178688908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 260
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f086148636879b660800000000000000
+      internalID: 7402079830906333199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 260
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f599ac6ccaa0310800000000000000
+      internalID: 1372099006290288469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_0
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 260
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a29e10babce64ec0800000000000000
+      internalID: -3582916166963785052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_1
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 260
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53a1841fb69ac610800000000000000
+      internalID: 1642290761556927327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86df37325e753ae50800000000000000
+      internalID: 6819390902422994280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hurt_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17321e82729106450800000000000000
+      internalID: 6079887152930431857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_0
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67970de01aa40230800000000000000
+      internalID: 3604192591476135790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9673f7d9729bc76d0800000000000000
+      internalID: -2991312472683628695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dead_2
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 360
+        height: 260
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1c94996bede1d30800000000000000
+      internalID: 4404202361452085733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Noble2_Sheet_0: 1099474949257086128
+      Noble2_Sheet_1: 4729298194179756696
+      Noble2_Sheet_10: 8980600034474414974
+      Noble2_Sheet_100: 8192185860737873889
+      Noble2_Sheet_101: -7417030711645045629
+      Noble2_Sheet_102: 1028529914484722681
+      Noble2_Sheet_103: -1025197902779735469
+      Noble2_Sheet_104: 6950769591121163775
+      Noble2_Sheet_105: 4277025829602832675
+      Noble2_Sheet_106: 3979803828773218086
+      Noble2_Sheet_107: -528789356809451967
+      Noble2_Sheet_108: -3238939997798384319
+      Noble2_Sheet_109: -4499271427106773188
+      Noble2_Sheet_11: -471977739790110810
+      Noble2_Sheet_110: -3200074268044484247
+      Noble2_Sheet_111: -7535861316510019905
+      Noble2_Sheet_112: 7518962109072873217
+      Noble2_Sheet_113: 33164782986455231
+      Noble2_Sheet_114: -5878494678906576
+      Noble2_Sheet_115: -4688506210910705641
+      Noble2_Sheet_116: 7908847668086270660
+      Noble2_Sheet_117: 4309805662744333769
+      Noble2_Sheet_118: 5572261442352518230
+      Noble2_Sheet_119: 4797653662379247031
+      Noble2_Sheet_12: 6488259919857649699
+      Noble2_Sheet_120: -4299979122978251588
+      Noble2_Sheet_121: 2278541883117004222
+      Noble2_Sheet_122: -3203905151158276278
+      Noble2_Sheet_13: 5013180255950804521
+      Noble2_Sheet_14: -4151604293691938227
+      Noble2_Sheet_15: 2554834968608514218
+      Noble2_Sheet_16: -2034953374145405184
+      Noble2_Sheet_17: -4576686576839607456
+      Noble2_Sheet_18: 1611133610346960413
+      Noble2_Sheet_19: -392402728705859128
+      Noble2_Sheet_2: -2088983940971920017
+      Noble2_Sheet_20: -4450067344478855742
+      Noble2_Sheet_21: -4671805516605624702
+      Noble2_Sheet_22: 512415181303291117
+      Noble2_Sheet_23: 626532350290055279
+      Noble2_Sheet_24: 7659261916829415844
+      Noble2_Sheet_25: 4732912287788118744
+      Noble2_Sheet_26: 8104899479751629219
+      Noble2_Sheet_27: -3618116950576143644
+      Noble2_Sheet_28: 8712365356414242834
+      Noble2_Sheet_29: -5912260652794285891
+      Noble2_Sheet_3: -1098641435022537406
+      Noble2_Sheet_30: 3010334364164264352
+      Noble2_Sheet_31: -8558190063909037966
+      Noble2_Sheet_32: -4161328565327831545
+      Noble2_Sheet_33: 188961148149697386
+      Noble2_Sheet_34: -5654897406943234671
+      Noble2_Sheet_35: -4717439142158631770
+      Noble2_Sheet_36: 6345429604605130606
+      Noble2_Sheet_37: -5508402974597609385
+      Noble2_Sheet_38: -8638446578058584290
+      Noble2_Sheet_39: 5194143669943548152
+      Noble2_Sheet_4: 8711713441741652982
+      Noble2_Sheet_40: -8814856855413687124
+      Noble2_Sheet_41: 3003694327384764491
+      Noble2_Sheet_42: 689156962402581075
+      Noble2_Sheet_43: -5392265056295563377
+      Noble2_Sheet_44: -9057654713046047459
+      Noble2_Sheet_45: 3956056405940554051
+      Noble2_Sheet_46: -3916454357348034182
+      Noble2_Sheet_47: 718781264958547053
+      Noble2_Sheet_48: -4724483323589068272
+      Noble2_Sheet_49: -2947557321699304987
+      Noble2_Sheet_5: 6472634411985843506
+      Noble2_Sheet_50: -8368428570037511724
+      Noble2_Sheet_51: -1137031291349239556
+      Noble2_Sheet_52: 3036854256754277803
+      Noble2_Sheet_53: -6629074623514486404
+      Noble2_Sheet_54: 8346538256732639921
+      Noble2_Sheet_55: -8132252731489397577
+      Noble2_Sheet_56: -7872450415832965248
+      Noble2_Sheet_57: 2793153906124802336
+      Noble2_Sheet_58: 1979626334891100551
+      Noble2_Sheet_59: 3114974380435526224
+      Noble2_Sheet_6: 6123151447941410270
+      Noble2_Sheet_60: 903968385960494791
+      Noble2_Sheet_61: -864811395470600927
+      Noble2_Sheet_62: 6291521768345097189
+      Noble2_Sheet_63: 1025685333160060452
+      Noble2_Sheet_64: -3281161109754879824
+      Noble2_Sheet_65: -4327746464977272659
+      Noble2_Sheet_66: 5470750657333743372
+      Noble2_Sheet_67: 4999548075258566925
+      Noble2_Sheet_68: -466182484073048874
+      Noble2_Sheet_69: 1366591759449173518
+      Noble2_Sheet_7: 1301384650350133694
+      Noble2_Sheet_70: -616207966785156616
+      Noble2_Sheet_71: -6649772306102885492
+      Noble2_Sheet_72: -633070594807519460
+      Noble2_Sheet_73: 2061794528870976443
+      Noble2_Sheet_74: 4109546732610708870
+      Noble2_Sheet_75: -7632359362829121094
+      Noble2_Sheet_76: 7722453348768094211
+      Noble2_Sheet_77: 531539581772271473
+      Noble2_Sheet_78: 3896980962604678054
+      Noble2_Sheet_79: -4713561977995056233
+      Noble2_Sheet_8: 7976078626842037930
+      Noble2_Sheet_80: -456121424641719288
+      Noble2_Sheet_81: -5771983378171025133
+      Noble2_Sheet_82: -1765111300346491584
+      Noble2_Sheet_83: 327160797200282058
+      Noble2_Sheet_84: 4353011255783501090
+      Noble2_Sheet_85: -8666793667708706925
+      Noble2_Sheet_86: -5093672116426117518
+      Noble2_Sheet_87: 7939615669824838896
+      Noble2_Sheet_88: 2561159545699040477
+      Noble2_Sheet_89: 6740859025729789777
+      Noble2_Sheet_9: -3127727702849842535
+      Noble2_Sheet_90: -1119426844255214007
+      Noble2_Sheet_91: -7554893419438513116
+      Noble2_Sheet_92: 4337617208250966021
+      Noble2_Sheet_93: 4354894350121418340
+      Noble2_Sheet_94: 7126919530529015456
+      Noble2_Sheet_95: 5309548739688278586
+      Noble2_Sheet_96: -5564510174996190917
+      Noble2_Sheet_97: 2131068484351604424
+      Noble2_Sheet_98: 5157664643502694942
+      Noble2_Sheet_99: 6548179080382935794
+      attack_0: 827538889749247048
+      attack_1: -5010287565412364656
+      attack_2: -5463148037355797382
+      attack_3: -5182820943178688908
+      attack_4: 7402079830906333199
+      attack_5: 1372099006290288469
+      dead_0: 3604192591476135790
+      dead_1: -2991312472683628695
+      dead_2: 4404202361452085733
+      hurt_0: -3582916166963785052
+      hurt_1: 1642290761556927327
+      hurt_2: 6819390902422994280
+      hurt_3: 6079887152930431857
+      idle_0: 8793639957104055765
+      idle_1: 6084859605308855041
+      idle_2: 8603369663158992956
+      walk_0: -8296385383580801948
+      walk_1: 3218353051568008401
+      walk_2: 6971375644381031630
+      walk_3: -3714987382563562326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

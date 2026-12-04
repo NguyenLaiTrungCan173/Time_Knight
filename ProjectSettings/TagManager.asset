@@ -42,6 +42,30 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: New Layer 1
+    uniqueID: 292140161
+    locked: 0
+  - name: New Layer 2
+    uniqueID: 2348556119
+    locked: 0
+  - name: New Layer 3
+    uniqueID: 3648277491
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 4286782867
+    locked: 0
+  - name: New Layer 5
+    uniqueID: 2760739109
+    locked: 0
+  - name: New Layer 6
+    uniqueID: 306221189
+    locked: 0
+  - name: New Layer 7
+    uniqueID: 2055582525
+    locked: 0
+  - name: New Layer 8
+    uniqueID: 2612608567
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
