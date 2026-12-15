@@ -1,0 +1,389 @@
+fileFormatVersion: 2
+guid: 96c0a89695eb4a743b23f65f0c25fca8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8437704350038814243
+    second: Code_Generated_Image (7)_0
+  - first:
+      213: -4642632883484457884
+    second: Code_Generated_Image (7)_1
+  - first:
+      213: -4890130526779502210
+    second: Code_Generated_Image (7)_2
+  - first:
+      213: -5542367448748896656
+    second: Code_Generated_Image (7)_3
+  - first:
+      213: 6165584749939714454
+    second: Code_Generated_Image (7)_4
+  - first:
+      213: 4189390426280859147
+    second: Code_Generated_Image (7)_5
+  - first:
+      213: -6554955218814896576
+    second: Code_Generated_Image (7)_6
+  - first:
+      213: 8580376256731007177
+    second: Code_Generated_Image (7)_7
+  - first:
+      213: 7177538078189002663
+    second: Code_Generated_Image (7)_8
+  - first:
+      213: 6498130077984916606
+    second: Code_Generated_Image (7)_9
+  - first:
+      213: -3424118450081915254
+    second: Code_Generated_Image (7)_10
+  - first:
+      213: 7713922680331775618
+    second: Code_Generated_Image (7)_11
+  - first:
+      213: 4810466519787023288
+    second: Code_Generated_Image (7)_12
+  - first:
+      213: 6903075408477943518
+    second: Code_Generated_Image (7)_13
+  - first:
+      213: 7599252392612750796
+    second: Code_Generated_Image (7)_14
+  - first:
+      213: 4442737970344647070
+    second: Code_Generated_Image (7)_15
+  - first:
+      213: 1301880290116320032
+    second: Code_Generated_Image (7)_16
+  - first:
+      213: -2364716786530253110
+    second: Code_Generated_Image (7)_17
+  - first:
+      213: 7557335469030479883
+    second: Code_Generated_Image (7)_18
+  - first:
+      213: -3392978804139625045
+    second: Code_Generated_Image (7)_19
+  - first:
+      213: -6066172361822573473
+    second: Code_Generated_Image (7)_20
+  - first:
+      213: 34128547297820422
+    second: Code_Generated_Image (7)_21
+  - first:
+      213: 3896346917591161016
+    second: Code_Generated_Image (7)_22
+  - first:
+      213: 218713177912313208
+    second: Code_Generated_Image (7)_23
+  - first:
+      213: 5830310836790570515
+    second: Code_Generated_Image (7)_24
+  - first:
+      213: -481254364823093010
+    second: Code_Generated_Image (7)_25
+  - first:
+      213: -738731903583264320
+    second: Code_Generated_Image (7)_26
+  - first:
+      213: -2003433032029916744
+    second: Code_Generated_Image (7)_27
+  - first:
+      213: -8840795284303473462
+    second: Code_Generated_Image (7)_28
+  - first:
+      213: 5184479570741292699
+    second: Code_Generated_Image (7)_29
+  - first:
+      213: -7069645078804360391
+    second: Code_Generated_Image (7)_30
+  - first:
+      213: 6347561689063772618
+    second: Code_Generated_Image (7)_31
+  - first:
+      213: -6695346279551020632
+    second: Code_Generated_Image (7)_32
+  - first:
+      213: 1520144570678461423
+    second: Code_Generated_Image (7)_33
+  - first:
+      213: 3176826641650927562
+    second: Code_Generated_Image (7)_34
+  - first:
+      213: 6908012912226942737
+    second: Code_Generated_Image (7)_35
+  - first:
+      213: 7290678112667423249
+    second: Code_Generated_Image (7)_36
+  - first:
+      213: -5391506175708608892
+    second: Code_Generated_Image (7)_37
+  - first:
+      213: -8310587616648963221
+    second: Code_Generated_Image (7)_38
+  - first:
+      213: -2463834444892190567
+    second: Code_Generated_Image (7)_39
+  - first:
+      213: -1325754673306101722
+    second: Code_Generated_Image (7)_40
+  - first:
+      213: -8240338550177635712
+    second: Code_Generated_Image (7)_41
+  - first:
+      213: -4882185149953416950
+    second: Code_Generated_Image (7)_42
+  - first:
+      213: -7454620373995703728
+    second: Code_Generated_Image (7)_43
+  - first:
+      213: 2159662319682475045
+    second: Code_Generated_Image (7)_44
+  - first:
+      213: -444780431031231254
+    second: Code_Generated_Image (7)_45
+  - first:
+      213: -828366541973781611
+    second: Code_Generated_Image (7)_46
+  - first:
+      213: -7170032200915083060
+    second: Code_Generated_Image (7)_47
+  - first:
+      213: -6662324473556788452
+    second: Code_Generated_Image (7)_48
+  - first:
+      213: 6909815404970421489
+    second: Code_Generated_Image (7)_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Code_Generated_Image (7)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 2986
+        height: 320
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd11b28399047ea80800000000000000
+      internalID: -8437704350038814243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Code_Generated_Image (7)_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 2986
+        height: 320
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4648c5d7dfd029fb0800000000000000
+      internalID: -4642632883484457884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Code_Generated_Image (7)_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 2986
+        height: 320
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e719306e134c22cb0800000000000000
+      internalID: -4890130526779502210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Code_Generated_Image (7)_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2986
+        height: 320
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e42aa8b2e8513b0800000000000000
+      internalID: -5542367448748896656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cacf6c482c372604cbf6008c809a5614
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":4.0},"gridSpriteSize":{"x":2986.0,"y":320.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":4,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Code_Generated_Image (7)_0: -8437704350038814243
+      Code_Generated_Image (7)_1: -4642632883484457884
+      Code_Generated_Image (7)_2: -4890130526779502210
+      Code_Generated_Image (7)_3: -5542367448748896656
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

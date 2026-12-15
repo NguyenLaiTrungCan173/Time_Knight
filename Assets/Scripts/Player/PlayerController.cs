@@ -1,175 +1,227 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerController : MonoBehaviour
 {
-    [Header("Di chuyển ngang")]
-    public float moveSpeed = 9f;
-    public float groundAcceleration = 70f;
-    public float airAcceleration = 45f;
+    [Header("1. Di chuyển & Nhảy cơ bản")]
+    [SerializeField] private float moveSpeed = 6.5f;
+    [SerializeField] private float jumpForce = 16f;
+    [SerializeField] private float coyoteTime = 0.12f;
 
-    [Header("Nhảy kiểu Celeste")]
-    public float jumpForce = 16f;
-    [Range(0.1f, 1f)]
-    public float jumpCutMultiplier = 0.5f;   // Cắt lực nhảy khi nhả Space sớm
+    [Header("2. Bám & Bật tường (WallJumpable)")]
+    [SerializeField] private float maxWallSlideSpeed = 2.0f;
+    [SerializeField] private Vector2 wallJumpForce = new Vector2(10.5f, 15.5f);
+    [SerializeField] private float wallJumpLockDuration = 0.16f;
+    [SerializeField] private float wallCoyoteTime = 0.15f;
 
-    [Header("Trọng lực & Cảm giác trên không")]
-    public float baseGravityScale = 3.2f;
-    public float fallGravityMultiplier = 1.8f;
-    public float apexGravityMultiplier = 0.5f;
-    public float apexVelocityThreshold = 2f; // Vùng vận tốc gần 0 ở đỉnh nhảy
-    public float maxFallSpeed = 20f;
+    [Header("3. Bám & Xoay theo nan bánh răng / Thanh sắt (IronBar)")]
+    [SerializeField] private float barClimbSpeed = 4.8f;
+    [SerializeField] private Vector2 barJumpForce = new Vector2(10.0f, 14.5f);
+    [SerializeField] private Vector2 barCheckSize = new Vector2(0.6f, 1.1f);
 
-    [Header("Hỗ trợ điều khiển (Forgiveness)")]
-    public float coyoteTime = 0.12f;         // Cho phép nhảy sau khi vừa rời mép đất
-    public float jumpBufferTime = 0.12f;     // Nhớ phím nhảy bấm trước khi chạm đất
-
-    [Header("Ground Check")]
-    public Transform groundCheck;            // Điểm kiểm tra dưới chân
-    public float checkRadius = 0.2f;         // Bán kính kiểm tra
-    public LayerMask groundLayer;            // Layer của mặt đất
+    [Header("4. Điểm & Layer kiểm tra va chạm")]
+    [SerializeField] private Transform groundCheck;
+    [SerializeField] private Transform wallCheck;
+    [SerializeField] private float checkRadius = 0.22f;
+    [SerializeField] private LayerMask groundLayer;
+    [SerializeField] private LayerMask wallJumpLayer;
+    [SerializeField] private LayerMask ironBarLayer;
 
     private Rigidbody2D rb;
-    private float moveX;
+    private float defaultGravity;
+    private float inputX;
+    private float inputY;
+    private float facingDir = 1f;
+
     private bool isGrounded;
+    private bool isTouchingWallFront;
+    private bool isTouchingWallBack;
+    private bool isWallSliding;
+    private bool isGrabbingBar;
 
     private float coyoteCounter;
-    private float jumpBufferCounter;
-    private float jumpCooldownCounter;
+    private float wallCoyoteCounter;
+    private float lastWallDir;
+    private float wallJumpLockCounter;
+    private float barRegrabCooldown;
 
-    void Start()
+    private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        rb.gravityScale = baseGravityScale;
+        defaultGravity = rb.gravityScale;
     }
 
-    void Update()
+    private void Update()
     {
-        ReadInput();
-        UpdateTimers();
-        HandleJump();
-        FlipSprite();
+        inputX = Input.GetAxisRaw("Horizontal");
+        inputY = Input.GetAxisRaw("Vertical");
+
+        if (coyoteCounter > 0f) coyoteCounter -= Time.deltaTime;
+        if (wallCoyoteCounter > 0f) wallCoyoteCounter -= Time.deltaTime;
+        if (wallJumpLockCounter > 0f) wallJumpLockCounter -= Time.deltaTime;
+        if (barRegrabCooldown > 0f) barRegrabCooldown -= Time.deltaTime;
+
+        isGrounded = groundCheck != null && Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
+        if (isGrounded) coyoteCounter = coyoteTime;
+
+        // Kiểm tra chạm vách tường ở cả phía trước và phía sau nhân vật
+        if (wallCheck != null)
+        {
+            Vector2 frontPos = wallCheck.position;
+            Vector2 backPos = new Vector2(transform.position.x - (wallCheck.position.x - transform.position.x), wallCheck.position.y);
+
+            isTouchingWallFront = Physics2D.OverlapCircle(frontPos, checkRadius, wallJumpLayer);
+            isTouchingWallBack = Physics2D.OverlapCircle(backPos, checkRadius, wallJumpLayer);
+        }
+
+        if (isTouchingWallFront)
+        {
+            wallCoyoteCounter = wallCoyoteTime;
+            lastWallDir = facingDir;
+        }
+        else if (isTouchingWallBack)
+        {
+            wallCoyoteCounter = wallCoyoteTime;
+            lastWallDir = -facingDir;
+        }
+
+        HandleIronBar();
+
+        if (!isGrabbingBar)
+        {
+            bool touchingAnyWall = isTouchingWallFront || isTouchingWallBack;
+            isWallSliding = !isGrounded && touchingAnyWall && rb.linearVelocity.y < 0f;
+
+            bool jumpPressed = Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow);
+            if (jumpPressed)
+            {
+                if (coyoteCounter > 0f)
+                {
+                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+                    coyoteCounter = 0f;
+                }
+                else if (wallCoyoteCounter > 0f && !isGrounded)
+                {
+                    float jumpDir = -lastWallDir;
+                    facingDir = jumpDir;
+                    transform.localScale = new Vector3(facingDir, 1f, 1f);
+                    wallJumpLockCounter = wallJumpLockDuration;
+                    wallCoyoteCounter = 0f;
+                    rb.linearVelocity = new Vector2(jumpDir * wallJumpForce.x, wallJumpForce.y);
+                }
+            }
+
+            if (wallJumpLockCounter <= 0f && Mathf.Abs(inputX) > 0.1f && Mathf.Sign(inputX) != facingDir)
+            {
+                facingDir = Mathf.Sign(inputX);
+                transform.localScale = new Vector3(facingDir, 1f, 1f);
+            }
+        }
     }
 
-    void FixedUpdate()
+    private void FixedUpdate()
     {
-        CheckGround();
-        ApplyHorizontalMovement();
-        ApplyCelesteGravity();
+        if (isGrabbingBar)
+        {
+            Vector3 climbOffset = new Vector3(inputX, inputY, 0f).normalized * (barClimbSpeed * Time.fixedDeltaTime);
+            transform.position += climbOffset;
+            return;
+        }
+
+        if (wallJumpLockCounter <= 0f)
+        {
+            rb.linearVelocity = new Vector2(inputX * moveSpeed, rb.linearVelocity.y);
+        }
+
+        if (isWallSliding && rb.linearVelocity.y < -maxWallSlideSpeed)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, -maxWallSlideSpeed);
+        }
     }
 
-    private void ReadInput()
+    private void HandleIronBar()
     {
-        moveX = 0f;
-        if (Keyboard.current == null) return;
+        Collider2D bar = Physics2D.OverlapBox(transform.position, barCheckSize, 0f, ironBarLayer);
 
-        // 1. Nhận phím di chuyển A/D hoặc Mũi tên
-        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) moveX -= 1f;
-        if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) moveX += 1f;
-
-        // 2. Lưu Jump Buffer khi nhấn Space
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        // Giữ W, Mũi tên Lên hoặc E để bám vào nan bánh răng / thanh sắt
+        if (!isGrabbingBar && bar != null && barRegrabCooldown <= 0f &&
+            (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow) || Input.GetKey(KeyCode.E)))
         {
-            jumpBufferCounter = jumpBufferTime;
+            isGrabbingBar = true;
+            isWallSliding = false;
+
+            rb.linearVelocity = Vector2.zero;
+            rb.bodyType = RigidbodyType2D.Kinematic;
+            transform.SetParent(bar.transform, true);
         }
 
-        // 3. Nhả Space sớm khi đang bay lên -> cắt độ cao cú nhảy
-        if (Keyboard.current.spaceKey.wasReleasedThisFrame && rb.linearVelocity.y > 0f)
+        if (!isGrabbingBar) return;
+
+        // Giữ người nhân vật luôn thẳng đứng trong khi nan bánh răng quay tròn
+        transform.rotation = Quaternion.identity;
+
+        if (bar == null)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * jumpCutMultiplier);
+            ReleaseBar();
+            return;
+        }
+
+        // Nhảy bật khỏi nan bánh răng bằng phím Space
+        if (Input.GetButtonDown("Jump"))
+        {
+            ReleaseBar();
+
+            if (Mathf.Abs(inputX) > 0.1f)
+            {
+                facingDir = Mathf.Sign(inputX);
+                transform.localScale = new Vector3(facingDir, 1f, 1f);
+            }
+
+            wallJumpLockCounter = wallJumpLockDuration;
+            rb.linearVelocity = new Vector2(facingDir * barJumpForce.x, barJumpForce.y);
         }
     }
 
-    private void UpdateTimers()
+    private void ReleaseBar()
     {
-        if (jumpCooldownCounter > 0f)
-        {
-            jumpCooldownCounter -= Time.deltaTime;
-        }
+        isGrabbingBar = false;
+        transform.SetParent(null, true);
+        transform.rotation = Quaternion.identity;
+        transform.localScale = new Vector3(facingDir, 1f, 1f);
 
-        if (isGrounded && jumpCooldownCounter <= 0f)
-        {
-            coyoteCounter = coyoteTime;
-        }
-        else
-        {
-            coyoteCounter -= Time.deltaTime;
-        }
-
-        if (jumpBufferCounter > 0f)
-        {
-            jumpBufferCounter -= Time.deltaTime;
-        }
+        rb.bodyType = RigidbodyType2D.Dynamic;
+        rb.gravityScale = defaultGravity;
+        barRegrabCooldown = 0.22f;
     }
-
-    private void HandleJump()
+// Gọi hàm này khi Player chạm luồng hơi từ ống xả
+    public void ApplySteamPush(float pushSpeedX, float lockDuration = 0.22f)
+{
+    if (isGrabbingBar)
     {
-        if (jumpBufferCounter > 0f && coyoteCounter > 0f && jumpCooldownCounter <= 0f)
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            jumpBufferCounter = 0f;
-            coyoteCounter = 0f;
-            jumpCooldownCounter = 0.1f; // Tránh kích hoạt lại trong lúc groundCheck chưa kịp tách khỏi sàn
-        }
+        ReleaseBar();
     }
 
-    private void CheckGround()
+    wallJumpLockCounter = lockDuration;
+    // Giữ nguyên vận tốc Y hiện tại (không hất lên trời), chỉ đẩy mạnh theo trục X
+    rb.linearVelocity = new Vector2(pushSpeedX, rb.linearVelocity.y);
+}
+    private void OnDrawGizmosSelected()
     {
         if (groundCheck != null)
         {
-            isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
-        }
-    }
-
-    private void ApplyHorizontalMovement()
-    {
-        float targetSpeed = moveX * moveSpeed;
-        float accel = isGrounded ? groundAcceleration : airAcceleration;
-        float newX = Mathf.MoveTowards(rb.linearVelocity.x, targetSpeed, accel * Time.fixedDeltaTime);
-        rb.linearVelocity = new Vector2(newX, rb.linearVelocity.y);
-    }
-
-    private void ApplyCelesteGravity()
-    {
-        // Ở đỉnh cú nhảy: giảm nhẹ trọng lực để dễ căn đáp xuống bệ
-        if (!isGrounded && Mathf.Abs(rb.linearVelocity.y) < apexVelocityThreshold)
-        {
-            rb.gravityScale = baseGravityScale * apexGravityMultiplier;
-        }
-        // Đang rơi xuống: tăng trọng lực để rơi dứt khoát
-        else if (rb.linearVelocity.y < 0f)
-        {
-            rb.gravityScale = baseGravityScale * fallGravityMultiplier;
-        }
-        else
-        {
-            rb.gravityScale = baseGravityScale;
-        }
-
-        // Giới hạn tốc độ rơi tối đa
-        if (rb.linearVelocity.y < -maxFallSpeed)
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, -maxFallSpeed);
-        }
-    }
-
-    private void FlipSprite()
-    {
-        if (moveX == 0f) return;
-
-        Vector3 scale = transform.localScale;
-        scale.x = Mathf.Abs(scale.x) * (moveX > 0f ? 1f : -1f);
-        transform.localScale = scale;
-    }
-
-    // Hiển thị vòng tròn dưới chân trong cửa sổ Scene để căn chỉnh dễ dàng
-    void OnDrawGizmos()
-    {
-        if (groundCheck != null)
-        {
-            Gizmos.color = isGrounded ? Color.green : Color.red;
+            Gizmos.color = Color.green;
             Gizmos.DrawWireSphere(groundCheck.position, checkRadius);
         }
+
+        if (wallCheck != null)
+        {
+            Gizmos.color = Color.cyan;
+            Gizmos.DrawWireSphere(wallCheck.position, checkRadius);
+            Vector2 backPos = new Vector2(transform.position.x - (wallCheck.position.x - transform.position.x), wallCheck.position.y);
+            Gizmos.DrawWireSphere(backPos, checkRadius);
+        }
+
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireCube(transform.position, barCheckSize);
     }
 }

@@ -4,25 +4,25 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Ground
+  - Enemy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
-  - 'Background '
-  - 'Tilemap_BG '
-  - 'Ground '
-  - 'Player '
-  - 'Foreground '
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Environment
+  - Ground
+  - Background
+  - CameraBound
+  - WallJumpable
+  - Boundry
+  - IronBar
+  - Enemy
+  - Hazard
+  - Items
+  - Piston
   - 
   - 
   - 
@@ -43,19 +43,31 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Background
-    uniqueID: 2369196641
+    uniqueID: 2827007431
     locked: 0
-  - name: Tilemap_BG
-    uniqueID: 375930871
+  - name: Midground
+    uniqueID: 297923625
     locked: 0
-  - name: Ground
-    uniqueID: 2114789387
+  - name: Hazard
+    uniqueID: 3262632623
+    locked: 0
+  - name: Environment
+    uniqueID: 2164092125
+    locked: 0
+  - name: Platform
+    uniqueID: 4011268295
+    locked: 0
+  - name: Enemy
+    uniqueID: 3026249555
+    locked: 0
+  - name: Items
+    uniqueID: 1780544427
     locked: 0
   - name: Player
-    uniqueID: 3788056757
+    uniqueID: 2103170955
     locked: 0
-  - name: Foreground
-    uniqueID: 4290009219
+  - name: Piston
+    uniqueID: 4265677715
     locked: 0
   m_RenderingLayers:
   - Default

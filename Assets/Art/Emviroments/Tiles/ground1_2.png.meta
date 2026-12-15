@@ -1,0 +1,1295 @@
+fileFormatVersion: 2
+guid: e3abba14d85ae54459f8d3521ce4f635
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5305343901950331189
+    second: ground1_2_0
+  - first:
+      213: 5648596502573725107
+    second: ground1_2_1
+  - first:
+      213: -6961382454930987007
+    second: ground1_2_2
+  - first:
+      213: 7829820143084378815
+    second: ground1_2_3
+  - first:
+      213: -1022084160810792680
+    second: ground1_2_4
+  - first:
+      213: -766482508140593439
+    second: ground1_2_5
+  - first:
+      213: -4321296676934185568
+    second: ground1_2_6
+  - first:
+      213: -3202418758351033932
+    second: ground1_2_7
+  - first:
+      213: 6301608894706724192
+    second: ground1_2_8
+  - first:
+      213: 4802141597121535676
+    second: ground1_2_9
+  - first:
+      213: 7577350582152900175
+    second: ground1_2_10
+  - first:
+      213: -3963917686275010982
+    second: ground1_2_11
+  - first:
+      213: 4973966989672306081
+    second: ground1_2_12
+  - first:
+      213: -2248118202505077674
+    second: ground1_2_13
+  - first:
+      213: -1976832822888827234
+    second: ground1_2_14
+  - first:
+      213: -4206354567488690704
+    second: ground1_2_15
+  - first:
+      213: 588330067115263755
+    second: ground1_2_16
+  - first:
+      213: -3309111753056474701
+    second: ground1_2_17
+  - first:
+      213: -3446252157896238851
+    second: ground1_2_18
+  - first:
+      213: -6041680368517439732
+    second: ground1_2_19
+  - first:
+      213: -3716721063066244371
+    second: ground1_2_20
+  - first:
+      213: 5003405621950743608
+    second: ground1_2_21
+  - first:
+      213: 9061868263426176
+    second: ground1_2_22
+  - first:
+      213: 4147044673220226167
+    second: ground1_2_23
+  - first:
+      213: -4552352239520757761
+    second: ground1_2_24
+  - first:
+      213: -2411831236854320189
+    second: ground1_2_25
+  - first:
+      213: -8499256571543579260
+    second: ground1_2_26
+  - first:
+      213: 1121247747180379351
+    second: ground1_2_27
+  - first:
+      213: -5184705778567083863
+    second: ground1_2_28
+  - first:
+      213: -8229240049323349494
+    second: ground1_2_29
+  - first:
+      213: -9205021077478388602
+    second: ground1_2_30
+  - first:
+      213: 4388067483584085625
+    second: ground1_2_31
+  - first:
+      213: -2910940709239002129
+    second: ground1_2_32
+  - first:
+      213: 8955771148511344826
+    second: ground1_2_33
+  - first:
+      213: -9125528061020419705
+    second: ground1_2_34
+  - first:
+      213: -1651032345700960993
+    second: ground1_2_35
+  - first:
+      213: 391781269000664462
+    second: ground1_2_36
+  - first:
+      213: -1190990144417665737
+    second: ground1_2_37
+  - first:
+      213: 1758267903349011830
+    second: ground1_2_38
+  - first:
+      213: 5496047180485099145
+    second: ground1_2_39
+  - first:
+      213: -830611182683402529
+    second: ground1_2_40
+  - first:
+      213: 8024594141225806753
+    second: ground1_2_41
+  - first:
+      213: 5040977042516005069
+    second: ground1_2_42
+  - first:
+      213: 5944156275872651144
+    second: ground1_2_43
+  - first:
+      213: 4678480858063168589
+    second: ground1_2_44
+  - first:
+      213: 7080217135170415473
+    second: ground1_2_45
+  - first:
+      213: -1333850557706731214
+    second: ground1_2_46
+  - first:
+      213: 9205273246307544871
+    second: ground1_2_47
+  - first:
+      213: 3239753664874407321
+    second: ground1_2_48
+  - first:
+      213: 4501595267728487643
+    second: ground1_2_49
+  - first:
+      213: 4903998749650361697
+    second: ground1_2_50
+  - first:
+      213: 46480541647778763
+    second: ground1_2_51
+  - first:
+      213: 2475579766779419728
+    second: ground1_2_52
+  - first:
+      213: -5853801975612478530
+    second: ground1_2_53
+  - first:
+      213: -5872539726603008143
+    second: ground1_2_54
+  - first:
+      213: 2995497087003344128
+    second: ground1_2_55
+  - first:
+      213: -8802372291812306984
+    second: ground1_2_56
+  - first:
+      213: 1124273287869071748
+    second: ground1_2_57
+  - first:
+      213: 6450376220530827043
+    second: ground1_2_58
+  - first:
+      213: -5707464355577778032
+    second: ground1_2_59
+  - first:
+      213: 9154457960836469135
+    second: ground1_2_60
+  - first:
+      213: -4719206631466249214
+    second: ground1_2_61
+  - first:
+      213: 2806828952990288744
+    second: ground1_2_62
+  - first:
+      213: -9101675648486729685
+    second: ground1_2_63
+  - first:
+      213: 5010539482679327267
+    second: ground1_2_64
+  - first:
+      213: 6251205269521014830
+    second: ground1_2_65
+  - first:
+      213: 7809761717988067563
+    second: ground1_2_66
+  - first:
+      213: -6788020993734323007
+    second: ground1_2_67
+  - first:
+      213: 7498723872678210466
+    second: ground1_2_68
+  - first:
+      213: -6945963476705808863
+    second: ground1_2_69
+  - first:
+      213: -3139853619570382530
+    second: ground1_2_70
+  - first:
+      213: 967198095931001657
+    second: ground1_2_71
+  - first:
+      213: -7768563346821577305
+    second: ground1_2_72
+  - first:
+      213: -5328376898869332968
+    second: ground1_2_73
+  - first:
+      213: -1273291299535305699
+    second: ground1_2_74
+  - first:
+      213: -4968219018396258180
+    second: ground1_2_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ground1_2_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1111
+        width: 398
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc637f084d1af56b0800000000000000
+      internalID: -5305343901950331189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_1
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1152
+        width: 1472
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5bb6f6798d36e40800000000000000
+      internalID: 5648596502573725107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_2
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 1111
+        width: 324
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108a33c4a83346f90800000000000000
+      internalID: -6961382454930987007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_3
+      rect:
+        serializedVersion: 2
+        x: 2315
+        y: 1064
+        width: 393
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba1ebb9feb19ac60800000000000000
+      internalID: 7829820143084378815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 480
+        width: 370
+        height: 518
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819c158fed3d0d1f0800000000000000
+      internalID: -1022084160810792680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_5
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 480
+        width: 635
+        height: 518
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eebab74838ec55f0800000000000000
+      internalID: -766482508140593439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_6
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 485
+        width: 243
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad034a419ba704c0800000000000000
+      internalID: -4321296676934185568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_7
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 486
+        width: 243
+        height: 506
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9607e3b19be83d0800000000000000
+      internalID: -3202418758351033932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_8
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 492
+        width: 266
+        height: 506
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06daf6207efc37750800000000000000
+      internalID: 6301608894706724192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_9
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 492
+        width: 219
+        height: 506
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe5e89f652a4a240800000000000000
+      internalID: 4802141597121535676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_10
+      rect:
+        serializedVersion: 2
+        x: 2403
+        y: 492
+        width: 223
+        height: 506
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ea2db3538282960800000000000000
+      internalID: 7577350582152900175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 50
+        width: 370
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e80b6bdd55df8c0800000000000000
+      internalID: -3963917686275010982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 17
+        width: 82
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5dfe7bf94170540800000000000000
+      internalID: 4973966989672306081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_13
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 0
+        width: 327
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c5896e7641dc0e0800000000000000
+      internalID: -2248118202505077674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_14
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 0
+        width: 462
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96f0637501e094e0800000000000000
+      internalID: -1976832822888827234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_15
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 0
+        width: 346
+        height: 419
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5ae7d9ec600a5c0800000000000000
+      internalID: -4206354567488690704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_16
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 0
+        width: 347
+        height: 447
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b074615341b2a2800800000000000000
+      internalID: 588330067115263755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_17
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 75
+        width: 712
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9affc946ca312d0800000000000000
+      internalID: -3309111753056474701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_18
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 74
+        width: 62
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8db22ebe37c20d0800000000000000
+      internalID: -3446252157896238851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_19
+      rect:
+        serializedVersion: 2
+        x: 2301
+        y: 75
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f111c07b3a72ca0800000000000000
+      internalID: -6041680368517439732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_20
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 28
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea69ba92ed8b6cc0800000000000000
+      internalID: -3716721063066244371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_21
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 56
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834019b67eaaf6540800000000000000
+      internalID: 5003405621950743608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_22
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 75
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088c7de98b1302000800000000000000
+      internalID: 9061868263426176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_23
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 0
+        width: 140
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ca7f688234d8930800000000000000
+      internalID: 4147044673220226167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_24
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 63
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff749eee1cbc2d0c0800000000000000
+      internalID: -4552352239520757761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_25
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 54
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c37b1db444778ed0800000000000000
+      internalID: -2411831236854320189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_26
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 56
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4859d3edd239c0a80800000000000000
+      internalID: -8499256571543579260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_27
+      rect:
+        serializedVersion: 2
+        x: 2413
+        y: 50
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcb4eba2e87f8f00800000000000000
+      internalID: 1121247747180379351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_28
+      rect:
+        serializedVersion: 2
+        x: 2421
+        y: 50
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8089b60993c08b0800000000000000
+      internalID: -5184705778567083863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_29
+      rect:
+        serializedVersion: 2
+        x: 2454
+        y: 55
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae9a886cddbcd80800000000000000
+      internalID: -8229240049323349494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_30
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 40
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ccaeea912314080800000000000000
+      internalID: -9205021077478388602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 31
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97eb879902c85ec30800000000000000
+      internalID: 4388067483584085625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_32
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 22
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febe59709d24a97d0800000000000000
+      internalID: -2910940709239002129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_33
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 28
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8f5bce86a494c70800000000000000
+      internalID: 8955771148511344826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_34
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 39
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789c40fd39c9b5180800000000000000
+      internalID: -9125528061020419705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_35
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 23
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1570d144da5619e0800000000000000
+      internalID: -1651032345700960993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_36
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 19
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85bf680df2ef6500800000000000000
+      internalID: 391781269000664462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_37
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 64
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d6ef616c0c87fe0800000000000000
+      internalID: -1190990144417665737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_38
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 57
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675b617a75f966810800000000000000
+      internalID: 1758267903349011830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ground1_2_39
+      rect:
+        serializedVersion: 2
+        x: 2548
+        y: 0
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ef9959ac1e54c40800000000000000
+      internalID: 5496047180485099145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ea38861e8a6b05e46bb8e8d067d6df06
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ground1_2_0: -5305343901950331189
+      ground1_2_1: 5648596502573725107
+      ground1_2_10: 7577350582152900175
+      ground1_2_11: -3963917686275010982
+      ground1_2_12: 4973966989672306081
+      ground1_2_13: -2248118202505077674
+      ground1_2_14: -1976832822888827234
+      ground1_2_15: -4206354567488690704
+      ground1_2_16: 588330067115263755
+      ground1_2_17: -3309111753056474701
+      ground1_2_18: -3446252157896238851
+      ground1_2_19: -6041680368517439732
+      ground1_2_2: -6961382454930987007
+      ground1_2_20: -3716721063066244371
+      ground1_2_21: 5003405621950743608
+      ground1_2_22: 9061868263426176
+      ground1_2_23: 4147044673220226167
+      ground1_2_24: -4552352239520757761
+      ground1_2_25: -2411831236854320189
+      ground1_2_26: -8499256571543579260
+      ground1_2_27: 1121247747180379351
+      ground1_2_28: -5184705778567083863
+      ground1_2_29: -8229240049323349494
+      ground1_2_3: 7829820143084378815
+      ground1_2_30: -9205021077478388602
+      ground1_2_31: 4388067483584085625
+      ground1_2_32: -2910940709239002129
+      ground1_2_33: 8955771148511344826
+      ground1_2_34: -9125528061020419705
+      ground1_2_35: -1651032345700960993
+      ground1_2_36: 391781269000664462
+      ground1_2_37: -1190990144417665737
+      ground1_2_38: 1758267903349011830
+      ground1_2_39: 5496047180485099145
+      ground1_2_4: -1022084160810792680
+      ground1_2_5: -766482508140593439
+      ground1_2_6: -4321296676934185568
+      ground1_2_7: -3202418758351033932
+      ground1_2_8: 6301608894706724192
+      ground1_2_9: 4802141597121535676
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1265 @@
+fileFormatVersion: 2
+guid: 1ceeef42ae71e794e8eba8c96db75a91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 964840369343879034
+    second: factory_tileset_transparent_0
+  - first:
+      213: 1722363313469889591
+    second: factory_tileset_transparent_1
+  - first:
+      213: 1208177956338969450
+    second: factory_tileset_transparent_2
+  - first:
+      213: -782558341555747630
+    second: factory_tileset_transparent_3
+  - first:
+      213: -6919840764785782918
+    second: factory_tileset_transparent_4
+  - first:
+      213: -4784445345173306672
+    second: factory_tileset_transparent_5
+  - first:
+      213: -5865418824128674159
+    second: factory_tileset_transparent_6
+  - first:
+      213: -5675227771798545933
+    second: factory_tileset_transparent_7
+  - first:
+      213: 1889483477675002031
+    second: factory_tileset_transparent_8
+  - first:
+      213: -1984273449869308721
+    second: factory_tileset_transparent_9
+  - first:
+      213: 5639584136534824896
+    second: factory_tileset_transparent_10
+  - first:
+      213: 6152610744965973263
+    second: factory_tileset_transparent_11
+  - first:
+      213: 7088748990010015612
+    second: factory_tileset_transparent_12
+  - first:
+      213: -315590677519348088
+    second: factory_tileset_transparent_13
+  - first:
+      213: -3315955731294757909
+    second: factory_tileset_transparent_14
+  - first:
+      213: 4937747185653658941
+    second: factory_tileset_transparent_15
+  - first:
+      213: -5087613730850375009
+    second: factory_tileset_transparent_16
+  - first:
+      213: -5284114559172254952
+    second: factory_tileset_transparent_17
+  - first:
+      213: -699437907154229605
+    second: factory_tileset_transparent_18
+  - first:
+      213: -368071831127045544
+    second: factory_tileset_transparent_19
+  - first:
+      213: 6735464232927730384
+    second: factory_tileset_transparent_20
+  - first:
+      213: 3302403833199137228
+    second: factory_tileset_transparent_21
+  - first:
+      213: -3322635460804090336
+    second: factory_tileset_transparent_22
+  - first:
+      213: -7391461790031335148
+    second: factory_tileset_transparent_23
+  - first:
+      213: 3803871710942393809
+    second: factory_tileset_transparent_24
+  - first:
+      213: -7150752252964417599
+    second: factory_tileset_transparent_25
+  - first:
+      213: 587212687023530557
+    second: factory_tileset_transparent_26
+  - first:
+      213: 7278649791683077663
+    second: factory_tileset_transparent_27
+  - first:
+      213: -5436923149830245611
+    second: factory_tileset_transparent_28
+  - first:
+      213: -2602948403636304577
+    second: factory_tileset_transparent_29
+  - first:
+      213: -8851714803737381247
+    second: factory_tileset_transparent_30
+  - first:
+      213: 4574892651606904831
+    second: factory_tileset_transparent_31
+  - first:
+      213: -1369120392105514905
+    second: factory_tileset_transparent_32
+  - first:
+      213: 4871281811854322394
+    second: factory_tileset_transparent_33
+  - first:
+      213: 3307581984167941848
+    second: factory_tileset_transparent_34
+  - first:
+      213: 8612947523307728895
+    second: factory_tileset_transparent_35
+  - first:
+      213: -8152042441996166427
+    second: factory_tileset_transparent_36
+  - first:
+      213: -1781917803591284039
+    second: factory_tileset_transparent_37
+  - first:
+      213: -2731364378098828205
+    second: factory_tileset_transparent_38
+  - first:
+      213: 8539046779788149380
+    second: factory_tileset_transparent_39
+  - first:
+      213: 8273306834167779334
+    second: factory_tileset_transparent_40
+  - first:
+      213: -8794333787725440210
+    second: factory_tileset_transparent_41
+  - first:
+      213: -827090174224189077
+    second: factory_tileset_transparent_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: factory_tileset_transparent_0
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 347
+        width: 42
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77d2b7343dc36d00800000000000000
+      internalID: 964840369343879034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_1
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 347
+        width: 166
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c9981ee4017e710800000000000000
+      internalID: 1722363313469889591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_2
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 347
+        width: 51
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6baa09337f44c010800000000000000
+      internalID: 1208177956338969450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_3
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 347
+        width: 113
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d40d83a55bc325f0800000000000000
+      internalID: -782558341555747630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_4
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 525
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f0da0cc79c7ff90800000000000000
+      internalID: -6919840764785782918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_5
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 347
+        width: 28
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d28ca1ce4c3a9db0800000000000000
+      internalID: -4784445345173306672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_6
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 347
+        width: 170
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196cbe0e7a8d99ea0800000000000000
+      internalID: -5865418824128674159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_7
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 347
+        width: 30
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f91482096a8d31b0800000000000000
+      internalID: -5675227771798545933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 347
+        width: 124
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8c9c7463bc83a10800000000000000
+      internalID: 1889483477675002031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_9
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 347
+        width: 131
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc0d4b7fc17674e0800000000000000
+      internalID: -1984273449869308721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_10
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 347
+        width: 82
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7161374e3d34e40800000000000000
+      internalID: 5639584136534824896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_11
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 347
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05c2f6efd6726550800000000000000
+      internalID: 6152610744965973263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_12
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 347
+        width: 7
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fb47b06ab406260800000000000000
+      internalID: 7088748990010015612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_13
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 347
+        width: 40
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ec80c63fbce9bf0800000000000000
+      internalID: -315590677519348088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_14
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 347
+        width: 174
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb5141c4db5bf1d0800000000000000
+      internalID: -3315955731294757909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_15
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 347
+        width: 36
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35329f67e6668440800000000000000
+      internalID: 4937747185653658941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_16
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 347
+        width: 36
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a7342644a2569b0800000000000000
+      internalID: -5087613730850375009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_17
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 347
+        width: 129
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813611c0ecd0ba6b0800000000000000
+      internalID: -5284114559172254952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 179
+        width: 34
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9621a1ede81b46f0800000000000000
+      internalID: -699437907154229605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_19
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 179
+        width: 36
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a48d5ae9854eaf0800000000000000
+      internalID: -368071831127045544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_20
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 179
+        width: 207
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da9109a80d297d50800000000000000
+      internalID: 6735464232927730384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_21
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 179
+        width: 36
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc119b61ace74dd20800000000000000
+      internalID: 3302403833199137228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 179
+        width: 125
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026e7a807a0a3e1d0800000000000000
+      internalID: -3322635460804090336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_23
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 179
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4113f42e9a04c6990800000000000000
+      internalID: -7391461790031335148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_24
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 179
+        width: 95
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5f0e5da211ac430800000000000000
+      internalID: 3803871710942393809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_25
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 179
+        width: 34
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf4b3556bc63cc90800000000000000
+      internalID: -7150752252964417599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_26
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 179
+        width: 46
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32e3a1e3d2362800800000000000000
+      internalID: 587212687023530557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_27
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 179
+        width: 36
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16adbdeb65f20560800000000000000
+      internalID: 7278649791683077663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_28
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 179
+        width: 28
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5133547833b2c84b0800000000000000
+      internalID: -5436923149830245611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_29
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 179
+        width: 36
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f358698c73870ebd0800000000000000
+      internalID: -2602948403636304577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_30
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 179
+        width: 48
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186ba2ec844682580800000000000000
+      internalID: -8851714803737381247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_31
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 179
+        width: 16
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff0398b0a84d7f30800000000000000
+      internalID: 4574892651606904831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 83
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768aecdd148effce0800000000000000
+      internalID: -1369120392105514905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_33
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 16
+        width: 82
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adae56caff44a9340800000000000000
+      internalID: 4871281811854322394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_34
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 16
+        width: 81
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6dfcf4a44e6ed20800000000000000
+      internalID: 3307581984167941848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_35
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 16
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff66db9326578770800000000000000
+      internalID: 8612947523307728895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_36
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 16
+        width: 74
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea19e227902ede80800000000000000
+      internalID: -8152042441996166427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_37
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 88
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba4ff9d23b5547e0800000000000000
+      internalID: -1781917803591284039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_38
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 16
+        width: 19
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c734bc19e381ad0800000000000000
+      internalID: -2731364378098828205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_39
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 16
+        width: 131
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48247bdedc9c08670800000000000000
+      internalID: 8539046779788149380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_40
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 16
+        width: 99
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600d1685bb0b0d270800000000000000
+      internalID: 8273306834167779334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_41
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 16
+        width: 100
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bd862b30044f580800000000000000
+      internalID: -8794333787725440210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: factory_tileset_transparent_42
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 16
+        width: 110
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69b6206ed59584f0800000000000000
+      internalID: -827090174224189077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a4d221aa40af1e1449d07a932c336b13
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      factory_tileset_transparent_0: 964840369343879034
+      factory_tileset_transparent_1: 1722363313469889591
+      factory_tileset_transparent_10: 5639584136534824896
+      factory_tileset_transparent_11: 6152610744965973263
+      factory_tileset_transparent_12: 7088748990010015612
+      factory_tileset_transparent_13: -315590677519348088
+      factory_tileset_transparent_14: -3315955731294757909
+      factory_tileset_transparent_15: 4937747185653658941
+      factory_tileset_transparent_16: -5087613730850375009
+      factory_tileset_transparent_17: -5284114559172254952
+      factory_tileset_transparent_18: -699437907154229605
+      factory_tileset_transparent_19: -368071831127045544
+      factory_tileset_transparent_2: 1208177956338969450
+      factory_tileset_transparent_20: 6735464232927730384
+      factory_tileset_transparent_21: 3302403833199137228
+      factory_tileset_transparent_22: -3322635460804090336
+      factory_tileset_transparent_23: -7391461790031335148
+      factory_tileset_transparent_24: 3803871710942393809
+      factory_tileset_transparent_25: -7150752252964417599
+      factory_tileset_transparent_26: 587212687023530557
+      factory_tileset_transparent_27: 7278649791683077663
+      factory_tileset_transparent_28: -5436923149830245611
+      factory_tileset_transparent_29: -2602948403636304577
+      factory_tileset_transparent_3: -782558341555747630
+      factory_tileset_transparent_30: -8851714803737381247
+      factory_tileset_transparent_31: 4574892651606904831
+      factory_tileset_transparent_32: -1369120392105514905
+      factory_tileset_transparent_33: 4871281811854322394
+      factory_tileset_transparent_34: 3307581984167941848
+      factory_tileset_transparent_35: 8612947523307728895
+      factory_tileset_transparent_36: -8152042441996166427
+      factory_tileset_transparent_37: -1781917803591284039
+      factory_tileset_transparent_38: -2731364378098828205
+      factory_tileset_transparent_39: 8539046779788149380
+      factory_tileset_transparent_4: -6919840764785782918
+      factory_tileset_transparent_40: 8273306834167779334
+      factory_tileset_transparent_41: -8794333787725440210
+      factory_tileset_transparent_42: -827090174224189077
+      factory_tileset_transparent_5: -4784445345173306672
+      factory_tileset_transparent_6: -5865418824128674159
+      factory_tileset_transparent_7: -5675227771798545933
+      factory_tileset_transparent_8: 1889483477675002031
+      factory_tileset_transparent_9: -1984273449869308721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
