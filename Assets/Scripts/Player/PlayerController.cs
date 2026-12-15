@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -15,6 +16,9 @@ public class PlayerController : MonoBehaviour
     [Header("Input Actions")]
     [SerializeField] private InputActionAsset inputActionAsset;
 
+    [Header("Ladder")]
+    [SerializeField] private float climbSpeed = 4f;
+
     private Rigidbody2D rb;
     private HealthSystem healthSystem;
     private KnockbackSystem knockbackSystem;
@@ -24,7 +28,10 @@ public class PlayerController : MonoBehaviour
     private InputAction jumpAction;
     private InputAction attackAction;
     private Vector2 moveInput;
+    private readonly HashSet<LadderClimbZone> ladderZones = new HashSet<LadderClimbZone>();
     private bool isGrounded;
+    private bool isClimbing;
+    private float gravityScaleBeforeClimbing;
     private bool facingRight;
     private bool isDead;
 
@@ -36,6 +43,7 @@ public class PlayerController : MonoBehaviour
     private static readonly int Dead = Animator.StringToHash("Dead");
 
     public bool IsGrounded => isGrounded;
+    public bool IsClimbing => isClimbing;
     public bool FacingRight => facingRight;
     public bool IsDead => isDead;
     public HealthSystem Health => healthSystem;
@@ -84,6 +92,9 @@ public class PlayerController : MonoBehaviour
 
     private void OnDisable()
     {
+        StopClimbing();
+        ladderZones.Clear();
+
         if (healthSystem != null)
         {
             healthSystem.OnDamageTaken.RemoveListener(OnDamaged);
@@ -138,9 +149,22 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (isDead || knockbackSystem.IsKnockedBack) return;
+        if (isDead || knockbackSystem.IsKnockedBack)
+        {
+            StopClimbing();
+            return;
+        }
 
         float speed = data != null ? data.moveSpeed : 7f;
+        if (!isClimbing && ladderZones.Count > 0 && Mathf.Abs(moveInput.y) > 0.1f)
+            StartClimbing();
+
+        if (isClimbing)
+        {
+            rb.linearVelocity = new Vector2(moveInput.x * speed, moveInput.y * climbSpeed);
+            return;
+        }
+
         rb.linearVelocity = new Vector2(moveInput.x * speed, rb.linearVelocity.y);
     }
 
@@ -160,12 +184,23 @@ public class PlayerController : MonoBehaviour
     private void ReadMovement()
     {
         moveInput = moveAction != null ? moveAction.ReadValue<Vector2>() : Vector2.zero;
-        if (moveInput.x != 0f || Keyboard.current == null) return;
+        if (Keyboard.current == null) return;
 
-        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
-            moveInput.x = -1f;
-        else if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
-            moveInput.x = 1f;
+        if (Mathf.Approximately(moveInput.x, 0f))
+        {
+            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+                moveInput.x = -1f;
+            else if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+                moveInput.x = 1f;
+        }
+
+        if (Mathf.Approximately(moveInput.y, 0f))
+        {
+            if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
+                moveInput.y = 1f;
+            else if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
+                moveInput.y = -1f;
+        }
     }
 
     private void OnJump(InputAction.CallbackContext context) => PerformJump();
@@ -173,11 +208,49 @@ public class PlayerController : MonoBehaviour
 
     public void PerformJump()
     {
-        if (!isDead && isGrounded && !knockbackSystem.IsKnockedBack)
+        if (isDead || knockbackSystem.IsKnockedBack) return;
+
+        if (isClimbing)
+        {
+            StopClimbing();
+            float ladderJumpForce = data != null ? data.jumpForce : 12f;
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, ladderJumpForce);
+            return;
+        }
+
+        if (isGrounded)
         {
             float jumpForce = data != null ? data.jumpForce : 12f;
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        LadderClimbZone zone = other.GetComponent<LadderClimbZone>();
+        if (zone != null) ladderZones.Add(zone);
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        LadderClimbZone zone = other.GetComponent<LadderClimbZone>();
+        if (zone != null && ladderZones.Remove(zone) && ladderZones.Count == 0)
+            StopClimbing();
+    }
+
+    private void StartClimbing()
+    {
+        isClimbing = true;
+        gravityScaleBeforeClimbing = rb.gravityScale;
+        rb.gravityScale = 0f;
+    }
+
+    private void StopClimbing()
+    {
+        if (!isClimbing) return;
+
+        isClimbing = false;
+        if (rb != null) rb.gravityScale = gravityScaleBeforeClimbing;
     }
 
     public void PerformAttack()
@@ -201,6 +274,7 @@ public class PlayerController : MonoBehaviour
     private void OnDied()
     {
         isDead = true;
+        StopClimbing();
         rb.linearVelocity = Vector2.zero;
         if (animator != null) animator.SetBool(Dead, true);
     }

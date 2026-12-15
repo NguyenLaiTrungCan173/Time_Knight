@@ -110,8 +110,8 @@ public class CameraFollow : MonoBehaviour
 
     private void UpdateGroundHeight()
     {
-        // Keep the last floor height while airborne; update it only while grounded.
-        if (playerController != null && playerController.IsGrounded)
+        // Keep the last floor height while airborne, but follow vertical movement while climbing.
+        if (playerController != null && (playerController.IsGrounded || playerController.IsClimbing))
             fixedCameraY = target.position.y + offset.y;
 
         if (useBounds)
