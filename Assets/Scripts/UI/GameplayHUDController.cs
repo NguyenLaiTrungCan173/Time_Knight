@@ -9,8 +9,8 @@ using UnityEngine.SceneManagement;
 /// - Top-Left: 12-tick Clock Energy dial (left of HP), Heart-based Health bar (5..10 hearts, 20 HP/heart),
 ///   Active Item slot + quantity directly below Health, and Time Shards directly below Active Item.
 /// - Top-Right: Slums Key 1 & Key 2 progression badges.
-/// - Top-Center: Metroidvania Area Banner synced with SlumRoomCameraManager.
-/// - Bottom-Center: Boss Health Bar & Interaction Prompt ([F]).
+/// - Top-Center: Metroidvania Area Banner & Boss Health Bar (auto-hides Area Banner while Boss Bar is active).
+/// - Bottom-Center: Interaction Prompt ([F]).
 /// - Bottom-Left: GDD default controls bar.
 /// </summary>
 public class GameplayHUDController : MonoBehaviour
@@ -27,6 +27,7 @@ public class GameplayHUDController : MonoBehaviour
     public static GameplayHUDController Instance { get; private set; }
     public float CurrentHealth => currentHealth;
     public float MaxHealth => maxHealth;
+    public bool IsBossBarVisible => bossBarGroup != null && bossBarGroup.alpha > 0.01f;
 
     [Header("12-Tick Energy Clock (Top-Left, Left of Hearts)")]
     [SerializeField] private UnityEngine.UI.Image clockEnergyRing;
@@ -72,7 +73,7 @@ public class GameplayHUDController : MonoBehaviour
     [SerializeField] private TMP_Text areaSubtitleText;
     [SerializeField] private float areaBannerHoldSeconds = 2.4f;
 
-    [Header("Boss Bar (Bottom-Center)")]
+    [Header("Boss Bar (Top-Center)")]
     [SerializeField] private CanvasGroup bossBarGroup;
     [SerializeField] private TMP_Text bossNameText;
     [SerializeField] private TMP_Text bossSubtitleText;
@@ -164,6 +165,7 @@ public class GameplayHUDController : MonoBehaviour
         SetActiveItem(startingActiveItem, startingActiveItemCount);
         RefreshWorldProgress();
 
+        EnsureBossBarTopCenter();
         SetCanvasGroupInstant(bossBarGroup, 0f, false);
         SetCanvasGroupInstant(toastGroup, 0f, false);
         SetCanvasGroupInstant(interactPromptGroup, 0f, false);
@@ -480,6 +482,7 @@ public class GameplayHUDController : MonoBehaviour
     public void ShowAreaBanner(string title, string subtitle)
     {
         if (areaBannerGroup == null) return;
+        if (bossBarGroup != null && bossBarGroup.alpha > 0.01f) return;
         if (areaTitleText != null) areaTitleText.text = title;
         if (areaSubtitleText != null) areaSubtitleText.text = subtitle;
 
@@ -499,6 +502,16 @@ public class GameplayHUDController : MonoBehaviour
     public void ShowBossBar(string bossName, string subtitle, float currentHp, float maxHp)
     {
         if (bossBarGroup == null) return;
+        EnsureBossBarTopCenter();
+
+        // Ẩn Area Banner nếu đang hiển thị để tránh chồng lên thanh máu Boss ở top-center
+        if (areaBannerCoroutine != null)
+        {
+            StopCoroutine(areaBannerCoroutine);
+            areaBannerCoroutine = null;
+        }
+        SetCanvasGroupInstant(areaBannerGroup, 0f, false);
+
         if (bossNameText != null) bossNameText.text = bossName;
         if (bossSubtitleText != null) bossSubtitleText.text = subtitle;
 
@@ -512,6 +525,17 @@ public class GameplayHUDController : MonoBehaviour
         SetCanvasGroupInstant(bossBarGroup, 1f, false);
     }
 
+    private void EnsureBossBarTopCenter()
+    {
+        if (bossBarGroup == null) return;
+        RectTransform rt = bossBarGroup.GetComponent<RectTransform>();
+        if (rt == null) return;
+        rt.anchorMin = new Vector2(0.5f, 1f);
+        rt.anchorMax = new Vector2(0.5f, 1f);
+        rt.pivot = new Vector2(0.5f, 1f);
+        rt.anchoredPosition = new Vector2(0f, -24f);
+    }
+
     public void UpdateBossHealth(float currentHp, float maxHp)
     {
         float ratio = Mathf.Clamp01(currentHp / Mathf.Max(1f, maxHp));
@@ -522,6 +546,7 @@ public class GameplayHUDController : MonoBehaviour
 
     public void HideBossBar()
     {
+        EnsureBossBarTopCenter();
         SetCanvasGroupInstant(bossBarGroup, 0f, false);
     }
 

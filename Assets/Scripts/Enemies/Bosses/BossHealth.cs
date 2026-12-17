@@ -17,8 +17,9 @@ public class BossHealth : MonoBehaviour, IDamageable
     [SerializeField] private Color hitFlashColor = new Color(1f, 0.25f, 0.25f, 1f);
     [SerializeField] private float destroyDelay = 1.8f;
 
-    [Header("2. Thanh máu UI (Slider trên đầu Boss)")]
+    [Header("2. Thanh máu UI (tắt Slider trên đầu để dùng chung thanh máu Boss top-center trên HUD)")]
     [SerializeField] private Slider healthSlider;
+    [SerializeField] private bool showOverheadWorldSlider = false;
 
     private bool isDead = false;
     private bool hudShown = false;
@@ -49,12 +50,46 @@ public class BossHealth : MonoBehaviour, IDamageable
         {
             healthSlider.maxValue = maxHealth;
             healthSlider.value = currentHealth;
+            if (!showOverheadWorldSlider)
+            {
+                Canvas worldCanvas = healthSlider.GetComponentInParent<Canvas>();
+                if (worldCanvas != null && worldCanvas.transform.IsChildOf(transform))
+                {
+                    worldCanvas.gameObject.SetActive(false);
+                }
+                else
+                {
+                    healthSlider.gameObject.SetActive(false);
+                }
+            }
         }
     }
 
     private void OnEnable()
     {
-        if (!hudShown && GameplayHUDController.Instance != null)
+        if (isDead) return;
+        ShowHudBossBarIfNeeded();
+    }
+
+    private void Start()
+    {
+        if (isDead) return;
+        ShowHudBossBarIfNeeded();
+    }
+
+    private void OnDisable()
+    {
+        hudShown = false;
+        if (!isDead && GameplayHUDController.Instance != null)
+        {
+            GameplayHUDController.Instance.HideBossBar();
+        }
+    }
+
+    private void ShowHudBossBarIfNeeded()
+    {
+        if (GameplayHUDController.Instance == null) return;
+        if (!hudShown || !GameplayHUDController.Instance.IsBossBarVisible)
         {
             hudShown = true;
             GameplayHUDController.Instance.ShowBossBar("QUÁI VẬT CƠ KHÍ", "BOSS KHU NHÀ MÁY", currentHealth, maxHealth);
@@ -77,11 +112,7 @@ public class BossHealth : MonoBehaviour, IDamageable
         if (healthSlider != null) healthSlider.value = currentHealth;
         if (GameplayHUDController.Instance != null)
         {
-            if (!hudShown)
-            {
-                hudShown = true;
-                GameplayHUDController.Instance.ShowBossBar("QUÁI VẬT CƠ KHÍ", "BOSS KHU NHÀ MÁY", currentHealth, maxHealth);
-            }
+            ShowHudBossBarIfNeeded();
             GameplayHUDController.Instance.UpdateBossHealth(currentHealth, maxHealth);
         }
 
