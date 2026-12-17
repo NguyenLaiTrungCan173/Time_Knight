@@ -68,9 +68,20 @@ public static class SaveSystem
         return true;
     }
 
-    public static void DeleteSlot(int slotIndex)
+    public static bool DeleteSlot(int slotIndex)
     {
-        string path = GetSlotPath(slotIndex);
-        if (File.Exists(path)) File.Delete(path);
+        try
+        {
+            string path = GetSlotPath(slotIndex);
+            if (!File.Exists(path)) return false;
+            File.Delete(path);
+            Debug.Log($"[SaveSystem] Deleted Slot {slotIndex} ({path}).");
+            return true;
+        }
+        catch (Exception ex)
+        {
+            Debug.LogWarning($"[SaveSystem] Failed to delete slot {slotIndex}: {ex.Message}");
+            return false;
+        }
     }
 }
