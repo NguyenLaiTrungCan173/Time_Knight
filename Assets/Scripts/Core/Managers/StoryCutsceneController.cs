@@ -487,7 +487,7 @@ public class StoryCutsceneController : MonoBehaviour
 
             progressFillRt.anchorMax = new Vector2(0f, 1f);
 
-            SFXManager.Play(i == 0 ? "sfx_area_banner" : "sfx_ui_click", 0.72f);
+            if (i > 0) SFXManager.Play("sfx_ui_click", 0.72f);
 
             advanceRequested = false;
             skipRequested = false;

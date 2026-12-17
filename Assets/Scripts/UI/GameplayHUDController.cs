@@ -334,9 +334,8 @@ public class GameplayHUDController : MonoBehaviour
         if (isFull && !wasEnergyFull)
         {
             if (pickupSfx == null) pickupSfx = SFXManager.GetClip("sfx_pickup_item");
-        if (areaBannerSfx == null) areaBannerSfx = SFXManager.GetClip("sfx_area_banner");
-        if (energyFullTingSfx == null) energyFullTingSfx = SFXManager.GetClip("sfx_clock_full_ting");
-        PlaySfx(energyFullTingSfx);
+            if (energyFullTingSfx == null) energyFullTingSfx = SFXManager.GetClip("sfx_clock_full_ting");
+            PlaySfx(energyFullTingSfx);
             if (clockRootRect != null && gameObject.activeInHierarchy)
             {
                 StartCoroutine(PopScaleRoutine(clockRootRect, 1.09f, 0.22f));
@@ -485,8 +484,6 @@ public class GameplayHUDController : MonoBehaviour
         if (bossBarGroup != null && bossBarGroup.alpha > 0.01f) return;
         if (areaTitleText != null) areaTitleText.text = title;
         if (areaSubtitleText != null) areaSubtitleText.text = subtitle;
-
-        PlaySfx(areaBannerSfx);
 
         if (areaBannerCoroutine != null) StopCoroutine(areaBannerCoroutine);
         if (gameObject.activeInHierarchy)
@@ -663,7 +660,6 @@ public class GameplayHUDController : MonoBehaviour
     private void PlaySfx(AudioClip clip)
     {
         if (pickupSfx == null) pickupSfx = SFXManager.GetClip("sfx_pickup_item");
-        if (areaBannerSfx == null) areaBannerSfx = SFXManager.GetClip("sfx_area_banner");
         if (energyFullTingSfx == null) energyFullTingSfx = SFXManager.GetClip("sfx_clock_full_ting");
         if (clip == null) return;
         if (uiAudioSource != null) uiAudioSource.PlayOneShot(clip, SFXManager.EffectiveSfxVolume);

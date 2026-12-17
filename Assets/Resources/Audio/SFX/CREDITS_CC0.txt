@@ -1,0 +1,16 @@
+Time Knight — Sound Effects (SFX) Credits & License
+32 sound effects in this folder are sourced from Creative Commons Zero (CC0 1.0 Universal — Public Domain) packs on OpenGameArt.org (free for personal and commercial use with no attribution required).
+The remaining 5 clips (sfx_sword_hit, sfx_boss_laser, sfx_player_hurt, sfx_heal_complete, sfx_checkpoint_rest) are Time Knight's original procedural SFX.
+
+CC0 Sources (via OpenGameArt.org):
+1. Kenney — 50 RPG Sound Effects (CC0): https://opengameart.org/content/50-rpg-sound-effects
+2. Kenney — 51 UI Sound Effects (CC0): https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+3. Kenney — 63 Digital Sound Effects (CC0): https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc
+4. artisticdude — RPG Sound Pack (CC0): https://opengameart.org/content/rpg-sound-pack
+5. rubberduck — 80 CC0 RPG SFX (CC0): https://opengameart.org/content/80-cc0-rpg-sfx
+6. rubberduck — 100 CC0 SFX (CC0): https://opengameart.org/content/100-cc0-sfx
+7. rubberduck — 75 CC0 Breaking/Falling/Hit SFX (CC0): https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+8. rubberduck — 50 CC0 Sci-Fi SFX (CC0): https://opengameart.org/content/50-cc0-sci-fi-sfx
+9. StarNinjas — 20 Sword Sound Effects (Attacks and Clashes) (CC0): https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+10. artisticdude — Swishes Sound Pack (CC0): https://opengameart.org/content/swishes-sound-pack
+11. Old Elevator Door (CC0): https://opengameart.org/content/old-elevator-door

@@ -280,7 +280,7 @@ public class EndingController : MonoBehaviour
         }
 
         // Beat 3: Trang Kết cục chính thức (Standard Ending A hoặc True Ending B)
-        SFXManager.Play("sfx_area_banner", 0.85f);
+        SFXManager.Play("sfx_checkpoint_rest", 0.75f);
         Color endAccent = isTrueEnding ? new Color(0.95f, 0.80f, 0.35f, 1f) : new Color(0.72f, 0.78f, 0.88f, 1f);
         Sprite endSp = StoryCutsceneController.LoadStorySprite(
             isTrueEnding ? "Art/Story/Story_EndingB_BeyondTime" : "Art/Story/Story_EndingA_ClockStops");

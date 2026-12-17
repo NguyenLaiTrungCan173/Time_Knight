@@ -4,7 +4,7 @@ using UnityEngine;
 /// <summary>
 /// Quản lý phát Sound Effects (SFX) toàn cục cho Time Knight:
 /// - Tự khởi tạo bằng RuntimeInitializeOnLoadMethod (DontDestroyOnLoad), không cần đặt tay trong từng scene.
-/// - Tự nạp & cache AudioClip từ Assets/Resources/Audio/SFX/<clipName>.wav.
+/// - Tự nạp & cache AudioClip từ Assets/Resources/Audio/SFX/<clipName>.(wav|ogg|mp3).
 /// - Tự đồng bộ âm lượng theo Settings_MasterVolume * Settings_SfxVolume.
 /// </summary>
 public class SFXManager : MonoBehaviour
