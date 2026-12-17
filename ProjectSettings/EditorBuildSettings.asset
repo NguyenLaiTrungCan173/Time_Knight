@@ -39,9 +39,6 @@ EditorBuildSettings:
     path: Assets/Scenes/Levels/Factory/Level105.unity
     guid: 450fa75f9f20eb74386256d46ed6ec18
   - enabled: 1
-    path: Assets/Scenes/Levels/RichDistrict/RichDistrictMap.unity
-    guid: 83ad39ef70a24dcab35c74ba82e6d11c
-  - enabled: 1
     path: Assets/Scenes/Levels/RichDistrict/RichDistrict_Outdoor.unity
     guid: 304fa0c0cf0cb964aa9607e659fcd10b
   - enabled: 1
