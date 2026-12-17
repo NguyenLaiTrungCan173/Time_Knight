@@ -1,0 +1,115 @@
+{
+  "image": "sprite_asset_1024px_2x3_1792418751430.png",
+  "format": "grid-atlas",
+  "cellSize": 1024,
+  "frameCount": 6,
+  "columns": 2,
+  "rows": 3,
+  "width": 2048,
+  "height": 3072,
+  "fps": 5,
+  "maxTextureSize": 2048,
+  "frames": [
+    {
+      "index": 0,
+      "name": "frame_00",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    },
+    {
+      "index": 1,
+      "name": "frame_01",
+      "x": 1024,
+      "y": 0,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    },
+    {
+      "index": 2,
+      "name": "frame_02",
+      "x": 0,
+      "y": 1024,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    },
+    {
+      "index": 3,
+      "name": "frame_03",
+      "x": 1024,
+      "y": 1024,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    },
+    {
+      "index": 4,
+      "name": "frame_04",
+      "x": 0,
+      "y": 2048,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    },
+    {
+      "index": 5,
+      "name": "frame_05",
+      "x": 1024,
+      "y": 2048,
+      "w": 1024,
+      "h": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      },
+      "duration": 0.2
+    }
+  ],
+  "instructions": {
+    "pt": {
+      "format": "PNG grid-atlas + JSON de metadados",
+      "image": "sprite_asset_1024px_2x3_1792418751430.png",
+      "specifications": "Celula 1024x1024px, grade 2 colunas x 3 linhas, atlas final 2048x3072px, 6 frames, 5 FPS sugerido.",
+      "usage": "Importe o PNG na engine, corte por grade usando 1024x1024px e leia os frames da esquerda para a direita e de cima para baixo. Use nearest/point filtering para pixel art e desative compressao com perdas para preservar qualidade.",
+      "pivot": "Centro inferior (0.5, 1)"
+    },
+    "en": {
+      "format": "PNG grid-atlas + JSON metadata",
+      "image": "sprite_asset_1024px_2x3_1792418751430.png",
+      "specifications": "Cell 1024x1024px, grid 2 columns x 3 rows, final atlas 2048x3072px, 6 frames, suggested 5 FPS.",
+      "usage": "Import the PNG into your engine, slice it as a 1024x1024px grid, then read frames left to right and top to bottom. Use nearest/point filtering for pixel art and avoid lossy compression to preserve quality.",
+      "pivot": "Bottom center (0.5, 1)"
+    },
+    "es": {
+      "format": "PNG grid-atlas + JSON de metadatos",
+      "image": "sprite_asset_1024px_2x3_1792418751430.png",
+      "specifications": "Celda 1024x1024px, cuadricula 2 columnas x 3 filas, atlas final 2048x3072px, 6 frames, 5 FPS sugerido.",
+      "usage": "Importa el PNG en tu engine, cortalo como una cuadricula de 1024x1024px y lee los frames de izquierda a derecha y de arriba hacia abajo. Usa nearest/point filtering para pixel art y evita compresion con perdida para preservar la calidad.",
+      "pivot": "Centro inferior (0.5, 1)"
+    }
+  }
+}

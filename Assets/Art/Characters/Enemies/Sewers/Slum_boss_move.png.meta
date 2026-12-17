@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 83fcb0da2f97bf8459e84cdbca3b5cd1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -954233786599396540
+    second: Slum_boss_move_0
+  - first:
+      213: -8623115855209654193
+    second: Slum_boss_move_1
+  - first:
+      213: -193324169308249024
+    second: Slum_boss_move_2
+  - first:
+      213: -4927839924323455353
+    second: Slum_boss_move_3
+  - first:
+      213: -1427747316399610872
+    second: Slum_boss_move_4
+  - first:
+      213: -2537677404310111069
+    second: Slum_boss_move_5
+  - first:
+      213: 8299642176208170018
+    second: Slum_boss_move_6
+  - first:
+      213: 5412076267677592178
+    second: Slum_boss_move_7
+  - first:
+      213: -1812094794135808012
+    second: Slum_boss_move_8
+  - first:
+      213: 7223394150192344317
+    second: Slum_boss_move_9
+  - first:
+      213: 3187430830936857256
+    second: Slum_boss_move_10
+  - first:
+      213: 1655073944353063562
+    second: Slum_boss_move_11
+  - first:
+      213: -708933890550436082
+    second: Slum_boss_move_12
+  - first:
+      213: 5597187703018912312
+    second: Slum_boss_move_13
+  - first:
+      213: 4868581125789445516
+    second: Slum_boss_move_14
+  - first:
+      213: -5710636441643222528
+    second: Slum_boss_move_15
+  - first:
+      213: -3745598097492702691
+    second: Slum_boss_move_16
+  - first:
+      213: 116023035945375609
+    second: Slum_boss_move_17
+  - first:
+      213: -1176872894416631883
+    second: Slum_boss_move_18
+  - first:
+      213: 5792860295510578455
+    second: Slum_boss_move_19
+  - first:
+      213: 7611157364574753845
+    second: Slum_boss_move_20
+  - first:
+      213: -8992993378281321442
+    second: Slum_boss_move_21
+  - first:
+      213: 6579101959116017612
+    second: Slum_boss_move_22
+  - first:
+      213: -6690345859605654529
+    second: Slum_boss_move_23
+  - first:
+      213: 2237913850525316588
+    second: Slum_boss_move_24
+  - first:
+      213: 3488217738874451102
+    second: Slum_boss_move_25
+  - first:
+      213: -5961428141750308981
+    second: Slum_boss_move_26
+  - first:
+      213: 5480131090293492592
+    second: Slum_boss_move_27
+  - first:
+      213: 792791833190881755
+    second: Slum_boss_move_28
+  - first:
+      213: -8737090075298468981
+    second: Slum_boss_move_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slum_boss_move_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 9
+        width: 231
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b21154d61e1c2f0800000000000000
+      internalID: -954233786599396540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_1
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 237
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48903121d9845880800000000000000
+      internalID: -8623115855209654193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 245
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04462e931bc215df0800000000000000
+      internalID: -193324169308249024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_3
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 236
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e66b892bbcc9bb0800000000000000
+      internalID: -4927839924323455353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_4
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804ebf8516f9f2ce0800000000000000
+      internalID: -1427747316399610872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_5
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac7f8198db58ccd0800000000000000
+      internalID: -2537677404310111069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_6
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 237
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cecbbf5904e2370800000000000000
+      internalID: 8299642176208170018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_7
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 239
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27aae38e0be8b1b40800000000000000
+      internalID: 5412076267677592178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_8
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 239
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f75338b2652ad6e0800000000000000
+      internalID: -1812094794135808012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_9
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 233
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc69da55b6ae3460800000000000000
+      internalID: 7223394150192344317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_10
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 237
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa9e18f3770c3c20800000000000000
+      internalID: 3187430830936857256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_11
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 245
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a824b22cbf008f610800000000000000
+      internalID: 1655073944353063562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_12
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 236
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f6184f16c5926f0800000000000000
+      internalID: -708933890550436082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_13
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a70ab8f843dad40800000000000000
+      internalID: 5597187703018912312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_14
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8de9d23dbca09340800000000000000
+      internalID: 4868581125789445516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_15
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 237
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a747e996ebfb0b0800000000000000
+      internalID: -5710636441643222528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_16
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 8
+        width: 237
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a81971066f40cc0800000000000000
+      internalID: -3745598097492702691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_17
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 235
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977594326523c9100800000000000000
+      internalID: 116023035945375609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_18
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 236
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7c28e7658eaafe0800000000000000
+      internalID: -1176872894416631883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_19
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 8
+        width: 231
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7155f533fbf546050800000000000000
+      internalID: 5792860295510578455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_20
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 9
+        width: 228
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53493152c4340a960800000000000000
+      internalID: 7611157364574753845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_21
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 236
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c0a1c5b28723380800000000000000
+      internalID: -8992993378281321442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_22
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 9
+        width: 224
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfcf2ecf5aad4b50800000000000000
+      internalID: 6579101959116017612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_23
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 224
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff313bd33ed1723a0800000000000000
+      internalID: -6690345859605654529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_24
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 8
+        width: 227
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5fc724acaae0f10800000000000000
+      internalID: 2237913850525316588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_25
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 235
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94f3d85d83a86030800000000000000
+      internalID: 3488217738874451102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_26
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 236
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fa4f8a0b0c44da0800000000000000
+      internalID: -5961428141750308981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_27
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 8
+        width: 230
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b848f01365d0c40800000000000000
+      internalID: 5480131090293492592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_28
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 9
+        width: 234
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd95c2ec8ff800b00800000000000000
+      internalID: 792791833190881755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slum_boss_move_29
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 236
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b6e3b1ede9fb680800000000000000
+      internalID: -8737090075298468981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slum_boss_move_0: -954233786599396540
+      Slum_boss_move_1: -8623115855209654193
+      Slum_boss_move_10: 3187430830936857256
+      Slum_boss_move_11: 1655073944353063562
+      Slum_boss_move_12: -708933890550436082
+      Slum_boss_move_13: 5597187703018912312
+      Slum_boss_move_14: 4868581125789445516
+      Slum_boss_move_15: -5710636441643222528
+      Slum_boss_move_16: -3745598097492702691
+      Slum_boss_move_17: 116023035945375609
+      Slum_boss_move_18: -1176872894416631883
+      Slum_boss_move_19: 5792860295510578455
+      Slum_boss_move_2: -193324169308249024
+      Slum_boss_move_20: 7611157364574753845
+      Slum_boss_move_21: -8992993378281321442
+      Slum_boss_move_22: 6579101959116017612
+      Slum_boss_move_23: -6690345859605654529
+      Slum_boss_move_24: 2237913850525316588
+      Slum_boss_move_25: 3488217738874451102
+      Slum_boss_move_26: -5961428141750308981
+      Slum_boss_move_27: 5480131090293492592
+      Slum_boss_move_28: 792791833190881755
+      Slum_boss_move_29: -8737090075298468981
+      Slum_boss_move_3: -4927839924323455353
+      Slum_boss_move_4: -1427747316399610872
+      Slum_boss_move_5: -2537677404310111069
+      Slum_boss_move_6: 8299642176208170018
+      Slum_boss_move_7: 5412076267677592178
+      Slum_boss_move_8: -1812094794135808012
+      Slum_boss_move_9: 7223394150192344317
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

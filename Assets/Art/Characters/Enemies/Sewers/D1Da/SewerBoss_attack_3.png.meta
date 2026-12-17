@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: 7670e2025b4b11848bc7527ec5c787a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7809039821441873862
+    second: SewerBoss_attack_3_0
+  - first:
+      213: 374444736909750456
+    second: SewerBoss_attack_3_1
+  - first:
+      213: -6847963722781985273
+    second: SewerBoss_attack_3_2
+  - first:
+      213: 6510799986954426816
+    second: SewerBoss_attack_3_3
+  - first:
+      213: 5264605404286898316
+    second: SewerBoss_attack_3_4
+  - first:
+      213: -6105903379636737663
+    second: SewerBoss_attack_3_5
+  - first:
+      213: -9179977943200035661
+    second: SewerBoss_attack_3_6
+  - first:
+      213: -2071971709261017114
+    second: SewerBoss_attack_3_7
+  - first:
+      213: 7260590978557783668
+    second: SewerBoss_attack_3_8
+  - first:
+      213: 6238818311309683759
+    second: SewerBoss_attack_3_9
+  - first:
+      213: -9203866839998041829
+    second: SewerBoss_attack_3_10
+  - first:
+      213: 120731648253385584
+    second: SewerBoss_attack_3_11
+  - first:
+      213: -4839420117336345107
+    second: SewerBoss_attack_3_12
+  - first:
+      213: -4889903879239837565
+    second: SewerBoss_attack_3_13
+  - first:
+      213: 2050130276320062223
+    second: SewerBoss_attack_3_14
+  - first:
+      213: 4311291102829866358
+    second: SewerBoss_attack_3_15
+  - first:
+      213: 553860191922395465
+    second: SewerBoss_attack_3_16
+  - first:
+      213: 8609187032425252456
+    second: SewerBoss_attack_3_17
+  - first:
+      213: -1903260015184400535
+    second: SewerBoss_attack_3_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_0
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 36
+        width: 234
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38c31e08a7b0a390800000000000000
+      internalID: -7809039821441873862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_1
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 36
+        width: 351
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0358b118b423500800000000000000
+      internalID: 374444736909750456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_2
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 21
+        width: 406
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70671d4b64527f0a0800000000000000
+      internalID: -6847963722781985273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_3
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 35
+        width: 525
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9590aa7120b5a50800000000000000
+      internalID: 6510799986954426816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_4
+      rect:
+        serializedVersion: 2
+        x: 3551
+        y: 36
+        width: 436
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c805f1dd8b2af0940800000000000000
+      internalID: 5264605404286898316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_5
+      rect:
+        serializedVersion: 2
+        x: 4268
+        y: 280
+        width: 87
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18925e70a39734ba0800000000000000
+      internalID: -6105903379636737663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_6
+      rect:
+        serializedVersion: 2
+        x: 4374
+        y: 262
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc04a1c2ba2a9080800000000000000
+      internalID: -9179977943200035661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_7
+      rect:
+        serializedVersion: 2
+        x: 4810
+        y: 253
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef86dc45b0ee33e0800000000000000
+      internalID: -2071971709261017114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_8
+      rect:
+        serializedVersion: 2
+        x: 4943
+        y: 289
+        width: 55
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ea758d60dc2c460800000000000000
+      internalID: 7260590978557783668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_9
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 36
+        width: 232
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ce0df033cb49650800000000000000
+      internalID: 6238818311309683759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_10
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 36
+        width: 233
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b117be98fdb454080800000000000000
+      internalID: -9203866839998041829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_11
+      rect:
+        serializedVersion: 2
+        x: 4162
+        y: 204
+        width: 104
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b5a4f5bcceca100800000000000000
+      internalID: 120731648253385584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_12
+      rect:
+        serializedVersion: 2
+        x: 4223
+        y: 37
+        width: 293
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5b94b2b0de6dcb0800000000000000
+      internalID: -4839420117336345107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_13
+      rect:
+        serializedVersion: 2
+        x: 4447
+        y: 180
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388da146452932cb0800000000000000
+      internalID: -4889903879239837565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_14
+      rect:
+        serializedVersion: 2
+        x: 4776
+        y: 37
+        width: 276
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ba45fcf96837c10800000000000000
+      internalID: 2050130276320062223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_15
+      rect:
+        serializedVersion: 2
+        x: 5012
+        y: 239
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67de9737a68c4db30800000000000000
+      internalID: 4311291102829866358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_16
+      rect:
+        serializedVersion: 2
+        x: 5375
+        y: 37
+        width: 231
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94993caf8e4bfa700800000000000000
+      internalID: 553860191922395465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_17
+      rect:
+        serializedVersion: 2
+        x: 4781
+        y: 188
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8664b981ef9f97770800000000000000
+      internalID: 8609187032425252456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SewerBoss_attack_3_18
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 126
+        width: 83
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96faabf99134695e0800000000000000
+      internalID: -1903260015184400535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SewerBoss_attack_3_0: -7809039821441873862
+      SewerBoss_attack_3_1: 374444736909750456
+      SewerBoss_attack_3_10: -9203866839998041829
+      SewerBoss_attack_3_11: 120731648253385584
+      SewerBoss_attack_3_12: -4839420117336345107
+      SewerBoss_attack_3_13: -4889903879239837565
+      SewerBoss_attack_3_14: 2050130276320062223
+      SewerBoss_attack_3_15: 4311291102829866358
+      SewerBoss_attack_3_16: 553860191922395465
+      SewerBoss_attack_3_17: 8609187032425252456
+      SewerBoss_attack_3_18: -1903260015184400535
+      SewerBoss_attack_3_2: -6847963722781985273
+      SewerBoss_attack_3_3: 6510799986954426816
+      SewerBoss_attack_3_4: 5264605404286898316
+      SewerBoss_attack_3_5: -6105903379636737663
+      SewerBoss_attack_3_6: -9179977943200035661
+      SewerBoss_attack_3_7: -2071971709261017114
+      SewerBoss_attack_3_8: 7260590978557783668
+      SewerBoss_attack_3_9: 6238818311309683759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

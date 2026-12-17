@@ -1,13 +1,14 @@
 # THIẾT KẾ CHI TIẾT & BỐI CẢNH NGHỆ THUẬT: KHU CỐNG NGẦM (THE SUBTERRANEAN SEWERS)
 
 > **Thể loại:** 2D Action-Platformer / Metroidvania Sidescroll  
-> **Khu vực:** Khu vực ngầm phụ (Chạy viền quanh đáy toàn bộ bản đồ và bọc ngược lên mép trái thế giới)  
-> **Chủ đề chính:** Nước thải hóa chất, sinh vật biến dị phát quang sinh học, đường ống gang rỉ sét & lối tắt ngầm phi tuyến tính  
-> **Kết nối hình học (Theo bản phác thảo):**  
-> - **Mạn trái:** Trục ống đứng leo lên **Nắp cống trái** sát hiên Nhà khởi đầu  
-> - **Cửa cống Slum:** Cửa van kim loại nối từ góc dưới phải Khu Ổ Chuột  
-> - **Khoang trung tâm:** Hồ axít mênh mông chứa bục thùng phuy chìm dần và đảo đá của Mini-Boss  
-> - **Mạn phải:** Mương xả bùn nóng dẫn tới **Nắp cống ngầm mạn phải** dưới chân Nhà Máy  
+> **Khu vực:** Khu vực ngầm tầng đáy (Chạy ngang bên dưới Khu Ổ Chuột, Thang Máy và Nhà Máy — thiết kế lại theo bản phác thảo mới)  
+> **Chủ đề chính:** Nước thải hóa chất, sinh vật biến dị phát quang sinh học, đường ống gang rỉ sét & vòng kết nối ngầm `Key 1 (Slums) ↔ Cống ↔ Phòng Boss ↔ Nhà Máy`  
+> **Quy chuẩn địa hình:** **100% platform đặc (Solid Ground)** — **không sử dụng platform đi xuyên qua (`PlatformEffector2D`)**  
+> **Kết nối hình học (Theo bản phác thảo mới):**  
+> - **Mạn trái (`SEW-01`):** Cửa từ **`Key 1` (Khu Ổ Chuột)** đi sang phải xuống lòng `Cống`; ngay bên dưới `Key 1` là hốc đáy trái đóng kín tường ngoài (không còn trục ống đứng lên `Nhà`).  
+> - **Khoang trung tâm (`SEW-02`):** Lòng `Cống` rộng chạy ngang dưới `Khu ổ chuột chính` → `Slum Phòng Boss` → `Thang máy`, chứa hồ axit, đảo đá, thùng phuy chìm và hệ quái Cống Ngầm.  
+> - **Góc dưới-phải (`SEW-03` — `Phòng Boss`):** Phòng hộp riêng của Mini-Boss **Sunken Dredger** nằm dưới `Nhà Máy`, có cửa vào ở **dưới-trái** (từ lòng `Cống`) và cửa ra ở **dưới-phải** (sang trục đứng phải).  
+> - **Vòng hành lang chữ ┐ (`SEW-04`):** Bọc **phía trên nóc** và **cạnh phải** `Phòng Boss`, có cửa mũi tên **`↓`** ở góc trên-phải nối trực tiếp với **`Nhà Máy`**, tạo vòng lặp thông sang cả cửa phải `Phòng Boss` lẫn phần trên của khoang `Cống` chính.  
 
 ---
 
@@ -126,20 +127,54 @@ Trong game platformer nền tối, để người chơi không bị nhảy trư�
 
 ---
 
-## 6. CÁC PHÂN KHU HÌNH HỌC THEO BẢN PHÁC THẢO (GEOMETRIC LAYOUT)
+## 6. CÁC PHÂN KHU HÌNH HỌC THEO BẢN PHÁC THẢO MỚI (GEOMETRIC LAYOUT)
 
-Bố cục không gian bám sát **100% bản vẽ tay phác thảo**:
+Bố cục không gian được vẽ lại bám sát **100% bản phác thảo Paint mới nhất** (toàn bộ nền/bệ là **Solid 100%**, không dùng One-Way Platform):
 
-1. **Trục Ống Đứng Mạn Trái (Western Vertical Climb):**
-   * **Đặc điểm sidescroll:** Thiết kế hẹp ngang, cao vút thẳng đứng. Hai vách kim loại song song đo đạc chuẩn cự ly cho kỹ năng **Nhảy bám tường (Wall Jump)**.
-   * **Cơ chế:** Dưới đáy leo lên, chém gãy chốt sắt để mở bung **Nắp cống trái** thông ra ngoài hiên Nhà khởi đầu (Tạo đường tắt lưu game vô giá).
-2. **Cửa Cống Khu Ổ Chuột (Slum Gateway):**
-   * Nằm ở góc dưới phải Slum. Cổng van sắt nặng kéo bằng ròng rọc xích, dòng thác nước thải xối ầm ầm từ trên đổ xuống cống ngầm.
-3. **Khoang Trung Tâm Hồ Axít (Central Acid Cistern):**
-   * Căn phòng lớn nhất trải dài dưới đáy. Đòi hỏi kỹ năng **Nhảy đôi (Double Jump)** để nhảy chuyền qua các bục thùng phuy chìm dần trên mặt hồ axít mênh mông.
-   * Đảo đá ngầm ở trung tâm là đấu trường chạm trán **Mini-Boss Sunken Dredger** (Thợ lặn cổ cầm mỏ neo khổng lồ) để giành lấy **Mảnh Kim Đồng Hồ Cổ**.
-4. **Mương Nước Đáy Chân Nhà Máy & Nắp Cống Phải (Eastern Outflow):**
-   * Vùng tiếp giáp mạn phải dưới chân Nhà Máy. Nước ở đây nóng hơn, lẫn váng dầu máy cháy đen. Có đường leo lên **Nắp cống phải** thông vào tiền sảnh Nhà Máy.
+```text
+                ┌───────────────────┬───────────────────┐                    ┌─────────────────────────────┐
+                │ Khu ổ chuột chính │  Slum Phòng Boss  │     Thang máy      │           Nhà máy        ↓  │
+                ├───────────────────┴───────────────────┘                    ├─────────────────────────┐   │
+     Key 1   ──►│                                                                                      │   │
+┌───────────────┘              KHOANG CỐNG CHÍNH (SEW-02)             ◄══════╪═══ Hành lang nóc (SEW-04)   │
+│  Hốc đáy trái      (Hồ axit, bục đá solid, thùng phuy, quái)               ┌─────────────────────┐   │   │
+│   (SEW-01)                                                                 │                     │   │Trục
+│                                                                     (Vào)  │  PHÒNG BOSS CỐNG    │   │đứng
+│                                                                       ──►  │  Sunken Dredger     │◄──┤phải
+│                                                                            │    (SEW-03)         │   │(SEW
+└────────────────────────────────────────────────────────────────────────────┴─────────────────────┴───┴-04)
+```
+
+### Sơ đồ luồng kết nối 4 khoang Cống Ngầm
+
+```mermaid
+flowchart LR
+    Key1["Key 1 (Khu Ổ Chuột)"] -->|"Cửa sang phải"| SEW01["SEW-01: Hốc Đáy Trái & Điểm Hạ Cánh"]
+    SEW01 <--> SEW02["SEW-02: Khoang Cống Chính (Hồ Axít & Thùng Phuy)"]
+    SEW02 -->|"Cửa dưới-trái"| SEW03["SEW-03: Phòng Boss (Sunken Dredger)"]
+    SEW03 <-->|"Cửa dưới-phải (mở sau Boss)"| ShaftR["SEW-04A: Trục Đứng Mạn Phải"]
+    Factory["Nhà Máy (↓ góc trên-phải)"] <--> ShaftR
+    ShaftR <--> TopCorridor["SEW-04B: Hành Lang Trên Nóc Phòng Boss"]
+    TopCorridor <--> SEW02
+```
+
+### Chi tiết 4 phân khu (Đã chốt triển khai)
+1. **Hốc Đáy Trái & Lối Vào `Key 1` (`SEW-01`):**
+   * Cửa nối từ **`Key 1`** (Khu Ổ Chuột) đi sang phải mở vào khoang Cống Ngầm (`Exit_ToSlums` / `SpawnPoint_FromSlumsGate`), có bậc đá solid vừa tầm nhảy đơn để luôn quay ngược lên `Key 1` được.
+   * Đặt **Checkpoint Bench (`Checkpoint_SewersEntry`)** ngay khu hạ cánh và giấu **Relic Chim Cúc Cu (`Relic_CuckooBird`)** sâu trong hốc đáy trái đóng kín (đã bỏ hoàn toàn lối tắt cũ về `Nhà`).
+2. **Khoang Cống Chính (`SEW-02`):**
+   * Căn phòng lớn nhất trải dài dưới `Khu ổ chuột chính`, `Slum Phòng Boss` và `Thang máy`.
+   * Chứa 2 khoang hồ axit huỳnh quang, 4 thùng phuy chìm (`SinkingBarrelPlatform`, `1.5s`), đảo đá giữa đặt `Tool_AcidBomb`, và hệ quái `Pipe Rat`, `Muckfly`, `Goo Spitter`, `Cog Snail`.
+   * Ở mép phải tách làm 2 tầng kết nối: **tầng dưới** dẫn vào cửa trái `Phòng Boss` (`SEW-03`), **tầng trên** thông với `Hành lang nóc Phòng Boss` (`SEW-04B`, chỉ mở sau khi đã đi từ Cống lên Nhà Máy lần đầu).
+3. **Phòng Boss Cống Ngầm (`SEW-03` — Sunken Dredger Arena):**
+   * Phòng hộp khép kín ở góc **dưới-phải**, nằm ngay bên dưới sàn `Nhà Máy` và hành lang trên nóc, kèm 2 trụ ống gang `WallJumpable` và rương rêu trang trí.
+   * **Cửa dưới-trái:** đi từ `SEW-02` vào đánh **Mini-Boss Sunken Dredger**.
+   * **Cửa dưới-phải (`BossRightGate`):** **bị khóa** cho đến khi hạ **Sunken Dredger**; sau khi hạ Boss cửa mở vĩnh viễn dẫn ra trục đứng mạn phải (`SEW-04A`).
+4. **Hành Lang Vòng Chữ ┐ Nối Nhà Máy (`SEW-04` = Trục Đứng Phải `SEW-04A` + Hành Lang Nóc `SEW-04B`):**
+   * **Trục đứng phải (`SEW-04A` — Wall-Jump bắt buộc):** 2 vách ống gang `WallJumpable` song song cách nhau `9` ô, **không có thang sắt và không có bậc thấp** → bắt buộc phải có kỹ năng **Wall Jump** mới leo lên tới bệ cổng `Nhà Máy` (`Exit_ToFactory`, góc trên-phải `↓`).
+   * **Cơ chế khóa 1 chiều ban đầu → mở 2 chiều vĩnh viễn (`SewerFactoryShortcutOpened`):**
+     * Nếu **chưa từng** đánh Boss và leo từ Cống lên `Nhà Máy` lần đầu: phía `Nhà Máy` (`Level101` — `SewerInteract`) bị khóa không thể xuống Cống, đồng thời cổng `RoofShortcutGate` chặn hành lang nóc `SEW-04B` để không đi vòng bỏ qua Boss.
+     * Ngay khi đi từ Cống lên `Nhà Máy` lần đầu qua `Exit_ToFactory`, cờ `SewerFactoryShortcutOpened` được lưu vĩnh viễn → từ đó mở tự do **2 chiều** giữa `Nhà Máy ↔ Hành lang nóc SEW-04B ↔ Khoang Cống chính SEW-02`.
 
 ---
 

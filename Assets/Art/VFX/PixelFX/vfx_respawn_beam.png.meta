@@ -1,0 +1,3420 @@
+fileFormatVersion: 2
+guid: c0535db40d10eeb48b8127606124e3d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8559658723233800594
+    second: vfx_respawn_beam_0
+  - first:
+      213: -142589118316335322
+    second: vfx_respawn_beam_1
+  - first:
+      213: 911226092303846525
+    second: vfx_respawn_beam_2
+  - first:
+      213: -3233569858326945288
+    second: vfx_respawn_beam_3
+  - first:
+      213: -8561697940440416805
+    second: vfx_respawn_beam_4
+  - first:
+      213: 4287304204808342267
+    second: vfx_respawn_beam_5
+  - first:
+      213: -2819703687339780882
+    second: vfx_respawn_beam_6
+  - first:
+      213: -9110540232941261060
+    second: vfx_respawn_beam_7
+  - first:
+      213: -5415174015523688198
+    second: vfx_respawn_beam_8
+  - first:
+      213: -6725863630368436818
+    second: vfx_respawn_beam_9
+  - first:
+      213: -8891470550191464759
+    second: vfx_respawn_beam_10
+  - first:
+      213: -1583711416586561428
+    second: vfx_respawn_beam_11
+  - first:
+      213: 8088707915501926586
+    second: vfx_respawn_beam_12
+  - first:
+      213: -3021669778571635311
+    second: vfx_respawn_beam_13
+  - first:
+      213: 5018047716077143869
+    second: vfx_respawn_beam_14
+  - first:
+      213: 1973896177222469788
+    second: vfx_respawn_beam_15
+  - first:
+      213: 7407796202845607742
+    second: vfx_respawn_beam_16
+  - first:
+      213: 5637578386578640319
+    second: vfx_respawn_beam_17
+  - first:
+      213: 3526818588364296609
+    second: vfx_respawn_beam_18
+  - first:
+      213: -8637244302017745499
+    second: vfx_respawn_beam_19
+  - first:
+      213: -4722281133726956453
+    second: vfx_respawn_beam_20
+  - first:
+      213: -6015437981865460098
+    second: vfx_respawn_beam_21
+  - first:
+      213: -1096882114078409448
+    second: vfx_respawn_beam_22
+  - first:
+      213: -1848560397917285640
+    second: vfx_respawn_beam_23
+  - first:
+      213: 3685894133216555646
+    second: vfx_respawn_beam_24
+  - first:
+      213: 5155596213742257476
+    second: vfx_respawn_beam_25
+  - first:
+      213: -4747990762127624658
+    second: vfx_respawn_beam_26
+  - first:
+      213: 8380677836878079541
+    second: vfx_respawn_beam_27
+  - first:
+      213: -2213975502435593954
+    second: vfx_respawn_beam_28
+  - first:
+      213: 559313976240763279
+    second: vfx_respawn_beam_29
+  - first:
+      213: -1321073394617882240
+    second: vfx_respawn_beam_30
+  - first:
+      213: -2201219870681390812
+    second: vfx_respawn_beam_31
+  - first:
+      213: -5503052614219109999
+    second: vfx_respawn_beam_32
+  - first:
+      213: -6055600702817235714
+    second: vfx_respawn_beam_33
+  - first:
+      213: -3889126503483089366
+    second: vfx_respawn_beam_34
+  - first:
+      213: -4771369526960328115
+    second: vfx_respawn_beam_35
+  - first:
+      213: -2896272670685086822
+    second: vfx_respawn_beam_36
+  - first:
+      213: 3664508194168152925
+    second: vfx_respawn_beam_37
+  - first:
+      213: -6433165049974435461
+    second: vfx_respawn_beam_38
+  - first:
+      213: 1991672161693431155
+    second: vfx_respawn_beam_39
+  - first:
+      213: -6405387067642765561
+    second: vfx_respawn_beam_40
+  - first:
+      213: -7340278896282142507
+    second: vfx_respawn_beam_41
+  - first:
+      213: 8398690601289726197
+    second: vfx_respawn_beam_42
+  - first:
+      213: -4528049724188307923
+    second: vfx_respawn_beam_43
+  - first:
+      213: -1240928055361187412
+    second: vfx_respawn_beam_44
+  - first:
+      213: -6137874448616594091
+    second: vfx_respawn_beam_45
+  - first:
+      213: -7981144859832175417
+    second: vfx_respawn_beam_46
+  - first:
+      213: -218664765510237120
+    second: vfx_respawn_beam_47
+  - first:
+      213: 3019951830018710794
+    second: vfx_respawn_beam_48
+  - first:
+      213: 2904558038043369528
+    second: vfx_respawn_beam_49
+  - first:
+      213: 6405265775260433859
+    second: vfx_respawn_beam_50
+  - first:
+      213: -3939445995431511988
+    second: vfx_respawn_beam_51
+  - first:
+      213: -4226798289380039051
+    second: vfx_respawn_beam_52
+  - first:
+      213: -7538915508005970062
+    second: vfx_respawn_beam_53
+  - first:
+      213: 8937077270641745368
+    second: vfx_respawn_beam_54
+  - first:
+      213: 8466988094818002126
+    second: vfx_respawn_beam_55
+  - first:
+      213: 4396061474480735830
+    second: vfx_respawn_beam_56
+  - first:
+      213: 2371484635495053509
+    second: vfx_respawn_beam_57
+  - first:
+      213: 8990410804724114933
+    second: vfx_respawn_beam_58
+  - first:
+      213: -2757932639258902044
+    second: vfx_respawn_beam_59
+  - first:
+      213: -2890326677051318037
+    second: vfx_respawn_beam_60
+  - first:
+      213: -477338058207903243
+    second: vfx_respawn_beam_61
+  - first:
+      213: -4507919996446665675
+    second: vfx_respawn_beam_62
+  - first:
+      213: 8743528997345509507
+    second: vfx_respawn_beam_63
+  - first:
+      213: 5802312261065558206
+    second: vfx_respawn_beam_64
+  - first:
+      213: -4497661480869807561
+    second: vfx_respawn_beam_65
+  - first:
+      213: 4881221264818286920
+    second: vfx_respawn_beam_66
+  - first:
+      213: 5043775073103810304
+    second: vfx_respawn_beam_67
+  - first:
+      213: -6143497376508188767
+    second: vfx_respawn_beam_68
+  - first:
+      213: -4167134025689244882
+    second: vfx_respawn_beam_69
+  - first:
+      213: -5632689854205723157
+    second: vfx_respawn_beam_70
+  - first:
+      213: -8294102397745083418
+    second: vfx_respawn_beam_71
+  - first:
+      213: -3247108744328018970
+    second: vfx_respawn_beam_72
+  - first:
+      213: 6852990729185239013
+    second: vfx_respawn_beam_73
+  - first:
+      213: -4832054058389587423
+    second: vfx_respawn_beam_74
+  - first:
+      213: -5071092765140640132
+    second: vfx_respawn_beam_75
+  - first:
+      213: 4336682115479160453
+    second: vfx_respawn_beam_76
+  - first:
+      213: 445459993922679231
+    second: vfx_respawn_beam_77
+  - first:
+      213: 7394439371881862534
+    second: vfx_respawn_beam_78
+  - first:
+      213: 417597157058067489
+    second: vfx_respawn_beam_79
+  - first:
+      213: -7580734435704838343
+    second: vfx_respawn_beam_80
+  - first:
+      213: 4426127568097727095
+    second: vfx_respawn_beam_81
+  - first:
+      213: -3789850336155134639
+    second: vfx_respawn_beam_82
+  - first:
+      213: 7551430016282135680
+    second: vfx_respawn_beam_83
+  - first:
+      213: -6362489242581551502
+    second: vfx_respawn_beam_84
+  - first:
+      213: -5366679971132616652
+    second: vfx_respawn_beam_85
+  - first:
+      213: -9222028598987510163
+    second: vfx_respawn_beam_86
+  - first:
+      213: -7332161373509275362
+    second: vfx_respawn_beam_87
+  - first:
+      213: 99052977253179678
+    second: vfx_respawn_beam_88
+  - first:
+      213: 2295475220260973570
+    second: vfx_respawn_beam_89
+  - first:
+      213: -8041489201225459024
+    second: vfx_respawn_beam_90
+  - first:
+      213: -8820612282770008438
+    second: vfx_respawn_beam_91
+  - first:
+      213: 3434294040115417929
+    second: vfx_respawn_beam_92
+  - first:
+      213: 4875618457112459470
+    second: vfx_respawn_beam_93
+  - first:
+      213: 6169211143206621854
+    second: vfx_respawn_beam_94
+  - first:
+      213: -1760846298904059846
+    second: vfx_respawn_beam_95
+  - first:
+      213: 3926624808935651780
+    second: vfx_respawn_beam_96
+  - first:
+      213: 6019868324474046882
+    second: vfx_respawn_beam_97
+  - first:
+      213: 6032548519540522204
+    second: vfx_respawn_beam_98
+  - first:
+      213: -6737276254059272157
+    second: vfx_respawn_beam_99
+  - first:
+      213: 6105588187789253993
+    second: vfx_respawn_beam_100
+  - first:
+      213: 2839143279239528599
+    second: vfx_respawn_beam_101
+  - first:
+      213: -1756046143116030469
+    second: vfx_respawn_beam_102
+  - first:
+      213: 3924409919804814234
+    second: vfx_respawn_beam_103
+  - first:
+      213: 3629464932942213256
+    second: vfx_respawn_beam_104
+  - first:
+      213: 8686471915427925994
+    second: vfx_respawn_beam_105
+  - first:
+      213: -5798710037811504246
+    second: vfx_respawn_beam_106
+  - first:
+      213: -3051164324100320807
+    second: vfx_respawn_beam_107
+  - first:
+      213: 8663990247117718627
+    second: vfx_respawn_beam_108
+  - first:
+      213: 9133618780516722573
+    second: vfx_respawn_beam_109
+  - first:
+      213: -6084589080406155114
+    second: vfx_respawn_beam_110
+  - first:
+      213: -247240462355515863
+    second: vfx_respawn_beam_111
+  - first:
+      213: -1255897405504463927
+    second: vfx_respawn_beam_112
+  - first:
+      213: -7869346611650681399
+    second: vfx_respawn_beam_113
+  - first:
+      213: -2966201788106904324
+    second: vfx_respawn_beam_114
+  - first:
+      213: 4793889332979637498
+    second: vfx_respawn_beam_115
+  - first:
+      213: 7548072118934884662
+    second: vfx_respawn_beam_116
+  - first:
+      213: 6343653917854243689
+    second: vfx_respawn_beam_117
+  - first:
+      213: -8811425548140790046
+    second: vfx_respawn_beam_118
+  - first:
+      213: -8137796122853032549
+    second: vfx_respawn_beam_119
+  - first:
+      213: 8394251090603124572
+    second: vfx_respawn_beam_120
+  - first:
+      213: -4377314691547280304
+    second: vfx_respawn_beam_121
+  - first:
+      213: -4071512900874152171
+    second: vfx_respawn_beam_122
+  - first:
+      213: 1419630883330778146
+    second: vfx_respawn_beam_123
+  - first:
+      213: 8912498247542261371
+    second: vfx_respawn_beam_124
+  - first:
+      213: -4176739356902098487
+    second: vfx_respawn_beam_125
+  - first:
+      213: 6533889886823582357
+    second: vfx_respawn_beam_126
+  - first:
+      213: -1652314650677787184
+    second: vfx_respawn_beam_127
+  - first:
+      213: 7052454349607570722
+    second: vfx_respawn_beam_128
+  - first:
+      213: -5208990973467871230
+    second: vfx_respawn_beam_129
+  - first:
+      213: -7176681835638962507
+    second: vfx_respawn_beam_130
+  - first:
+      213: 1364393357615171057
+    second: vfx_respawn_beam_131
+  - first:
+      213: -6670329351136098548
+    second: vfx_respawn_beam_132
+  - first:
+      213: -614881266815993216
+    second: vfx_respawn_beam_133
+  - first:
+      213: 455860394543575367
+    second: vfx_respawn_beam_134
+  - first:
+      213: 932066878095101553
+    second: vfx_respawn_beam_135
+  - first:
+      213: 7652487676949011967
+    second: vfx_respawn_beam_136
+  - first:
+      213: -2818387406693428714
+    second: vfx_respawn_beam_137
+  - first:
+      213: 8777447964926637762
+    second: vfx_respawn_beam_138
+  - first:
+      213: -3129773981739613449
+    second: vfx_respawn_beam_139
+  - first:
+      213: -3986200133970274249
+    second: vfx_respawn_beam_140
+  - first:
+      213: 875567362811033662
+    second: vfx_respawn_beam_141
+  - first:
+      213: -6260602835361086210
+    second: vfx_respawn_beam_142
+  - first:
+      213: -2827592373697869816
+    second: vfx_respawn_beam_143
+  - first:
+      213: -5154943309745352171
+    second: vfx_respawn_beam_144
+  - first:
+      213: -8401614774896716661
+    second: vfx_respawn_beam_145
+  - first:
+      213: -5543331052220235768
+    second: vfx_respawn_beam_146
+  - first:
+      213: 5341858459581096928
+    second: vfx_respawn_beam_147
+  - first:
+      213: -1027655091644916615
+    second: vfx_respawn_beam_148
+  - first:
+      213: 7956080213993773398
+    second: vfx_respawn_beam_149
+  - first:
+      213: -7273178258249605565
+    second: vfx_respawn_beam_150
+  - first:
+      213: 1815714480744741621
+    second: vfx_respawn_beam_151
+  - first:
+      213: 1769856830223890072
+    second: vfx_respawn_beam_152
+  - first:
+      213: 3777810720591159546
+    second: vfx_respawn_beam_153
+  - first:
+      213: -2371138499721844019
+    second: vfx_respawn_beam_154
+  - first:
+      213: 5775212589613360844
+    second: vfx_respawn_beam_155
+  - first:
+      213: 4235642020561767897
+    second: vfx_respawn_beam_156
+  - first:
+      213: 7230584742681563759
+    second: vfx_respawn_beam_157
+  - first:
+      213: 9096979074458647459
+    second: vfx_respawn_beam_158
+  - first:
+      213: -3331333188984757007
+    second: vfx_respawn_beam_159
+  - first:
+      213: -3760784962667623466
+    second: vfx_respawn_beam_160
+  - first:
+      213: 4443431383962692433
+    second: vfx_respawn_beam_161
+  - first:
+      213: 6698362340105346993
+    second: vfx_respawn_beam_162
+  - first:
+      213: -7494902000475946147
+    second: vfx_respawn_beam_163
+  - first:
+      213: 633438679837813061
+    second: vfx_respawn_beam_164
+  - first:
+      213: -2664549526906036697
+    second: vfx_respawn_beam_165
+  - first:
+      213: -3844570425976062910
+    second: vfx_respawn_beam_166
+  - first:
+      213: 7815350274132236696
+    second: vfx_respawn_beam_167
+  - first:
+      213: 851475522977054682
+    second: vfx_respawn_beam_168
+  - first:
+      213: 8018918072090012059
+    second: vfx_respawn_beam_169
+  - first:
+      213: 5685234153652730894
+    second: vfx_respawn_beam_170
+  - first:
+      213: -3040665301125630018
+    second: vfx_respawn_beam_171
+  - first:
+      213: -6656066716465657831
+    second: vfx_respawn_beam_172
+  - first:
+      213: 5377467091686671509
+    second: vfx_respawn_beam_173
+  - first:
+      213: -2117104753445427263
+    second: vfx_respawn_beam_174
+  - first:
+      213: 8817502773945660286
+    second: vfx_respawn_beam_175
+  - first:
+      213: -7262624228375579076
+    second: vfx_respawn_beam_176
+  - first:
+      213: 6604298575254615171
+    second: vfx_respawn_beam_177
+  - first:
+      213: 5475543460104598500
+    second: vfx_respawn_beam_178
+  - first:
+      213: 3472004963792607921
+    second: vfx_respawn_beam_179
+  - first:
+      213: -4673918309113907598
+    second: vfx_respawn_beam_180
+  - first:
+      213: 3194355339073399602
+    second: vfx_respawn_beam_181
+  - first:
+      213: -3239427137833890043
+    second: vfx_respawn_beam_182
+  - first:
+      213: -3012482098281824880
+    second: vfx_respawn_beam_183
+  - first:
+      213: -4426615435253975440
+    second: vfx_respawn_beam_184
+  - first:
+      213: -1481615203801024464
+    second: vfx_respawn_beam_185
+  - first:
+      213: -2437577451341333837
+    second: vfx_respawn_beam_186
+  - first:
+      213: 491286937659027153
+    second: vfx_respawn_beam_187
+  - first:
+      213: 9117534042621094031
+    second: vfx_respawn_beam_188
+  - first:
+      213: 5852014452500017596
+    second: vfx_respawn_beam_189
+  - first:
+      213: -8523443654467498695
+    second: vfx_respawn_beam_190
+  - first:
+      213: -8394361361113124433
+    second: vfx_respawn_beam_191
+  - first:
+      213: -7455500785891623548
+    second: vfx_respawn_beam_192
+  - first:
+      213: 1570635441951231112
+    second: vfx_respawn_beam_193
+  - first:
+      213: 8626341583809233456
+    second: vfx_respawn_beam_194
+  - first:
+      213: -5051195729599765319
+    second: vfx_respawn_beam_195
+  - first:
+      213: -5043607536737786491
+    second: vfx_respawn_beam_196
+  - first:
+      213: -9029054985130603842
+    second: vfx_respawn_beam_197
+  - first:
+      213: 8562416349960287966
+    second: vfx_respawn_beam_198
+  - first:
+      213: 8544077372950505611
+    second: vfx_respawn_beam_199
+  - first:
+      213: 4754024675669799717
+    second: vfx_respawn_beam_200
+  - first:
+      213: 4831513184547638787
+    second: vfx_respawn_beam_201
+  - first:
+      213: -4664231080267650601
+    second: vfx_respawn_beam_202
+  - first:
+      213: 6900439540504863704
+    second: vfx_respawn_beam_203
+  - first:
+      213: 3196960318860959176
+    second: vfx_respawn_beam_204
+  - first:
+      213: -409846707631706881
+    second: vfx_respawn_beam_205
+  - first:
+      213: -7227390372358936584
+    second: vfx_respawn_beam_206
+  - first:
+      213: -5964036400229563570
+    second: vfx_respawn_beam_207
+  - first:
+      213: -1869745119239577681
+    second: vfx_respawn_beam_208
+  - first:
+      213: 6682170813370642567
+    second: vfx_respawn_beam_209
+  - first:
+      213: 8155491242284615515
+    second: vfx_respawn_beam_210
+  - first:
+      213: -5959594335050735511
+    second: vfx_respawn_beam_211
+  - first:
+      213: 7277215466297840787
+    second: vfx_respawn_beam_212
+  - first:
+      213: -511845156705748302
+    second: vfx_respawn_beam_213
+  - first:
+      213: -1875210884434090265
+    second: vfx_respawn_beam_214
+  - first:
+      213: 8178848233542351357
+    second: vfx_respawn_beam_215
+  - first:
+      213: -4942694135274003405
+    second: vfx_respawn_beam_216
+  - first:
+      213: 2536463139989318462
+    second: vfx_respawn_beam_217
+  - first:
+      213: 6390326090193491955
+    second: vfx_respawn_beam_218
+  - first:
+      213: -6327901374302178181
+    second: vfx_respawn_beam_219
+  - first:
+      213: -8614857223660546037
+    second: vfx_respawn_beam_220
+  - first:
+      213: 1997614904357556822
+    second: vfx_respawn_beam_221
+  - first:
+      213: -5465694851598386896
+    second: vfx_respawn_beam_222
+  - first:
+      213: -4299042183907670121
+    second: vfx_respawn_beam_223
+  - first:
+      213: 5559186309264533253
+    second: vfx_respawn_beam_224
+  - first:
+      213: 5955916434002584311
+    second: vfx_respawn_beam_225
+  - first:
+      213: -6926102519662301648
+    second: vfx_respawn_beam_226
+  - first:
+      213: -3231326281765949142
+    second: vfx_respawn_beam_227
+  - first:
+      213: 3865571567754416212
+    second: vfx_respawn_beam_228
+  - first:
+      213: -965036942360531170
+    second: vfx_respawn_beam_229
+  - first:
+      213: -9083998677669598040
+    second: vfx_respawn_beam_230
+  - first:
+      213: -9214874539630039083
+    second: vfx_respawn_beam_231
+  - first:
+      213: -7866182638799578452
+    second: vfx_respawn_beam_232
+  - first:
+      213: 550151088476750953
+    second: vfx_respawn_beam_233
+  - first:
+      213: -6516310489953772807
+    second: vfx_respawn_beam_234
+  - first:
+      213: 5976880164447777781
+    second: vfx_respawn_beam_235
+  - first:
+      213: 7139463020574018301
+    second: vfx_respawn_beam_236
+  - first:
+      213: 1626524372800292566
+    second: vfx_respawn_beam_237
+  - first:
+      213: 24957056971904374
+    second: vfx_respawn_beam_238
+  - first:
+      213: 5752291701214271913
+    second: vfx_respawn_beam_239
+  - first:
+      213: 7761755361246173942
+    second: vfx_respawn_beam_240
+  - first:
+      213: 8521915462682978323
+    second: vfx_respawn_beam_241
+  - first:
+      213: 1584069800744407832
+    second: vfx_respawn_beam_242
+  - first:
+      213: -4162308986511955436
+    second: vfx_respawn_beam_243
+  - first:
+      213: -8912091787751083017
+    second: vfx_respawn_beam_244
+  - first:
+      213: 5296421858613801605
+    second: vfx_respawn_beam_245
+  - first:
+      213: 1851423875796108358
+    second: vfx_respawn_beam_246
+  - first:
+      213: -2784330810064095347
+    second: vfx_respawn_beam_247
+  - first:
+      213: -21445694899772432
+    second: vfx_respawn_beam_248
+  - first:
+      213: -8094699827270055164
+    second: vfx_respawn_beam_249
+  - first:
+      213: 4595029556947608778
+    second: vfx_respawn_beam_250
+  - first:
+      213: -5772850519301226532
+    second: vfx_respawn_beam_251
+  - first:
+      213: 8985910684630004667
+    second: vfx_respawn_beam_252
+  - first:
+      213: 1458929621178476754
+    second: vfx_respawn_beam_253
+  - first:
+      213: -3934292972433914926
+    second: vfx_respawn_beam_254
+  - first:
+      213: 1220583074498166667
+    second: vfx_respawn_beam_255
+  - first:
+      213: -1631651213747897929
+    second: vfx_respawn_beam_256
+  - first:
+      213: 5688568103340143453
+    second: vfx_respawn_beam_257
+  - first:
+      213: 6191040749005216832
+    second: vfx_respawn_beam_258
+  - first:
+      213: -4686418664739809221
+    second: vfx_respawn_beam_259
+  - first:
+      213: -4018562472147163007
+    second: vfx_respawn_beam_260
+  - first:
+      213: -7071943394601123988
+    second: vfx_respawn_beam_261
+  - first:
+      213: -4013656879742353706
+    second: vfx_respawn_beam_262
+  - first:
+      213: -4710302284138613203
+    second: vfx_respawn_beam_263
+  - first:
+      213: 8038371895616599097
+    second: vfx_respawn_beam_264
+  - first:
+      213: 6165099492818045002
+    second: vfx_respawn_beam_265
+  - first:
+      213: -3747045127004995075
+    second: vfx_respawn_beam_266
+  - first:
+      213: -1689341232889774131
+    second: vfx_respawn_beam_267
+  - first:
+      213: -3931072336079608884
+    second: vfx_respawn_beam_268
+  - first:
+      213: -6923389318559213483
+    second: vfx_respawn_beam_269
+  - first:
+      213: -4840659579187655153
+    second: vfx_respawn_beam_270
+  - first:
+      213: 455413823486370898
+    second: vfx_respawn_beam_271
+  - first:
+      213: -1498493441504250114
+    second: vfx_respawn_beam_272
+  - first:
+      213: 8490847717863245627
+    second: vfx_respawn_beam_273
+  - first:
+      213: -5361381429346031852
+    second: vfx_respawn_beam_274
+  - first:
+      213: -1454415584336357359
+    second: vfx_respawn_beam_275
+  - first:
+      213: -478185391872631344
+    second: vfx_respawn_beam_276
+  - first:
+      213: 493280676978083272
+    second: vfx_respawn_beam_277
+  - first:
+      213: -3349266585372869598
+    second: vfx_respawn_beam_278
+  - first:
+      213: -565356064522564541
+    second: vfx_respawn_beam_279
+  - first:
+      213: -4360383714214488859
+    second: vfx_respawn_beam_280
+  - first:
+      213: 1019874198827101555
+    second: vfx_respawn_beam_281
+  - first:
+      213: 751202892048118489
+    second: vfx_respawn_beam_282
+  - first:
+      213: 1053598081102478793
+    second: vfx_respawn_beam_283
+  - first:
+      213: 7354139665386535844
+    second: vfx_respawn_beam_284
+  - first:
+      213: 8947667319559314778
+    second: vfx_respawn_beam_285
+  - first:
+      213: -785392049629093614
+    second: vfx_respawn_beam_286
+  - first:
+      213: -2099830052823305486
+    second: vfx_respawn_beam_287
+  - first:
+      213: -4461952094818844929
+    second: vfx_respawn_beam_288
+  - first:
+      213: 8786574458935028243
+    second: vfx_respawn_beam_289
+  - first:
+      213: 5185627076045793931
+    second: vfx_respawn_beam_290
+  - first:
+      213: -825075813919981338
+    second: vfx_respawn_beam_291
+  - first:
+      213: -6404526622616831813
+    second: vfx_respawn_beam_292
+  - first:
+      213: 7661673151009187394
+    second: vfx_respawn_beam_293
+  - first:
+      213: -3674849105882867368
+    second: vfx_respawn_beam_294
+  - first:
+      213: -2122629464028347245
+    second: vfx_respawn_beam_295
+  - first:
+      213: 7685442068262430549
+    second: vfx_respawn_beam_296
+  - first:
+      213: 640826830404126175
+    second: vfx_respawn_beam_297
+  - first:
+      213: 1397927789035931388
+    second: vfx_respawn_beam_298
+  - first:
+      213: -7233248799928968028
+    second: vfx_respawn_beam_299
+  - first:
+      213: 3240555548681331456
+    second: vfx_respawn_beam_300
+  - first:
+      213: -5048671943865939084
+    second: vfx_respawn_beam_301
+  - first:
+      213: 5028554642268646064
+    second: vfx_respawn_beam_302
+  - first:
+      213: -2479065727652440044
+    second: vfx_respawn_beam_303
+  - first:
+      213: -3189353418097387167
+    second: vfx_respawn_beam_304
+  - first:
+      213: 8131097419925435320
+    second: vfx_respawn_beam_305
+  - first:
+      213: -7219336058900135599
+    second: vfx_respawn_beam_306
+  - first:
+      213: -407309926395528935
+    second: vfx_respawn_beam_307
+  - first:
+      213: 8295690888590855602
+    second: vfx_respawn_beam_308
+  - first:
+      213: 1351522647612548265
+    second: vfx_respawn_beam_309
+  - first:
+      213: 3609697486272047659
+    second: vfx_respawn_beam_310
+  - first:
+      213: 3134679724267428941
+    second: vfx_respawn_beam_311
+  - first:
+      213: -8720973115109343078
+    second: vfx_respawn_beam_312
+  - first:
+      213: 5877646411009526435
+    second: vfx_respawn_beam_313
+  - first:
+      213: 3396622423140051904
+    second: vfx_respawn_beam_314
+  - first:
+      213: 6746289167247845505
+    second: vfx_respawn_beam_315
+  - first:
+      213: 5844401059574364330
+    second: vfx_respawn_beam_316
+  - first:
+      213: -4081653091366177782
+    second: vfx_respawn_beam_317
+  - first:
+      213: -2904635444368413197
+    second: vfx_respawn_beam_318
+  - first:
+      213: 4645228390420893082
+    second: vfx_respawn_beam_319
+  - first:
+      213: -3303301438988342828
+    second: vfx_respawn_beam_320
+  - first:
+      213: -8252899894437023102
+    second: vfx_respawn_beam_321
+  - first:
+      213: -715721124697440632
+    second: vfx_respawn_beam_322
+  - first:
+      213: 272178780842623627
+    second: vfx_respawn_beam_323
+  - first:
+      213: 4853114526251801278
+    second: vfx_respawn_beam_324
+  - first:
+      213: 1576582518002922306
+    second: vfx_respawn_beam_325
+  - first:
+      213: 2010152600226839085
+    second: vfx_respawn_beam_326
+  - first:
+      213: -1653394465852169022
+    second: vfx_respawn_beam_327
+  - first:
+      213: 5734021623396714067
+    second: vfx_respawn_beam_328
+  - first:
+      213: -5882184570650266452
+    second: vfx_respawn_beam_329
+  - first:
+      213: -3196064036982901025
+    second: vfx_respawn_beam_330
+  - first:
+      213: -5869104595531678371
+    second: vfx_respawn_beam_331
+  - first:
+      213: -8964398880513717424
+    second: vfx_respawn_beam_332
+  - first:
+      213: -6325585644330363901
+    second: vfx_respawn_beam_333
+  - first:
+      213: -8562027933886076875
+    second: vfx_respawn_beam_334
+  - first:
+      213: 8399064204734113765
+    second: vfx_respawn_beam_335
+  - first:
+      213: 8972045905106693791
+    second: vfx_respawn_beam_336
+  - first:
+      213: 4366837688463376495
+    second: vfx_respawn_beam_337
+  - first:
+      213: -5374858496100903047
+    second: vfx_respawn_beam_338
+  - first:
+      213: 6760465022158088072
+    second: vfx_respawn_beam_339
+  - first:
+      213: -7573441461348596347
+    second: vfx_respawn_beam_340
+  - first:
+      213: 519110579953884552
+    second: vfx_respawn_beam_341
+  - first:
+      213: 1244677811650242459
+    second: vfx_respawn_beam_342
+  - first:
+      213: 7872436626073693973
+    second: vfx_respawn_beam_343
+  - first:
+      213: 7372192975634062041
+    second: vfx_respawn_beam_344
+  - first:
+      213: -598782583086923791
+    second: vfx_respawn_beam_345
+  - first:
+      213: -8688191721194814757
+    second: vfx_respawn_beam_346
+  - first:
+      213: 1123586245791282300
+    second: vfx_respawn_beam_347
+  - first:
+      213: 6419785274592929226
+    second: vfx_respawn_beam_348
+  - first:
+      213: -634939090326164894
+    second: vfx_respawn_beam_349
+  - first:
+      213: 8299632022442844863
+    second: vfx_respawn_beam_350
+  - first:
+      213: -4053028122968198179
+    second: vfx_respawn_beam_351
+  - first:
+      213: 6144501654299631922
+    second: vfx_respawn_beam_352
+  - first:
+      213: 3766278180037883055
+    second: vfx_respawn_beam_353
+  - first:
+      213: 1786581465952666061
+    second: vfx_respawn_beam_354
+  - first:
+      213: -2750481555761630694
+    second: vfx_respawn_beam_355
+  - first:
+      213: -6257760065645195929
+    second: vfx_respawn_beam_356
+  - first:
+      213: -5273038060973911344
+    second: vfx_respawn_beam_357
+  - first:
+      213: -5788599078139701344
+    second: vfx_respawn_beam_358
+  - first:
+      213: 3993806102979344102
+    second: vfx_respawn_beam_359
+  - first:
+      213: 7398627848607862605
+    second: vfx_respawn_beam_360
+  - first:
+      213: 8479680091416911633
+    second: vfx_respawn_beam_361
+  - first:
+      213: -8007790207893540939
+    second: vfx_respawn_beam_362
+  - first:
+      213: 3193023653487413646
+    second: vfx_respawn_beam_363
+  - first:
+      213: -3552667862803620836
+    second: vfx_respawn_beam_364
+  - first:
+      213: 7315484358098196828
+    second: vfx_respawn_beam_365
+  - first:
+      213: -361465734749188374
+    second: vfx_respawn_beam_366
+  - first:
+      213: 395510258278051428
+    second: vfx_respawn_beam_367
+  - first:
+      213: 7428900147080837526
+    second: vfx_respawn_beam_368
+  - first:
+      213: -3158652060999853438
+    second: vfx_respawn_beam_369
+  - first:
+      213: -4592479117487239566
+    second: vfx_respawn_beam_370
+  - first:
+      213: 2540125317817528120
+    second: vfx_respawn_beam_371
+  - first:
+      213: -1329745275507542659
+    second: vfx_respawn_beam_372
+  - first:
+      213: -4198375924512878537
+    second: vfx_respawn_beam_373
+  - first:
+      213: 6401598727248738575
+    second: vfx_respawn_beam_374
+  - first:
+      213: 5904441793017044534
+    second: vfx_respawn_beam_375
+  - first:
+      213: -7901937148579048688
+    second: vfx_respawn_beam_376
+  - first:
+      213: 2848233911751906599
+    second: vfx_respawn_beam_377
+  - first:
+      213: -8938869457090708867
+    second: vfx_respawn_beam_378
+  - first:
+      213: 2501293308585459146
+    second: vfx_respawn_beam_379
+  - first:
+      213: -4070310196883136482
+    second: vfx_respawn_beam_380
+  - first:
+      213: -416838815994561818
+    second: vfx_respawn_beam_381
+  - first:
+      213: -2507487976750939107
+    second: vfx_respawn_beam_382
+  - first:
+      213: 6258264798969552791
+    second: vfx_respawn_beam_383
+  - first:
+      213: -4830318023317500246
+    second: vfx_respawn_beam_384
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: respawn_beam_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6432ccf9ed55834429cee854495ad303
+      internalID: -1097502194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49c2c2815a4a03d48965fefcec9a5275
+      internalID: -2035516545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b7c9c1e58b2c34f9be6877d0cf4b72
+      internalID: -878384532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551276d8cbada164bbbaf08536fda5b3
+      internalID: -467801239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb60ebef685d5e64aa7570d08a0d7d69
+      internalID: 1568250347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe9b8dcc992dc6438ddc85da4033c42
+      internalID: -1563427335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ca95191c9f44d74c9e1904e9ab92ab6
+      internalID: -1581637368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c016d8b6cb3a40c4d9c2975d8f60917e
+      internalID: -1730044575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca7b62cd232f0047a54050bbecc5d36
+      internalID: 232713017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1050
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e043f933defe174485a88e9100a0fe0
+      internalID: 799355457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb8677f90b657a479595fad1a020feb
+      internalID: -1035110017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9873482407e023d48aa9707107868f23
+      internalID: -763109211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee2463199cd04049880590ddc2684a0
+      internalID: 1169185733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb31f4becd767440a26cde82b18512d
+      internalID: -1930323636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29572aede876d5547bf6fced48d22649
+      internalID: 478852547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4583c652720bcfb4eabca55c86904379
+      internalID: 320939773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3712b7e62f76e429f8be6c67c49042
+      internalID: -1327835672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 054102f133ac88f40b262ff3f7a0ba82
+      internalID: -1294443660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85931915c35571d4d8459db4027cb28a
+      internalID: 1505055749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 900
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fef459c731bcd4418b03d8917aae80d
+      internalID: -1165787490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 403e777a5e94b42438568dda6016ef55
+      internalID: 1249890048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e888bd963092f94ca612b95af8ddb41
+      internalID: 1062726712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_22
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59cee053dbd54f74da6cc1a6e4a042e6
+      internalID: 1807880723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d09a544a51d2a43b09c88a081e484a
+      internalID: -843196341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_24
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3933c7a8bbc224a4f8c305c4acb820ee
+      internalID: -675600259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_25
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f84838e7019a143816247f06725796
+      internalID: -1357889659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_26
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02900d01c9cf36419e874129e614843
+      internalID: 897908972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_27
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5b544d26217d4c4187663be38580a3b
+      internalID: -1550468375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_28
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9016d8f5f6bd3a4987d2b3f5213b744
+      internalID: -1019479837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_29
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 750
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cfc98a04fd566e43acfc8c383cabaeb
+      internalID: 496625020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe1d308bec4b17f4990de4783b20cd99
+      internalID: 440169955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_31
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a17d4e5ca055c649b773ba417f71d05
+      internalID: 1838557194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0a91ca702e3902468f6717c5edcf96a
+      internalID: -1279200547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b55890e01b73742bf80fdd5aba238e
+      internalID: -1639240633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a1b4409181b8543ab5350735ddfb5c
+      internalID: 1995210216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4617a893e5cc1684cb7210681ee4e0f4
+      internalID: 1851403911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa9e18ca16e038438920169708b4c20
+      internalID: 838168694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_37
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd03d860b20efdb4f9ccc11939cd8fe9
+      internalID: 1651332972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_38
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca0b33ace4c51b47a871b3e071f4b87
+      internalID: -1296496820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_39
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 600
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d63d42245ee313541833ca8a0470fbe5
+      internalID: 1754089113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 503599aef73c62f41977159efb8e7597
+      internalID: -1730357772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab828505f96fd249aae80f620852ba4
+      internalID: -721713832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_42
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a73ad586091aebc4f868b1f5d3072f06
+      internalID: 944396940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_43
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3495ed769cd505348b85d8f34ea97c6c
+      internalID: 2134788082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_44
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d3453cc16222974f806962e30595768
+      internalID: 327331184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_45
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e3f1c882592c094aa6a5ac8b3409a72
+      internalID: -970371066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_46
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc1f6c78e571b84ab9655190efc4359
+      internalID: -1584323084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_47
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c7a549e97681b438ccbb8267065058
+      internalID: 363382559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_48
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc29d7426ec7f064183b5d65cccb45ca
+      internalID: 1042823451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_49
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 450
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ce0915df47d8e4aac8d851a93dd879
+      internalID: -494270284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7fcd25ec773e934c9765661aecc69dd
+      internalID: -43935531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_51
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dbce4ef9993d9b46b371f5594cd0771
+      internalID: 83543254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_52
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c510362eb2190b4468eaeb1d50a71186
+      internalID: -2011867716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_53
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04cc11452c0f6342b999313476a7a3a
+      internalID: 1335114561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_54
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af35adf0b14d7144b1017db9a05fe7e
+      internalID: -681283267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_55
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55027efa9e1748c46bdcd994adddab9a
+      internalID: -786969012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_56
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3656040c29d8064a85f419df8398ad3
+      internalID: -1177628598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_57
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c0ae65a0e073c7469c890437edc50a7
+      internalID: 577200961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_58
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a92555d1015f642843fcee07673400
+      internalID: 965187310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_59
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 300
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d429957461f345428a05ff4972f56d9
+      internalID: -1333828137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca3fdbcbd416e84fbecca46218074bc
+      internalID: -1263155470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_61
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a0b9748f688e24f816221ef8d3c6bd
+      internalID: -395874362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_62
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef2ad1b360f0d54a970294466d12be8
+      internalID: 1341450289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_63
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf03457f1171114ca29e55c7e16fc04
+      internalID: 1022864937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_64
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fba1e75e648de64c844d0bbfdc35fcc
+      internalID: 1203938508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_65
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeaa9d08e7296b9439a2033f0a1c2346
+      internalID: 830651475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_66
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6e687a923601a498aa9da14d3e84d9
+      internalID: 419635743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_67
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5225e7268bb2f14b87d288a656d1363
+      internalID: 1483780932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_68
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81768afc39d335d4eb6731752e71ff6f
+      internalID: -622914753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_69
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 150
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0095eabc08d64cb4ab849378a1bcac2d
+      internalID: -224056088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269313c4f41e05d4b92c0a22a03ac5f6
+      internalID: 311876392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_71
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26120b894ae9170449f61624cc73bad1
+      internalID: -1773507354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_72
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e11d77016362c1448fecea647af1b4a
+      internalID: -408139136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_73
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d25fddd97eaf1c45962a1ac99b5feff
+      internalID: -1312935903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_74
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fea546c09a629e4bb164d38368e2029
+      internalID: -432496927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: respawn_beam_75
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.093333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c5ddb9762665d42a4647b11cacf713
+      internalID: -427416197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 84d750a51bd823044be779efc5c14ce3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      respawn_beam_00: -1097502194
+      respawn_beam_01: -2035516545
+      respawn_beam_02: -878384532
+      respawn_beam_03: -467801239
+      respawn_beam_04: 1568250347
+      respawn_beam_05: -1563427335
+      respawn_beam_06: -1581637368
+      respawn_beam_07: -1730044575
+      respawn_beam_08: 232713017
+      respawn_beam_09: 799355457
+      respawn_beam_10: -1035110017
+      respawn_beam_11: -763109211
+      respawn_beam_12: 1169185733
+      respawn_beam_13: -1930323636
+      respawn_beam_14: 478852547
+      respawn_beam_15: 320939773
+      respawn_beam_16: -1327835672
+      respawn_beam_17: -1294443660
+      respawn_beam_18: 1505055749
+      respawn_beam_19: -1165787490
+      respawn_beam_20: 1249890048
+      respawn_beam_21: 1062726712
+      respawn_beam_22: 1807880723
+      respawn_beam_23: -843196341
+      respawn_beam_24: -675600259
+      respawn_beam_25: -1357889659
+      respawn_beam_26: 897908972
+      respawn_beam_27: -1550468375
+      respawn_beam_28: -1019479837
+      respawn_beam_29: 496625020
+      respawn_beam_30: 440169955
+      respawn_beam_31: 1838557194
+      respawn_beam_32: -1279200547
+      respawn_beam_33: -1639240633
+      respawn_beam_34: 1995210216
+      respawn_beam_35: 1851403911
+      respawn_beam_36: 838168694
+      respawn_beam_37: 1651332972
+      respawn_beam_38: -1296496820
+      respawn_beam_39: 1754089113
+      respawn_beam_40: -1730357772
+      respawn_beam_41: -721713832
+      respawn_beam_42: 944396940
+      respawn_beam_43: 2134788082
+      respawn_beam_44: 327331184
+      respawn_beam_45: -970371066
+      respawn_beam_46: -1584323084
+      respawn_beam_47: 363382559
+      respawn_beam_48: 1042823451
+      respawn_beam_49: -494270284
+      respawn_beam_50: -43935531
+      respawn_beam_51: 83543254
+      respawn_beam_52: -2011867716
+      respawn_beam_53: 1335114561
+      respawn_beam_54: -681283267
+      respawn_beam_55: -786969012
+      respawn_beam_56: -1177628598
+      respawn_beam_57: 577200961
+      respawn_beam_58: 965187310
+      respawn_beam_59: -1333828137
+      respawn_beam_60: -1263155470
+      respawn_beam_61: -395874362
+      respawn_beam_62: 1341450289
+      respawn_beam_63: 1022864937
+      respawn_beam_64: 1203938508
+      respawn_beam_65: 830651475
+      respawn_beam_66: 419635743
+      respawn_beam_67: 1483780932
+      respawn_beam_68: -622914753
+      respawn_beam_69: -224056088
+      respawn_beam_70: 311876392
+      respawn_beam_71: -1773507354
+      respawn_beam_72: -408139136
+      respawn_beam_73: -1312935903
+      respawn_beam_74: -432496927
+      respawn_beam_75: -427416197
+      vfx_respawn_beam_0: 8559658723233800594
+      vfx_respawn_beam_1: -142589118316335322
+      vfx_respawn_beam_10: -8891470550191464759
+      vfx_respawn_beam_100: 6105588187789253993
+      vfx_respawn_beam_101: 2839143279239528599
+      vfx_respawn_beam_102: -1756046143116030469
+      vfx_respawn_beam_103: 3924409919804814234
+      vfx_respawn_beam_104: 3629464932942213256
+      vfx_respawn_beam_105: 8686471915427925994
+      vfx_respawn_beam_106: -5798710037811504246
+      vfx_respawn_beam_107: -3051164324100320807
+      vfx_respawn_beam_108: 8663990247117718627
+      vfx_respawn_beam_109: 9133618780516722573
+      vfx_respawn_beam_11: -1583711416586561428
+      vfx_respawn_beam_110: -6084589080406155114
+      vfx_respawn_beam_111: -247240462355515863
+      vfx_respawn_beam_112: -1255897405504463927
+      vfx_respawn_beam_113: -7869346611650681399
+      vfx_respawn_beam_114: -2966201788106904324
+      vfx_respawn_beam_115: 4793889332979637498
+      vfx_respawn_beam_116: 7548072118934884662
+      vfx_respawn_beam_117: 6343653917854243689
+      vfx_respawn_beam_118: -8811425548140790046
+      vfx_respawn_beam_119: -8137796122853032549
+      vfx_respawn_beam_12: 8088707915501926586
+      vfx_respawn_beam_120: 8394251090603124572
+      vfx_respawn_beam_121: -4377314691547280304
+      vfx_respawn_beam_122: -4071512900874152171
+      vfx_respawn_beam_123: 1419630883330778146
+      vfx_respawn_beam_124: 8912498247542261371
+      vfx_respawn_beam_125: -4176739356902098487
+      vfx_respawn_beam_126: 6533889886823582357
+      vfx_respawn_beam_127: -1652314650677787184
+      vfx_respawn_beam_128: 7052454349607570722
+      vfx_respawn_beam_129: -5208990973467871230
+      vfx_respawn_beam_13: -3021669778571635311
+      vfx_respawn_beam_130: -7176681835638962507
+      vfx_respawn_beam_131: 1364393357615171057
+      vfx_respawn_beam_132: -6670329351136098548
+      vfx_respawn_beam_133: -614881266815993216
+      vfx_respawn_beam_134: 455860394543575367
+      vfx_respawn_beam_135: 932066878095101553
+      vfx_respawn_beam_136: 7652487676949011967
+      vfx_respawn_beam_137: -2818387406693428714
+      vfx_respawn_beam_138: 8777447964926637762
+      vfx_respawn_beam_139: -3129773981739613449
+      vfx_respawn_beam_14: 5018047716077143869
+      vfx_respawn_beam_140: -3986200133970274249
+      vfx_respawn_beam_141: 875567362811033662
+      vfx_respawn_beam_142: -6260602835361086210
+      vfx_respawn_beam_143: -2827592373697869816
+      vfx_respawn_beam_144: -5154943309745352171
+      vfx_respawn_beam_145: -8401614774896716661
+      vfx_respawn_beam_146: -5543331052220235768
+      vfx_respawn_beam_147: 5341858459581096928
+      vfx_respawn_beam_148: -1027655091644916615
+      vfx_respawn_beam_149: 7956080213993773398
+      vfx_respawn_beam_15: 1973896177222469788
+      vfx_respawn_beam_150: -7273178258249605565
+      vfx_respawn_beam_151: 1815714480744741621
+      vfx_respawn_beam_152: 1769856830223890072
+      vfx_respawn_beam_153: 3777810720591159546
+      vfx_respawn_beam_154: -2371138499721844019
+      vfx_respawn_beam_155: 5775212589613360844
+      vfx_respawn_beam_156: 4235642020561767897
+      vfx_respawn_beam_157: 7230584742681563759
+      vfx_respawn_beam_158: 9096979074458647459
+      vfx_respawn_beam_159: -3331333188984757007
+      vfx_respawn_beam_16: 7407796202845607742
+      vfx_respawn_beam_160: -3760784962667623466
+      vfx_respawn_beam_161: 4443431383962692433
+      vfx_respawn_beam_162: 6698362340105346993
+      vfx_respawn_beam_163: -7494902000475946147
+      vfx_respawn_beam_164: 633438679837813061
+      vfx_respawn_beam_165: -2664549526906036697
+      vfx_respawn_beam_166: -3844570425976062910
+      vfx_respawn_beam_167: 7815350274132236696
+      vfx_respawn_beam_168: 851475522977054682
+      vfx_respawn_beam_169: 8018918072090012059
+      vfx_respawn_beam_17: 5637578386578640319
+      vfx_respawn_beam_170: 5685234153652730894
+      vfx_respawn_beam_171: -3040665301125630018
+      vfx_respawn_beam_172: -6656066716465657831
+      vfx_respawn_beam_173: 5377467091686671509
+      vfx_respawn_beam_174: -2117104753445427263
+      vfx_respawn_beam_175: 8817502773945660286
+      vfx_respawn_beam_176: -7262624228375579076
+      vfx_respawn_beam_177: 6604298575254615171
+      vfx_respawn_beam_178: 5475543460104598500
+      vfx_respawn_beam_179: 3472004963792607921
+      vfx_respawn_beam_18: 3526818588364296609
+      vfx_respawn_beam_180: -4673918309113907598
+      vfx_respawn_beam_181: 3194355339073399602
+      vfx_respawn_beam_182: -3239427137833890043
+      vfx_respawn_beam_183: -3012482098281824880
+      vfx_respawn_beam_184: -4426615435253975440
+      vfx_respawn_beam_185: -1481615203801024464
+      vfx_respawn_beam_186: -2437577451341333837
+      vfx_respawn_beam_187: 491286937659027153
+      vfx_respawn_beam_188: 9117534042621094031
+      vfx_respawn_beam_189: 5852014452500017596
+      vfx_respawn_beam_19: -8637244302017745499
+      vfx_respawn_beam_190: -8523443654467498695
+      vfx_respawn_beam_191: -8394361361113124433
+      vfx_respawn_beam_192: -7455500785891623548
+      vfx_respawn_beam_193: 1570635441951231112
+      vfx_respawn_beam_194: 8626341583809233456
+      vfx_respawn_beam_195: -5051195729599765319
+      vfx_respawn_beam_196: -5043607536737786491
+      vfx_respawn_beam_197: -9029054985130603842
+      vfx_respawn_beam_198: 8562416349960287966
+      vfx_respawn_beam_199: 8544077372950505611
+      vfx_respawn_beam_2: 911226092303846525
+      vfx_respawn_beam_20: -4722281133726956453
+      vfx_respawn_beam_200: 4754024675669799717
+      vfx_respawn_beam_201: 4831513184547638787
+      vfx_respawn_beam_202: -4664231080267650601
+      vfx_respawn_beam_203: 6900439540504863704
+      vfx_respawn_beam_204: 3196960318860959176
+      vfx_respawn_beam_205: -409846707631706881
+      vfx_respawn_beam_206: -7227390372358936584
+      vfx_respawn_beam_207: -5964036400229563570
+      vfx_respawn_beam_208: -1869745119239577681
+      vfx_respawn_beam_209: 6682170813370642567
+      vfx_respawn_beam_21: -6015437981865460098
+      vfx_respawn_beam_210: 8155491242284615515
+      vfx_respawn_beam_211: -5959594335050735511
+      vfx_respawn_beam_212: 7277215466297840787
+      vfx_respawn_beam_213: -511845156705748302
+      vfx_respawn_beam_214: -1875210884434090265
+      vfx_respawn_beam_215: 8178848233542351357
+      vfx_respawn_beam_216: -4942694135274003405
+      vfx_respawn_beam_217: 2536463139989318462
+      vfx_respawn_beam_218: 6390326090193491955
+      vfx_respawn_beam_219: -6327901374302178181
+      vfx_respawn_beam_22: -1096882114078409448
+      vfx_respawn_beam_220: -8614857223660546037
+      vfx_respawn_beam_221: 1997614904357556822
+      vfx_respawn_beam_222: -5465694851598386896
+      vfx_respawn_beam_223: -4299042183907670121
+      vfx_respawn_beam_224: 5559186309264533253
+      vfx_respawn_beam_225: 5955916434002584311
+      vfx_respawn_beam_226: -6926102519662301648
+      vfx_respawn_beam_227: -3231326281765949142
+      vfx_respawn_beam_228: 3865571567754416212
+      vfx_respawn_beam_229: -965036942360531170
+      vfx_respawn_beam_23: -1848560397917285640
+      vfx_respawn_beam_230: -9083998677669598040
+      vfx_respawn_beam_231: -9214874539630039083
+      vfx_respawn_beam_232: -7866182638799578452
+      vfx_respawn_beam_233: 550151088476750953
+      vfx_respawn_beam_234: -6516310489953772807
+      vfx_respawn_beam_235: 5976880164447777781
+      vfx_respawn_beam_236: 7139463020574018301
+      vfx_respawn_beam_237: 1626524372800292566
+      vfx_respawn_beam_238: 24957056971904374
+      vfx_respawn_beam_239: 5752291701214271913
+      vfx_respawn_beam_24: 3685894133216555646
+      vfx_respawn_beam_240: 7761755361246173942
+      vfx_respawn_beam_241: 8521915462682978323
+      vfx_respawn_beam_242: 1584069800744407832
+      vfx_respawn_beam_243: -4162308986511955436
+      vfx_respawn_beam_244: -8912091787751083017
+      vfx_respawn_beam_245: 5296421858613801605
+      vfx_respawn_beam_246: 1851423875796108358
+      vfx_respawn_beam_247: -2784330810064095347
+      vfx_respawn_beam_248: -21445694899772432
+      vfx_respawn_beam_249: -8094699827270055164
+      vfx_respawn_beam_25: 5155596213742257476
+      vfx_respawn_beam_250: 4595029556947608778
+      vfx_respawn_beam_251: -5772850519301226532
+      vfx_respawn_beam_252: 8985910684630004667
+      vfx_respawn_beam_253: 1458929621178476754
+      vfx_respawn_beam_254: -3934292972433914926
+      vfx_respawn_beam_255: 1220583074498166667
+      vfx_respawn_beam_256: -1631651213747897929
+      vfx_respawn_beam_257: 5688568103340143453
+      vfx_respawn_beam_258: 6191040749005216832
+      vfx_respawn_beam_259: -4686418664739809221
+      vfx_respawn_beam_26: -4747990762127624658
+      vfx_respawn_beam_260: -4018562472147163007
+      vfx_respawn_beam_261: -7071943394601123988
+      vfx_respawn_beam_262: -4013656879742353706
+      vfx_respawn_beam_263: -4710302284138613203
+      vfx_respawn_beam_264: 8038371895616599097
+      vfx_respawn_beam_265: 6165099492818045002
+      vfx_respawn_beam_266: -3747045127004995075
+      vfx_respawn_beam_267: -1689341232889774131
+      vfx_respawn_beam_268: -3931072336079608884
+      vfx_respawn_beam_269: -6923389318559213483
+      vfx_respawn_beam_27: 8380677836878079541
+      vfx_respawn_beam_270: -4840659579187655153
+      vfx_respawn_beam_271: 455413823486370898
+      vfx_respawn_beam_272: -1498493441504250114
+      vfx_respawn_beam_273: 8490847717863245627
+      vfx_respawn_beam_274: -5361381429346031852
+      vfx_respawn_beam_275: -1454415584336357359
+      vfx_respawn_beam_276: -478185391872631344
+      vfx_respawn_beam_277: 493280676978083272
+      vfx_respawn_beam_278: -3349266585372869598
+      vfx_respawn_beam_279: -565356064522564541
+      vfx_respawn_beam_28: -2213975502435593954
+      vfx_respawn_beam_280: -4360383714214488859
+      vfx_respawn_beam_281: 1019874198827101555
+      vfx_respawn_beam_282: 751202892048118489
+      vfx_respawn_beam_283: 1053598081102478793
+      vfx_respawn_beam_284: 7354139665386535844
+      vfx_respawn_beam_285: 8947667319559314778
+      vfx_respawn_beam_286: -785392049629093614
+      vfx_respawn_beam_287: -2099830052823305486
+      vfx_respawn_beam_288: -4461952094818844929
+      vfx_respawn_beam_289: 8786574458935028243
+      vfx_respawn_beam_29: 559313976240763279
+      vfx_respawn_beam_290: 5185627076045793931
+      vfx_respawn_beam_291: -825075813919981338
+      vfx_respawn_beam_292: -6404526622616831813
+      vfx_respawn_beam_293: 7661673151009187394
+      vfx_respawn_beam_294: -3674849105882867368
+      vfx_respawn_beam_295: -2122629464028347245
+      vfx_respawn_beam_296: 7685442068262430549
+      vfx_respawn_beam_297: 640826830404126175
+      vfx_respawn_beam_298: 1397927789035931388
+      vfx_respawn_beam_299: -7233248799928968028
+      vfx_respawn_beam_3: -3233569858326945288
+      vfx_respawn_beam_30: -1321073394617882240
+      vfx_respawn_beam_300: 3240555548681331456
+      vfx_respawn_beam_301: -5048671943865939084
+      vfx_respawn_beam_302: 5028554642268646064
+      vfx_respawn_beam_303: -2479065727652440044
+      vfx_respawn_beam_304: -3189353418097387167
+      vfx_respawn_beam_305: 8131097419925435320
+      vfx_respawn_beam_306: -7219336058900135599
+      vfx_respawn_beam_307: -407309926395528935
+      vfx_respawn_beam_308: 8295690888590855602
+      vfx_respawn_beam_309: 1351522647612548265
+      vfx_respawn_beam_31: -2201219870681390812
+      vfx_respawn_beam_310: 3609697486272047659
+      vfx_respawn_beam_311: 3134679724267428941
+      vfx_respawn_beam_312: -8720973115109343078
+      vfx_respawn_beam_313: 5877646411009526435
+      vfx_respawn_beam_314: 3396622423140051904
+      vfx_respawn_beam_315: 6746289167247845505
+      vfx_respawn_beam_316: 5844401059574364330
+      vfx_respawn_beam_317: -4081653091366177782
+      vfx_respawn_beam_318: -2904635444368413197
+      vfx_respawn_beam_319: 4645228390420893082
+      vfx_respawn_beam_32: -5503052614219109999
+      vfx_respawn_beam_320: -3303301438988342828
+      vfx_respawn_beam_321: -8252899894437023102
+      vfx_respawn_beam_322: -715721124697440632
+      vfx_respawn_beam_323: 272178780842623627
+      vfx_respawn_beam_324: 4853114526251801278
+      vfx_respawn_beam_325: 1576582518002922306
+      vfx_respawn_beam_326: 2010152600226839085
+      vfx_respawn_beam_327: -1653394465852169022
+      vfx_respawn_beam_328: 5734021623396714067
+      vfx_respawn_beam_329: -5882184570650266452
+      vfx_respawn_beam_33: -6055600702817235714
+      vfx_respawn_beam_330: -3196064036982901025
+      vfx_respawn_beam_331: -5869104595531678371
+      vfx_respawn_beam_332: -8964398880513717424
+      vfx_respawn_beam_333: -6325585644330363901
+      vfx_respawn_beam_334: -8562027933886076875
+      vfx_respawn_beam_335: 8399064204734113765
+      vfx_respawn_beam_336: 8972045905106693791
+      vfx_respawn_beam_337: 4366837688463376495
+      vfx_respawn_beam_338: -5374858496100903047
+      vfx_respawn_beam_339: 6760465022158088072
+      vfx_respawn_beam_34: -3889126503483089366
+      vfx_respawn_beam_340: -7573441461348596347
+      vfx_respawn_beam_341: 519110579953884552
+      vfx_respawn_beam_342: 1244677811650242459
+      vfx_respawn_beam_343: 7872436626073693973
+      vfx_respawn_beam_344: 7372192975634062041
+      vfx_respawn_beam_345: -598782583086923791
+      vfx_respawn_beam_346: -8688191721194814757
+      vfx_respawn_beam_347: 1123586245791282300
+      vfx_respawn_beam_348: 6419785274592929226
+      vfx_respawn_beam_349: -634939090326164894
+      vfx_respawn_beam_35: -4771369526960328115
+      vfx_respawn_beam_350: 8299632022442844863
+      vfx_respawn_beam_351: -4053028122968198179
+      vfx_respawn_beam_352: 6144501654299631922
+      vfx_respawn_beam_353: 3766278180037883055
+      vfx_respawn_beam_354: 1786581465952666061
+      vfx_respawn_beam_355: -2750481555761630694
+      vfx_respawn_beam_356: -6257760065645195929
+      vfx_respawn_beam_357: -5273038060973911344
+      vfx_respawn_beam_358: -5788599078139701344
+      vfx_respawn_beam_359: 3993806102979344102
+      vfx_respawn_beam_36: -2896272670685086822
+      vfx_respawn_beam_360: 7398627848607862605
+      vfx_respawn_beam_361: 8479680091416911633
+      vfx_respawn_beam_362: -8007790207893540939
+      vfx_respawn_beam_363: 3193023653487413646
+      vfx_respawn_beam_364: -3552667862803620836
+      vfx_respawn_beam_365: 7315484358098196828
+      vfx_respawn_beam_366: -361465734749188374
+      vfx_respawn_beam_367: 395510258278051428
+      vfx_respawn_beam_368: 7428900147080837526
+      vfx_respawn_beam_369: -3158652060999853438
+      vfx_respawn_beam_37: 3664508194168152925
+      vfx_respawn_beam_370: -4592479117487239566
+      vfx_respawn_beam_371: 2540125317817528120
+      vfx_respawn_beam_372: -1329745275507542659
+      vfx_respawn_beam_373: -4198375924512878537
+      vfx_respawn_beam_374: 6401598727248738575
+      vfx_respawn_beam_375: 5904441793017044534
+      vfx_respawn_beam_376: -7901937148579048688
+      vfx_respawn_beam_377: 2848233911751906599
+      vfx_respawn_beam_378: -8938869457090708867
+      vfx_respawn_beam_379: 2501293308585459146
+      vfx_respawn_beam_38: -6433165049974435461
+      vfx_respawn_beam_380: -4070310196883136482
+      vfx_respawn_beam_381: -416838815994561818
+      vfx_respawn_beam_382: -2507487976750939107
+      vfx_respawn_beam_383: 6258264798969552791
+      vfx_respawn_beam_384: -4830318023317500246
+      vfx_respawn_beam_39: 1991672161693431155
+      vfx_respawn_beam_4: -8561697940440416805
+      vfx_respawn_beam_40: -6405387067642765561
+      vfx_respawn_beam_41: -7340278896282142507
+      vfx_respawn_beam_42: 8398690601289726197
+      vfx_respawn_beam_43: -4528049724188307923
+      vfx_respawn_beam_44: -1240928055361187412
+      vfx_respawn_beam_45: -6137874448616594091
+      vfx_respawn_beam_46: -7981144859832175417
+      vfx_respawn_beam_47: -218664765510237120
+      vfx_respawn_beam_48: 3019951830018710794
+      vfx_respawn_beam_49: 2904558038043369528
+      vfx_respawn_beam_5: 4287304204808342267
+      vfx_respawn_beam_50: 6405265775260433859
+      vfx_respawn_beam_51: -3939445995431511988
+      vfx_respawn_beam_52: -4226798289380039051
+      vfx_respawn_beam_53: -7538915508005970062
+      vfx_respawn_beam_54: 8937077270641745368
+      vfx_respawn_beam_55: 8466988094818002126
+      vfx_respawn_beam_56: 4396061474480735830
+      vfx_respawn_beam_57: 2371484635495053509
+      vfx_respawn_beam_58: 8990410804724114933
+      vfx_respawn_beam_59: -2757932639258902044
+      vfx_respawn_beam_6: -2819703687339780882
+      vfx_respawn_beam_60: -2890326677051318037
+      vfx_respawn_beam_61: -477338058207903243
+      vfx_respawn_beam_62: -4507919996446665675
+      vfx_respawn_beam_63: 8743528997345509507
+      vfx_respawn_beam_64: 5802312261065558206
+      vfx_respawn_beam_65: -4497661480869807561
+      vfx_respawn_beam_66: 4881221264818286920
+      vfx_respawn_beam_67: 5043775073103810304
+      vfx_respawn_beam_68: -6143497376508188767
+      vfx_respawn_beam_69: -4167134025689244882
+      vfx_respawn_beam_7: -9110540232941261060
+      vfx_respawn_beam_70: -5632689854205723157
+      vfx_respawn_beam_71: -8294102397745083418
+      vfx_respawn_beam_72: -3247108744328018970
+      vfx_respawn_beam_73: 6852990729185239013
+      vfx_respawn_beam_74: -4832054058389587423
+      vfx_respawn_beam_75: -5071092765140640132
+      vfx_respawn_beam_76: 4336682115479160453
+      vfx_respawn_beam_77: 445459993922679231
+      vfx_respawn_beam_78: 7394439371881862534
+      vfx_respawn_beam_79: 417597157058067489
+      vfx_respawn_beam_8: -5415174015523688198
+      vfx_respawn_beam_80: -7580734435704838343
+      vfx_respawn_beam_81: 4426127568097727095
+      vfx_respawn_beam_82: -3789850336155134639
+      vfx_respawn_beam_83: 7551430016282135680
+      vfx_respawn_beam_84: -6362489242581551502
+      vfx_respawn_beam_85: -5366679971132616652
+      vfx_respawn_beam_86: -9222028598987510163
+      vfx_respawn_beam_87: -7332161373509275362
+      vfx_respawn_beam_88: 99052977253179678
+      vfx_respawn_beam_89: 2295475220260973570
+      vfx_respawn_beam_9: -6725863630368436818
+      vfx_respawn_beam_90: -8041489201225459024
+      vfx_respawn_beam_91: -8820612282770008438
+      vfx_respawn_beam_92: 3434294040115417929
+      vfx_respawn_beam_93: 4875618457112459470
+      vfx_respawn_beam_94: 6169211143206621854
+      vfx_respawn_beam_95: -1760846298904059846
+      vfx_respawn_beam_96: 3926624808935651780
+      vfx_respawn_beam_97: 6019868324474046882
+      vfx_respawn_beam_98: 6032548519540522204
+      vfx_respawn_beam_99: -6737276254059272157
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

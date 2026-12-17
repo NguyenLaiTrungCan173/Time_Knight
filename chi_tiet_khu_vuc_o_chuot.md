@@ -123,29 +123,36 @@ Mỗi chất liệu trong Khu Ổ Chuột được thiết kế tỉ mỉ để 
 
 ---
 
-## 4. BỐ CỤC CÁC PHÂN KHU HÌNH HỌC (ROOM-BY-ROOM BREAKDOWN)
+## 4. BỐ CỤC & KÍCH THƯỚC CÁC PHÂN KHU HÌNH HỌC (ROOM-BY-ROOM BREAKDOWN)
 
-Bố cục không gian tuân thủ **100% bản vẽ tay phác thảo**:
+Bố cục không gian tuân thủ **100% bản vẽ tay phác thảo** và đồng bộ với quy chuẩn `64×64 px, PPU = 64, Camera Size = 7` (`~25 × 14 ô/màn hình`) trong [PROJECT_SETUP_GUIDE.md](file:///c:/Users/Admin/Documents/Game/Unity%20Acess/Tile_project/PROJECT_SETUP_GUIDE.md). Tổng độ rộng toàn **Khu Ổ Chuột đạt `130 – 140 ô` (`~5.2 – 5.6` màn hình ngang)**:
 
+```text
+|<-------------- 130 - 140 ô (5.2 - 5.6 màn hình) ------------->|
+|<-- 30 ô -->|<----- 45 ô ----->|<----------- 55 ô ------------>|
++------------+------------------+-------------------------------+
+|    NHÀ     |    ĐƯỜNG ẨN      |             CHỢ ĐEN           | -> Thang máy
+|  (28-30 ô) |    (45-50 ô)     |          (50-55 ô)            |    (Tầng giữa)
++------------+------------------+---------------+---------------+
+|                                               |     KEY 2     |
+|           KHU Ổ CHUỘT CHÍNH                   |   (45-50 ô)   |
+|               (80-85 ô)                       +---------------+
+|                                               |    BOSS 1     | -> Thang máy
++-----------------------------------+-----------+   (45-50 ô)   |    (Đáy)
+|         VỰC KEY 1 & CỬA CỐNG      |           +---------------+
+|              (75-80 ô)            |  (Khu Cống Ngầm bước lên)
++-----------------------------------+
 ```
-+---------------------------------------------------------------------------------------+
-| [NHÀ] ───► [ĐƯỜNG ẨN] ───► [CHỢ ĐEN]                                                 |
-| (Spawn)    (Vách sập)      (NPC Thợ Rèn, Lore)                                        |
-|   │                                                                                   |
-|   ▼ (Dốc hẻm phế liệu)                     [KEY 2]                                    |
-|                                            (Gác lửng kho hàng)                        |
-|                                                   │                                   |
-|                                                   ▼                                   |
-|                                            [CỔNG 2 KHÓA]                              |
-|                                                   │                                   |
-|                                                   ▼                                   |
-| [KEY 1] ─────────────────────────────────► [ĐẤU TRƯỜNG BOSS 1] ──► [THANG MÁY TẦNG 2] |
-| (Đáy rác ngập nước)                        (JUNK GOLIATH)            (Trục đứng)      |
-|                                                   │                                   |
-|                                                   ▼                                   |
-|                                            [CỬA CỐNG NGẦM]                            |
-+---------------------------------------------------------------------------------------+
-```
+
+| Phân khu / Room | Độ rộng (`Size = 7`) | Quy đổi màn hình | Chiều cao gợi ý | Ghi chú triển khai (`+4–6 ô` tường biên ngoài) |
+| :--- | :---: | :---: | :---: | :--- |
+| **1. Nhà (Spawn/Save)** | `28 – 30 ô` | `~1.2` màn hình | `14 – 16 ô` | Vừa đủ Giường Save, bàn đồng hồ và vách phá `Đường ẩn`. |
+| **2. Đường Ẩn (Secret)** | `45 – 50 ô` | `~1.8 – 2.0` màn hình | `12 – 14 ô` | `~15 ô` hành lang đầu + `~30–35 ô` ống chui gạch chéo. |
+| **3. Chợ Đen (Safe Hub)** | `50 – 55 ô` | `~2.0 – 2.2` màn hình | `16 – 18 ô` | Tách 2 NPC (`18–20 ô`), lối tụt xuống `Key 2`, cửa ra Thang máy. |
+| **4. Khu Ổ Chuột Chính** | `80 – 85 ô` | `~3.2 – 3.4` màn hình | `32 – 38 ô` | Gồm 2–3 tầng giàn giáo/mái tôn, 4–5 cụm thử thách & quái. |
+| **5. Vực Key 1 & Cửa Cống** | `75 – 80 ô` | `~3.0 – 3.2` màn hình | `20 – 24 ô` | `Key 1` (trái) → cầu bẫy chông (giữa) → `Cửa cống` & dốc lên Boss (phải). |
+| **6. Gác Lửng Key 2** | `45 – 50 ô` | `~1.8 – 2.0` màn hình | `18 – 22 ô` | `~22 ô` hành lang dây xích + `~25 ô` sân đấu `Slum Butcher`. |
+| **7. Đấu Trường Boss 1** | `45 – 50 ô` *(+ `12 ô` sảnh)* | `~1.8 – 2.0` màn hình | `18 – 22 ô` | Rộng gấp đôi Camera (`25 ô`), có 2 vách tường phẳng test Wall Jump. |
 
 ---
 
@@ -219,29 +226,33 @@ Tất cả kẻ địch đều được thiết kế dựa trên các sprite có
 
 ## 6. PHÂN TẦNG CHIỀU SÂU ĐỒ HỌA 2D (PARALLAX LAYERING SYSTEM)
 
-Để mang lại không gian sống động và chiều sâu hun hút cho màn chơi sidescroll:
+Bộ asset Parallax `1376 × 768 px` (PNG RGBA tách nền trong suốt) đã được xuất hoàn chỉnh tại `Asset_map/Khu_O_chuot/Parallax/` (xem trước: [00_Slums_Parallax_Composite.png](file:///c:/Users/Admin/Documents/Game/Unity%20Acess/Asset_map/Khu_O_chuot/Parallax/00_Slums_Parallax_Composite.png)):
 
 ```
-[ LỚP TIỀN CẢNH / FOREGROUND ] (Sorting Layer: Foreground, +20)
-  ├── Các dây phơi quần áo rách rưới, dây điện đứt đung đưa sát ống kính.
-  ├── Khung dầm thép đen mờ cắt góc máy tạo cảm giác chật chội.
+[ LỚP TIỀN CẢNH / FOREGROUND ] (Sorting Layer: Foreground, +20) - Parallax: 1.20
+  ├── Asset: 04_ForegroundFraming_Layer+1.png
+  ├── Các dây xích móc sắt, dây điện đứt, mái tôn rỉ & ống dẫn rủ sát góc máy.
+  └── Khung dầm thép chữ I tán đinh cắt góc (tắt/giảm mật độ tại Safe Hub Chợ Đen).
         │
-[ LỚP GAMEPLAY / MAIN PLATFORMS ] (Sorting Layer: Default, 0)
+[ LỚP GAMEPLAY / MAIN PLATFORMS ] (Sorting Layer: Default / Ground, 0)
   ├── Mái tôn lượn sóng, dầm thép I-Beam, sàn gỗ mục có Collider.
   ├── Nhân vật Time Knight, Kẻ địch, Bẫy chông sắt, Key 1, Key 2 và Boss 1.
-  ├── Mép bục nhảy luôn có vệt rỉ vàng sáng nổi bật đảm bảo độ dễ nhìn (Readability).
+  └── Mép bục nhảy luôn có vệt rỉ vàng sáng nổi bật đảm bảo độ dễ nhìn (Readability).
         │
-[ LỚP HẬU CẢNH GẦN / BACKGROUND NEAR ] (Sorting Layer: BG_Near, -10) - Parallax: 0.7
-  ├── Các lán trại tôn xếp chồng lên nhau, cửa sổ le lói ánh đèn dây tóc vàng.
-  ├── Cầu thang sắt thoát hiểm zic-zac phía sau các bức tường.
+[ LỚP HẬU CẢNH GẦN / BACKGROUND NEAR ] (Sorting Layer: BG_Near, -10) - Parallax: 0.70
+  ├── Asset: 03_NearSlumAlley_Layer-1.png
+  ├── Nhà gạch đỏ nâu, mảng tôn lượn sóng rỉ, cầu thang thoát hiểm zic-zac, dây phơi.
+  └── Thùng phuy cháy, bóng đèn sợi đốt vàng ấm và biển neon chợ đen.
         │
-[ LỚP HẬU CẢNH GIỮA / BACKGROUND MID ] (Sorting Layer: BG_Mid, -20) - Parallax: 0.4
-  ├── Những cột khói xám bốc lên từ các đống rác cháy âm ỉ.
-  ├── Biển hiệu neon chớp tắt mờ ảo của các khu phố ngầm xa xôi.
+[ LỚP HẬU CẢNH GIỮA / BACKGROUND MID ] (Sorting Layer: BG_Mid, -20) - Parallax: 0.40
+  ├── Asset: 02_FarSlumRoofs_Layer-2.png
+  ├── Bóng dãy mái tôn chắp vá, tháp giàn giáo, ống khói bốc khói xa xa.
+  └── Ánh đèn cửa sổ vàng và cụm ánh sáng neon tím/lơ mờ ảo.
         │
 [ LỚP HẬU CẢNH XA / BACKGROUND FAR ] (Sorting Layer: BG_Far, -30) - Parallax: 0.15
-  ├── Bóng đen khổng lồ của vách núi nhân tạo và Trục Thang Máy Trung Tâm sừng sững.
-  └── Bầu trời nhân tạo tối mịt không bao giờ thấy ánh mặt trời.
+  ├── Asset: 01_DeepCavern_Layer-3.png
+  ├── Vòm đá đỡ tầng trên và bóng tháp Trục Thang Máy Trung Tâm sừng sững trong khói bụi.
+  └── Luồng sáng vàng bụi lọc qua kẽ trần khu nhà giàu phía trên.
 ```
 
 ---

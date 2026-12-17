@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 497efdf0543743f41937cb9761f69afc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5465031968031629113
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_0
+  - first:
+      213: 3511513787354327131
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_1
+  - first:
+      213: -8282768536586731944
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_2
+  - first:
+      213: -5751675893821991584
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_3
+  - first:
+      213: 2321078792046445024
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_4
+  - first:
+      213: 3844274002774931108
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_5
+  - first:
+      213: 2050001149235656803
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_6
+  - first:
+      213: -203303232036888546
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_7
+  - first:
+      213: -1602872175984211994
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_8
+  - first:
+      213: 8185145475689700528
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_9
+  - first:
+      213: 8021329521562746935
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_10
+  - first:
+      213: 536937363425379623
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_11
+  - first:
+      213: 5497714648003144775
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_12
+  - first:
+      213: 3461686534285860235
+    second: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0225b416e4824b0800000000000000
+      internalID: -5465031968031629113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_1
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 9
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58242f4f276bb030800000000000000
+      internalID: 3511513787354327131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 9
+        width: 72
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e37f366e1bd0d80800000000000000
+      internalID: -8282768536586731944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_3
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 9
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065109d8f31fd20b0800000000000000
+      internalID: -5751675893821991584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_4
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 9
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e10f9f1dd0263020800000000000000
+      internalID: 2321078792046445024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_5
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 9
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a63ba276da995530800000000000000
+      internalID: 3844274002774931108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_6
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 9
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36875511f21137c10800000000000000
+      internalID: 2050001149235656803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_7
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 9
+        width: 77
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a0c0a9c8bd2df0800000000000000
+      internalID: -203303232036888546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_8
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 75
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e78a129f3471c9e0800000000000000
+      internalID: -1602872175984211994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_9
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 59
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc5161817a779170800000000000000
+      internalID: 8185145475689700528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_10
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 53
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7300a1773bc715f60800000000000000
+      internalID: 8021329521562746935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725ca9defa5937700800000000000000
+      internalID: 536937363425379623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_12
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 34
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c60be185ecb4c40800000000000000
+      internalID: 5497714648003144775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_13
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d9cd7ef816a0030800000000000000
+      internalID: 3461686534285860235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_0: -5465031968031629113
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_1: 3511513787354327131
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_10: 8021329521562746935
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_11: 536937363425379623
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_12: 5497714648003144775
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_13: 3461686534285860235
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_2: -8282768536586731944
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_3: -5751675893821991584
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_4: 2321078792046445024
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_5: 3844274002774931108
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_6: 2050001149235656803
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_7: -203303232036888546
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_8: -1602872175984211994
+      The-green-bellied-mosquito-hovers-in-place-before-its-abdome-export_9: 8185145475689700528
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

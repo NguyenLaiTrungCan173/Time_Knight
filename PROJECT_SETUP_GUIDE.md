@@ -18,38 +18,65 @@ Tài liệu này tổng hợp các thiết lập cốt lõi, quy ước thư m�
 
 ## 2. Cấu trúc thư mục chuẩn (`Assets/`)
 
-Mọi asset mới phải đặt đúng thư mục theo chức năng:
+Mọi asset mới phải đặt đúng thư mục theo chức năng và 4 khu vực chuẩn (`Slums`, `Sewers`, `Factory`, `RichDistrict` + `Elevator`):
 
 ```text
 Assets/
-├── Art/
-│   ├── Backgrounds/        # Ảnh nền (parallax background) theo từng khu vực
-│   ├── TilePalettes/       # Các Tile Palette (.prefab) dùng để vẽ Tilemap
-│   ├── Tiles/              # Tile assets & Rule Tiles (tách theo khu vực)
-│   │   ├── Slums/
-│   │   └── Sewers/
-│   └── Tilesets/           # File gốc .aseprite / spritesheet tileset
+├── Animations/                 # Toàn bộ AnimationClip (.anim) & AnimatorController (.controller)
+│   ├── Bosses/                 # Factory/
+│   ├── Enemies/                # Factory/, RichDistrict/, Sewers/, Slums/
+│   ├── Environment/            # Cửa, piston, van hơi, FoundryGate/
+│   ├── Items/
+│   └── Player/                 # Clip & controller chính (+ Legacy/)
+├── Art/                        # Toàn bộ hình ảnh, sprite, tilemap, font, material
+│   ├── Backgrounds/            # Parallax background: Factory/, RichDistrict/, Slums/
+│   ├── Characters/
+│   │   ├── Bosses/             # Factory/
+│   │   ├── Enemies/            # Factory/, RichDistrict/ (Extracted, Source), Sewers/, Slums/
+│   │   ├── NPCs/
+│   │   └── Player/             # .aseprite chính, RichDistrict/, Legacy/
+│   ├── Environment/            # Props & môi trường: Elevator/, Factory/, RichDistrict/, Sewers/
+│   ├── Fonts/                  # Font chữ (.ttf)
+│   ├── Items/                  # Relics/
+│   ├── Materials/              # Material VFX / Shader 2D
+│   ├── Tilemaps/               # Thống nhất toàn bộ Tilemap tại một nơi
+│   │   ├── Palettes/           # Tile Palette (.prefab): Factory/, RichDistrict/, Slums/
+│   │   ├── Tiles/              # Tile assets (.asset): Factory/, RichDistrict/, Slums/
+│   │   └── Tilesets/           # File gốc .aseprite / .png: Factory/, RichDistrict/, Sewers/, Slums/
+│   ├── UI/                     # Icon, thanh máu, khung UI, TimeKnight_Tools.aseprite
+│   └── VFX/                    # PixelFX/
+├── Audio/                      # Nhạc nền (BGM) & hiệu ứng âm thanh (SFX)
 ├── Prefabs/
-│   ├── Enemies/            # Prefab quái vật
-│   ├── Environment/        # Bệ di chuyển, cửa, bẫy, công tắc, props tương tác
-│   ├── Level/              # ScenePortal, SpawnPoint, CameraBounds, LevelManager
-│   ├── Managers/           # GameManager, AudioManager (DontDestroyOnLoad)
-│   ├── Player/             # Player.prefab
-│   └── UI/                 # HUD, PauseMenu, màn hình chuyển cảnh
+│   ├── Enemies/                # Factory/, RichDistrict/, Sewers/, Slums/, Projectiles/
+│   ├── Environment/            # Factory/, Hazards/, Mechanics/
+│   ├── Level/                  # NextLevel, ScenePortal, SpawnPoint, CameraBounds...
+│   ├── Managers/               # GameManager, AudioManager (DontDestroyOnLoad)
+│   ├── Player/                 # Player.prefab
+│   ├── UI/                     # GameplayUI, PauseMenu, màn hình chuyển cảnh
+│   └── VFX/                    # PF_VFX_*
+├── Resources/                  # Chỉ chứa asset cần Resources.Load() (VD: ToolIconCatalog.asset)
 ├── Scenes/
-│   ├── Levels/             # Các scene gameplay chính
-│   │   ├── Slums/          # VD: Slums_01, Slums_02...
-│   │   └── Sewers/         # VD: Sewers_01, Sewers_Boss...
-│   ├── Templates/          # Chứa Level_Template để nhân bản khi tạo scene mới
-│   └── UI/                 # MainMenu, Loading...
-├── ScriptableObjects/      # Dữ liệu cấu hình dùng chung giữa các scene
+│   ├── Levels/
+│   │   ├── Slums/              # Slum_Room_01, Slums_Combined...
+│   │   ├── Elevator/           # ElevatorShaft
+│   │   ├── Sewers/             # Sewers_Combined...
+│   │   ├── Factory/            # Level101 .. Level105
+│   │   └── RichDistrict/       # RichDistrictMap
+│   ├── Templates/              # Level_Template dùng để nhân bản scene mới
+│   └── UI/                     # MainMenu, Loading...
+├── ScriptableObjects/          # Toàn bộ ScriptableObject dữ liệu gameplay
+│   ├── Enemies/                # Factory/, RichDistrict/, Sewers/, Slums/
+│   └── Player/                 # DefaultPlayerData.asset
 ├── Scripts/
-│   ├── Enemies/
-│   ├── Level/              # ScenePortal, SpawnPoint, Platform, Trap...
-│   ├── Managers/
-│   ├── Player/             # Chứa PlayerController.cs
-│   └── UI/
-└── Sprites/                # Sprite nhân vật, quái vật, icon
+│   ├── Core/                   # HealthSystem, Camera/, Combat/, Data/, Managers/, Systems/
+│   ├── Editor/                 # Công cụ Unity Editor (tên thư mục bắt buộc là Editor)
+│   ├── Enemies/                # AI/, Bosses/, Core/, Factory/, Projectiles/, RichDistrict/
+│   ├── Level/                  # Script level + Environment/, Hazards/, Mechanics/
+│   ├── Player/                 # PlayerController, PlayerCombat, PlayerHealth...
+│   ├── UI/                     # HUD, Menu, Inventory, HealthBar, ToolIconCatalog...
+│   └── VFX/                    # DashAfterImageGhost, OneShotSpriteVFX
+├── Settings/                   # Thiết lập hệ thống Unity (URP, Renderer2D, InputSystem, Physics2D)
+└── TextMesh Pro/               # Gói tài nguyên chuẩn của TextMesh Pro (không di chuyển)
 ```
 
 > **Quy tắc Git & Meta:** Luôn di chuyển hoặc đổi tên file **bên trong cửa sổ Project của Unity Editor** (không kéo thả ngoài Windows Explorer) để không làm đứt liên kết file `.meta`.

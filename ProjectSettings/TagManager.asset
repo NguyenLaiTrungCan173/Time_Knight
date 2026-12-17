@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ground
+  - Player
+  - Enemy
+  - EnemyProjectile
   layers:
   - Default
   - TransparentFX
@@ -17,15 +20,15 @@ TagManager:
   - 'Ground '
   - 'Player '
   - 'Foreground '
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Enemy
+  - EnemyProjectile
+  - EnemyHitbox
+  - WallJumpable
+  - IronBar
+  - Hazard
+  - Items
+  - Piston
+  - CameraBound
   - 
   - 
   - 
@@ -45,11 +48,17 @@ TagManager:
   - name: Background
     uniqueID: 2369196641
     locked: 0
+  - name: Background_Near
+    uniqueID: 2699063951
+    locked: 0
   - name: Tilemap_BG
     uniqueID: 375930871
     locked: 0
   - name: Ground
     uniqueID: 2114789387
+    locked: 0
+  - name: Object
+    uniqueID: 2181380777
     locked: 0
   - name: Player
     uniqueID: 3788056757

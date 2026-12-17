@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 089c42bc7019c274d9b71620c1ecc475
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7281199959898797058
+    second: Factory_Props_Decor_Sheet_0
+  - first:
+      213: 8815645719134043392
+    second: Factory_Props_Decor_Sheet_1
+  - first:
+      213: -6270124053648420634
+    second: Factory_Props_Decor_Sheet_2
+  - first:
+      213: -4016466701989339862
+    second: Factory_Props_Decor_Sheet_3
+  - first:
+      213: -6739844199684941002
+    second: Factory_Props_Decor_Sheet_4
+  - first:
+      213: -1146158339670972084
+    second: Factory_Props_Decor_Sheet_5
+  - first:
+      213: 2154628458399134216
+    second: Factory_Props_Decor_Sheet_6
+  - first:
+      213: 2282190234799515938
+    second: Factory_Props_Decor_Sheet_7
+  - first:
+      213: -1540942190715963180
+    second: Factory_Props_Decor_Sheet_8
+  - first:
+      213: 5728128964572595061
+    second: Factory_Props_Decor_Sheet_9
+  - first:
+      213: -606738806404368931
+    second: Factory_Props_Decor_Sheet_10
+  - first:
+      213: 6109727610035331107
+    second: Factory_Props_Decor_Sheet_11
+  - first:
+      213: 897743904851118660
+    second: Factory_Props_Decor_Sheet_12
+  - first:
+      213: 4170454390261407921
+    second: Factory_Props_Decor_Sheet_13
+  - first:
+      213: -4808033934329671653
+    second: Factory_Props_Decor_Sheet_14
+  - first:
+      213: -3498453817852160069
+    second: Factory_Props_Decor_Sheet_15
+  - first:
+      213: -6031060947640500138
+    second: Factory_Props_Decor_Sheet_16
+  - first:
+      213: -5298122396603675727
+    second: Factory_Props_Decor_Sheet_17
+  - first:
+      213: 8900037648049057619
+    second: Factory_Props_Decor_Sheet_18
+  - first:
+      213: -8930634958000415962
+    second: Factory_Props_Decor_Sheet_19
+  - first:
+      213: -852736427705068589
+    second: Factory_Props_Decor_Sheet_20
+  - first:
+      213: -6919463532080898844
+    second: Factory_Props_Decor_Sheet_21
+  - first:
+      213: -6657910346836668991
+    second: Factory_Props_Decor_Sheet_22
+  - first:
+      213: -8358841081157842847
+    second: Factory_Props_Decor_Sheet_23
+  - first:
+      213: 1694234839633544066
+    second: Factory_Props_Decor_Sheet_24
+  - first:
+      213: 8338005158154626368
+    second: Factory_Props_Decor_Sheet_25
+  - first:
+      213: -5255770218007865803
+    second: Factory_Props_Decor_Sheet_26
+  - first:
+      213: 2196621913408490783
+    second: Factory_Props_Decor_Sheet_27
+  - first:
+      213: 4218932213704445831
+    second: Factory_Props_Decor_Sheet_28
+  - first:
+      213: 2367144534166172632
+    second: Factory_Props_Decor_Sheet_29
+  - first:
+      213: -3853987043551928096
+    second: Factory_Props_Decor_Sheet_30
+  - first:
+      213: -1542074770283321914
+    second: Factory_Props_Decor_Sheet_31
+  - first:
+      213: -4543459560727461944
+    second: Factory_Props_Decor_Sheet_32
+  - first:
+      213: 1265082111633825880
+    second: Factory_Props_Decor_Sheet_33
+  - first:
+      213: -5858718423684028932
+    second: Factory_Props_Decor_Sheet_34
+  - first:
+      213: -5205549988409271576
+    second: Factory_Props_Decor_Sheet_35
+  - first:
+      213: -4248356990406850020
+    second: Factory_Props_Decor_Sheet_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Factory_Decor_00
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 212
+        width: 15
+        height: 166
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808e076d9061c8242afa2e098b9532c3
+      internalID: -2083369541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_03
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 254
+        width: 32
+        height: 124
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b528178c0b7b8a74c872eb1605c6a3f5
+      internalID: 1009706739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Barrel_Rust
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 254
+        width: 49
+        height: 124
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4362390589160214aaae43d4e6ffad68
+      internalID: 1998285824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_ArrowRight
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 255
+        width: 51
+        height: 123
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7bad381ea7d3e0418868b057d91c0c8
+      internalID: -134196504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Barrel_Wood
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 258
+        width: 50
+        height: 120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e1ffb2b910a6b4599e798cc8b0236d
+      internalID: -1229279232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_01
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 264
+        width: 17
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7090dff8d82ca94db4e398ccd0a629d
+      internalID: -1065550407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_ControlConsole
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 265
+        width: 89
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f47df1de571a142b9b4567890f69ca
+      internalID: 1519169550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_Flammable
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 266
+        width: 117
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ba9281f72bfe745ad9c7a7b2aa5dd9
+      internalID: -157466137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_TwinGears
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 269
+        width: 148
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26c209e9e68ba644b2359e017e0b29a
+      internalID: 66486147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_02
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 274
+        width: 206
+        height: 104
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e7b1169bcffe204e8e205cbaf750e55
+      internalID: 2063198509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_MetalCrates
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 275
+        width: 68
+        height: 103
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5898acb3ee3ce5419387d5c63f0c6ce
+      internalID: -1667794980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign_Radiation
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 104
+        width: 118
+        height: 102
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2700c4b90fd6145b1137535a91e081
+      internalID: 1529003898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_11
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 107
+        width: 52
+        height: 99
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8682d582c1285743b896b3106c66cf0
+      internalID: -434580666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_12
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 112
+        width: 93
+        height: 94
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7ab611f3713514bb324b1307582c5e
+      internalID: 1384105560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Barrel_Copper
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 112
+        width: 64
+        height: 94
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bde32e4eefb77b045bf1ad5531938189
+      internalID: 216631531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_WallSwitch
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 113
+        width: 59
+        height: 93
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4d67f79fd27b64b88d9b16bc7d6560
+      internalID: 712930749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_13
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 115
+        width: 91
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c0259f8575cbd4fa2f9a199e0f76f1
+      internalID: 339857145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_06
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 117
+        width: 26
+        height: 89
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8865f3439e6a3764682c972d31cd9ac0
+      internalID: -1200712164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Barrel_Hazard
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 119
+        width: 60
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a9410405922144ca0aef785b5b5a7e
+      internalID: -1165216627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_ScrapHeap
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 124
+        width: 117
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c76a1028531727418b2914ec4e40a47
+      internalID: 1492793747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_10
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 125
+        width: 103
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bd3512dbb1cb448bb21cadfc7f9bee
+      internalID: -502582357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_18
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 127
+        width: 77
+        height: 79
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b435d1301374c9449b9d156c95a867b3
+      internalID: 1480035722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 24
+        width: 165
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47c354d84354a643a2724ababfdb4c1
+      internalID: 415354903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prop_Generator
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 24
+        width: 60
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e11691241a4274facaa21790a46297
+      internalID: 2079209797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_08
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 27
+        width: 40
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7f4ff0108a07847baf37d79f5e39d9
+      internalID: 1552780488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 27
+        width: 73
+        height: 71
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66f8b03b5e405141bea9af63a67ac10
+      internalID: -534770585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_05
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 29
+        width: 68
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1246df86f11e5ac47b505b05c54c5bd5
+      internalID: 1751367877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_14
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 30
+        width: 68
+        height: 68
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd66a92f75a9524584bb3d31c909e0c
+      internalID: -549064933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_07
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 32
+        width: 38
+        height: 66
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14bf0ea4fe31a44f8149c4e1f4e117e
+      internalID: 1250912469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_09
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 36
+        width: 28
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58519ea89e831e7479be68473c4c3505
+      internalID: -239554352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_04
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 41
+        width: 58
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6ae2cd3536109646b5ced65baffdef6
+      internalID: -887265063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Decor_17
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 62
+        width: 22
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0606a7d1153bd6b48888918cd9e1ecf9
+      internalID: -880885140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c741386a9c6a7c74e8e2f6a87642b500
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Factory_Decor_00: -2083369541
+      Factory_Decor_01: -1065550407
+      Factory_Decor_02: 2063198509
+      Factory_Decor_03: 1009706739
+      Factory_Decor_04: -887265063
+      Factory_Decor_05: 1751367877
+      Factory_Decor_06: -1200712164
+      Factory_Decor_07: 1250912469
+      Factory_Decor_08: 1552780488
+      Factory_Decor_09: -239554352
+      Factory_Decor_10: -502582357
+      Factory_Decor_11: -434580666
+      Factory_Decor_12: 1384105560
+      Factory_Decor_13: 339857145
+      Factory_Decor_14: -549064933
+      Factory_Decor_15: 415354903
+      Factory_Decor_16: -534770585
+      Factory_Decor_17: -880885140
+      Factory_Decor_18: 1480035722
+      Factory_Props_Decor_Sheet_0: -7281199959898797058
+      Factory_Props_Decor_Sheet_1: 8815645719134043392
+      Factory_Props_Decor_Sheet_10: -606738806404368931
+      Factory_Props_Decor_Sheet_11: 6109727610035331107
+      Factory_Props_Decor_Sheet_12: 897743904851118660
+      Factory_Props_Decor_Sheet_13: 4170454390261407921
+      Factory_Props_Decor_Sheet_14: -4808033934329671653
+      Factory_Props_Decor_Sheet_15: -3498453817852160069
+      Factory_Props_Decor_Sheet_16: -6031060947640500138
+      Factory_Props_Decor_Sheet_17: -5298122396603675727
+      Factory_Props_Decor_Sheet_18: 8900037648049057619
+      Factory_Props_Decor_Sheet_19: -8930634958000415962
+      Factory_Props_Decor_Sheet_2: -6270124053648420634
+      Factory_Props_Decor_Sheet_20: -852736427705068589
+      Factory_Props_Decor_Sheet_21: -6919463532080898844
+      Factory_Props_Decor_Sheet_22: -6657910346836668991
+      Factory_Props_Decor_Sheet_23: -8358841081157842847
+      Factory_Props_Decor_Sheet_24: 1694234839633544066
+      Factory_Props_Decor_Sheet_25: 8338005158154626368
+      Factory_Props_Decor_Sheet_26: -5255770218007865803
+      Factory_Props_Decor_Sheet_27: 2196621913408490783
+      Factory_Props_Decor_Sheet_28: 4218932213704445831
+      Factory_Props_Decor_Sheet_29: 2367144534166172632
+      Factory_Props_Decor_Sheet_3: -4016466701989339862
+      Factory_Props_Decor_Sheet_30: -3853987043551928096
+      Factory_Props_Decor_Sheet_31: -1542074770283321914
+      Factory_Props_Decor_Sheet_32: -4543459560727461944
+      Factory_Props_Decor_Sheet_33: 1265082111633825880
+      Factory_Props_Decor_Sheet_34: -5858718423684028932
+      Factory_Props_Decor_Sheet_35: -5205549988409271576
+      Factory_Props_Decor_Sheet_36: -4248356990406850020
+      Factory_Props_Decor_Sheet_4: -6739844199684941002
+      Factory_Props_Decor_Sheet_5: -1146158339670972084
+      Factory_Props_Decor_Sheet_6: 2154628458399134216
+      Factory_Props_Decor_Sheet_7: 2282190234799515938
+      Factory_Props_Decor_Sheet_8: -1540942190715963180
+      Factory_Props_Decor_Sheet_9: 5728128964572595061
+      Prop_Barrel_Copper: 216631531
+      Prop_Barrel_Hazard: -1165216627
+      Prop_Barrel_Rust: 1998285824
+      Prop_Barrel_Wood: -1229279232
+      Prop_ControlConsole: 1519169550
+      Prop_Generator: 2079209797
+      Prop_MetalCrates: -1667794980
+      Prop_ScrapHeap: 1492793747
+      Prop_TwinGears: 66486147
+      Prop_WallSwitch: 712930749
+      Sign_ArrowRight: -134196504
+      Sign_Flammable: -157466137
+      Sign_Radiation: 1529003898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

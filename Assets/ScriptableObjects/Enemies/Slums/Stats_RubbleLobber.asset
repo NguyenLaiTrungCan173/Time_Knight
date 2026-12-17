@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab43cfb8ef1984c4ca03e38ec959f626, type: 3}
+  m_Name: Stats_RubbleLobber
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStatsSO
+  enemyName: "Chu\u1ED9t ch\u0169i \u0111\u1ED1ng r\xE1c"
+  isBossOrMiniBoss: 0
+  maxHp: 35
+  contactHeartDamage: 1
+  attackHeartDamage: 1
+  moveSpeed: 2.2
+  chaseSpeed: 2.2
+  detectRange: 18
+  attackRange: 17
+  attackCooldown: 2.2
+  knockbackSpeed: 7.5
+  knockbackDuration: 0.16
+  timeShardsReward: 5

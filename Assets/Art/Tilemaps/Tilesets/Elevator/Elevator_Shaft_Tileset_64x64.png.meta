@@ -1,0 +1,1416 @@
+fileFormatVersion: 2
+guid: 32eb6cab34818944f8581b9d70c408d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1978090057548181402
+    second: Elevator_Shaft_Tileset_64x64_0
+  - first:
+      213: 9182977582218354072
+    second: Elevator_Shaft_Tileset_64x64_1
+  - first:
+      213: -2509675271919714766
+    second: Elevator_Shaft_Tileset_64x64_2
+  - first:
+      213: 2256646657441016479
+    second: Elevator_Shaft_Tileset_64x64_3
+  - first:
+      213: -7224892525002823075
+    second: Elevator_Shaft_Tileset_64x64_4
+  - first:
+      213: -7984889743002615288
+    second: Elevator_Shaft_Tileset_64x64_5
+  - first:
+      213: 3898114254243045825
+    second: Elevator_Shaft_Tileset_64x64_6
+  - first:
+      213: 7448327158542805209
+    second: Elevator_Shaft_Tileset_64x64_7
+  - first:
+      213: 5243937505641353015
+    second: Elevator_Shaft_Tileset_64x64_8
+  - first:
+      213: -5104441349884150107
+    second: ElevatorShaft_r0_c0
+  - first:
+      213: 575556645212158005
+    second: ElevatorShaft_r0_c1
+  - first:
+      213: -7841563274694808150
+    second: ElevatorShaft_r0_c2
+  - first:
+      213: -2746123855763432771
+    second: ElevatorShaft_r0_c3
+  - first:
+      213: -8106161742515258868
+    second: ElevatorShaft_r0_c4
+  - first:
+      213: 5245988826506592668
+    second: ElevatorShaft_r0_c5
+  - first:
+      213: 6322402805957124332
+    second: ElevatorShaft_r0_c6
+  - first:
+      213: -4802648542138970569
+    second: ElevatorShaft_r0_c7
+  - first:
+      213: -7602360239481751759
+    second: ElevatorShaft_r1_c0
+  - first:
+      213: 1616216523944672297
+    second: ElevatorShaft_r1_c1
+  - first:
+      213: -4029465022273602244
+    second: ElevatorShaft_r1_c2
+  - first:
+      213: 1144977563587957613
+    second: ElevatorShaft_r1_c3
+  - first:
+      213: 3887831358480002574
+    second: ElevatorShaft_r1_c4
+  - first:
+      213: -9013539758108290148
+    second: ElevatorShaft_r1_c5
+  - first:
+      213: -7350908815395886681
+    second: ElevatorShaft_r1_c6
+  - first:
+      213: -4524670702710951530
+    second: ElevatorShaft_r1_c7
+  - first:
+      213: -4279405767477232412
+    second: ElevatorShaft_r2_c0
+  - first:
+      213: -6746277909348248935
+    second: ElevatorShaft_r2_c1
+  - first:
+      213: 5768671169539864080
+    second: ElevatorShaft_r2_c2
+  - first:
+      213: -8747446494374042342
+    second: ElevatorShaft_r2_c3
+  - first:
+      213: -2585229672735525833
+    second: ElevatorShaft_r2_c4
+  - first:
+      213: 5473470578615387188
+    second: ElevatorShaft_r2_c5
+  - first:
+      213: 6858033443820300303
+    second: ElevatorShaft_r2_c6
+  - first:
+      213: 8648592609820257163
+    second: ElevatorShaft_r2_c7
+  - first:
+      213: 3656962809843751870
+    second: ElevatorShaft_r3_c0
+  - first:
+      213: 1299569784329874541
+    second: ElevatorShaft_r3_c1
+  - first:
+      213: -1676188456698338214
+    second: ElevatorShaft_r3_c2
+  - first:
+      213: 4058502224464321450
+    second: ElevatorShaft_r3_c3
+  - first:
+      213: 3970247836527237915
+    second: ElevatorShaft_r3_c4
+  - first:
+      213: -4846618009387110712
+    second: ElevatorShaft_r3_c5
+  - first:
+      213: 7570367348500372659
+    second: ElevatorShaft_r3_c6
+  - first:
+      213: 258047539529451817
+    second: ElevatorShaft_r3_c7
+  - first:
+      213: 7834544122520563769
+    second: ElevatorShaft_r4_c0
+  - first:
+      213: 5041479809495711133
+    second: ElevatorShaft_r4_c1
+  - first:
+      213: 6188228755290545934
+    second: ElevatorShaft_r4_c2
+  - first:
+      213: -1385892891441102925
+    second: ElevatorShaft_r4_c3
+  - first:
+      213: 5586019146268266018
+    second: ElevatorShaft_r4_c4
+  - first:
+      213: -5999711694101097452
+    second: ElevatorShaft_r4_c5
+  - first:
+      213: 4515684765379364446
+    second: ElevatorShaft_r4_c6
+  - first:
+      213: 2093551599103090549
+    second: ElevatorShaft_r4_c7
+  - first:
+      213: -2215143274925249546
+    second: ElevatorShaft_r5_c0
+  - first:
+      213: 8654552032798619043
+    second: ElevatorShaft_r5_c1
+  - first:
+      213: -2346217155199068366
+    second: ElevatorShaft_r5_c2
+  - first:
+      213: 8260905179408067018
+    second: ElevatorShaft_r5_c3
+  - first:
+      213: 623653665097709988
+    second: ElevatorShaft_r5_c4
+  - first:
+      213: 6958474875867138966
+    second: ElevatorShaft_r5_c5
+  - first:
+      213: -6344824537201687403
+    second: ElevatorShaft_r5_c6
+  - first:
+      213: 7225652070452321592
+    second: ElevatorShaft_r5_c7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aef65303a16929b0800000000000000
+      internalID: -5104441349884150107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5387cf928b9ccf700800000000000000
+      internalID: 575556645212158005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad21108fbb2d2390800000000000000
+      internalID: -7841563274694808150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba9efb17eec3e9d0800000000000000
+      internalID: -2746123855763432771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a348de7d0218f80800000000000000
+      internalID: -8106161742515258868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9108931b0f7dc840800000000000000
+      internalID: 5245988826506592668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0e100cadfadb750800000000000000
+      internalID: 6322402805957124332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r0_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e42c0b890995db0800000000000000
+      internalID: -4802648542138970569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137f22724adfe7690800000000000000
+      internalID: -7602360239481751759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cb6dd8d54fd6610800000000000000
+      internalID: 1616216523944672297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d358849e67418c0800000000000000
+      internalID: -4029465022273602244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63d3791707c3ef00800000000000000
+      internalID: 1144977563587957613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e23dc950a54f530800000000000000
+      internalID: 3887831358480002574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c935815885979e280800000000000000
+      internalID: -9013539758108290148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a96a0211635cf990800000000000000
+      internalID: -7350908815395886681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r1_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691fb47f7f32531c0800000000000000
+      internalID: -4524670702710951530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecf2c3b02f7c94c0800000000000000
+      internalID: -4279405767477232412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9929b391cf76062a0800000000000000
+      internalID: -6746277909348248935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016f57e6ddf6e0050800000000000000
+      internalID: 5768671169539864080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15691362c3da9680800000000000000
+      internalID: -8747446494374042342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734bccd4f4b6f1cd0800000000000000
+      internalID: -2585229672735525833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4340ce6dd7ca5fb40800000000000000
+      internalID: 5473470578615387188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0868ace411ac2f50800000000000000
+      internalID: 6858033443820300303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r2_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ba76b0829f50870800000000000000
+      internalID: 8648592609820257163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb1d85dc4420c230800000000000000
+      internalID: 3656962809843751870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c20db55dff80210800000000000000
+      internalID: 1299569784329874541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54a2edba7bfcb8e0800000000000000
+      internalID: -1676188456698338214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab14513542b25830800000000000000
+      internalID: 4058502224464321450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b187e3f57291730800000000000000
+      internalID: 3970247836527237915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce6874599a5dbcb0800000000000000
+      internalID: -4846618009387110712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc94927ef85f0960800000000000000
+      internalID: 7570367348500372659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r3_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92901d8bed4c49300800000000000000
+      internalID: 258047539529451817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93076f7ce54e9bc60800000000000000
+      internalID: 7834544122520563769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dbb430d2fe6f540800000000000000
+      internalID: 5041479809495711133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f53fb244101e550800000000000000
+      internalID: 6188228755290545934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bff9ec02c154cce0800000000000000
+      internalID: -1385892891441102925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ec9d941d6858d40800000000000000
+      internalID: 5586019146268266018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414d856800ebcbca0800000000000000
+      internalID: -5999711694101097452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5684167e5feaae30800000000000000
+      internalID: 4515684765379364446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r4_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f9d77561acd0d10800000000000000
+      internalID: 2093551599103090549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb2c738dea3241e0800000000000000
+      internalID: -2215143274925249546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5b81558352b1870800000000000000
+      internalID: 8654552032798619043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2379e6a9def807fd0800000000000000
+      internalID: -2346217155199068366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac96dc51e71a4a270800000000000000
+      internalID: 8260905179408067018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9f40344b9a7a800800000000000000
+      internalID: 623653665097709988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b8a823808719060800000000000000
+      internalID: 6958474875867138966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59449e123b7a2f7a0800000000000000
+      internalID: -6344824537201687403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElevatorShaft_r5_c7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d50e1664ca64460800000000000000
+      internalID: 7225652070452321592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ElevatorShaft_r0_c0: -5104441349884150107
+      ElevatorShaft_r0_c1: 575556645212158005
+      ElevatorShaft_r0_c2: -7841563274694808150
+      ElevatorShaft_r0_c3: -2746123855763432771
+      ElevatorShaft_r0_c4: -8106161742515258868
+      ElevatorShaft_r0_c5: 5245988826506592668
+      ElevatorShaft_r0_c6: 6322402805957124332
+      ElevatorShaft_r0_c7: -4802648542138970569
+      ElevatorShaft_r1_c0: -7602360239481751759
+      ElevatorShaft_r1_c1: 1616216523944672297
+      ElevatorShaft_r1_c2: -4029465022273602244
+      ElevatorShaft_r1_c3: 1144977563587957613
+      ElevatorShaft_r1_c4: 3887831358480002574
+      ElevatorShaft_r1_c5: -9013539758108290148
+      ElevatorShaft_r1_c6: -7350908815395886681
+      ElevatorShaft_r1_c7: -4524670702710951530
+      ElevatorShaft_r2_c0: -4279405767477232412
+      ElevatorShaft_r2_c1: -6746277909348248935
+      ElevatorShaft_r2_c2: 5768671169539864080
+      ElevatorShaft_r2_c3: -8747446494374042342
+      ElevatorShaft_r2_c4: -2585229672735525833
+      ElevatorShaft_r2_c5: 5473470578615387188
+      ElevatorShaft_r2_c6: 6858033443820300303
+      ElevatorShaft_r2_c7: 8648592609820257163
+      ElevatorShaft_r3_c0: 3656962809843751870
+      ElevatorShaft_r3_c1: 1299569784329874541
+      ElevatorShaft_r3_c2: -1676188456698338214
+      ElevatorShaft_r3_c3: 4058502224464321450
+      ElevatorShaft_r3_c4: 3970247836527237915
+      ElevatorShaft_r3_c5: -4846618009387110712
+      ElevatorShaft_r3_c6: 7570367348500372659
+      ElevatorShaft_r3_c7: 258047539529451817
+      ElevatorShaft_r4_c0: 7834544122520563769
+      ElevatorShaft_r4_c1: 5041479809495711133
+      ElevatorShaft_r4_c2: 6188228755290545934
+      ElevatorShaft_r4_c3: -1385892891441102925
+      ElevatorShaft_r4_c4: 5586019146268266018
+      ElevatorShaft_r4_c5: -5999711694101097452
+      ElevatorShaft_r4_c6: 4515684765379364446
+      ElevatorShaft_r4_c7: 2093551599103090549
+      ElevatorShaft_r5_c0: -2215143274925249546
+      ElevatorShaft_r5_c1: 8654552032798619043
+      ElevatorShaft_r5_c2: -2346217155199068366
+      ElevatorShaft_r5_c3: 8260905179408067018
+      ElevatorShaft_r5_c4: 623653665097709988
+      ElevatorShaft_r5_c5: 6958474875867138966
+      ElevatorShaft_r5_c6: -6344824537201687403
+      ElevatorShaft_r5_c7: 7225652070452321592
+      Elevator_Shaft_Tileset_64x64_0: -1978090057548181402
+      Elevator_Shaft_Tileset_64x64_1: 9182977582218354072
+      Elevator_Shaft_Tileset_64x64_2: -2509675271919714766
+      Elevator_Shaft_Tileset_64x64_3: 2256646657441016479
+      Elevator_Shaft_Tileset_64x64_4: -7224892525002823075
+      Elevator_Shaft_Tileset_64x64_5: -7984889743002615288
+      Elevator_Shaft_Tileset_64x64_6: 3898114254243045825
+      Elevator_Shaft_Tileset_64x64_7: 7448327158542805209
+      Elevator_Shaft_Tileset_64x64_8: 5243937505641353015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

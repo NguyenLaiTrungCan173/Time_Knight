@@ -1,0 +1,1625 @@
+fileFormatVersion: 2
+guid: fcda6638a6e8e1d439a14e83d1c60d5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6978961275161084602
+    second: Factory_Structures_Pipes_Sheet_0
+  - first:
+      213: -3408453831544879046
+    second: Factory_Structures_Pipes_Sheet_1
+  - first:
+      213: 1953308433399784958
+    second: Factory_Structures_Pipes_Sheet_2
+  - first:
+      213: -4123162809676590548
+    second: Factory_Structures_Pipes_Sheet_3
+  - first:
+      213: 6881886301852008064
+    second: Factory_Structures_Pipes_Sheet_4
+  - first:
+      213: 1025128471237738217
+    second: Factory_Structures_Pipes_Sheet_5
+  - first:
+      213: 6014096642785880689
+    second: Factory_Structures_Pipes_Sheet_6
+  - first:
+      213: 5251793601937768184
+    second: Factory_Structures_Pipes_Sheet_7
+  - first:
+      213: -760110886034111013
+    second: Factory_Structures_Pipes_Sheet_8
+  - first:
+      213: 8961757841650750545
+    second: Factory_Structures_Pipes_Sheet_9
+  - first:
+      213: 2008706781472411799
+    second: Factory_Structures_Pipes_Sheet_10
+  - first:
+      213: -163627832471355804
+    second: Factory_Structures_Pipes_Sheet_11
+  - first:
+      213: 5789859498256860960
+    second: Factory_Structures_Pipes_Sheet_12
+  - first:
+      213: 7383596589810048395
+    second: Factory_Structures_Pipes_Sheet_13
+  - first:
+      213: -484237666217981954
+    second: Factory_Structures_Pipes_Sheet_14
+  - first:
+      213: 4761612393506356482
+    second: Factory_Structures_Pipes_Sheet_15
+  - first:
+      213: 7660081890418938487
+    second: Factory_Structures_Pipes_Sheet_16
+  - first:
+      213: -1556752537972535121
+    second: Factory_Structures_Pipes_Sheet_17
+  - first:
+      213: -4653018251812720981
+    second: Factory_Structures_Pipes_Sheet_18
+  - first:
+      213: -5733255194268195592
+    second: Factory_Structures_Pipes_Sheet_19
+  - first:
+      213: 4936119478013201732
+    second: Factory_Structures_Pipes_Sheet_20
+  - first:
+      213: -4879172118216349901
+    second: Factory_Structures_Pipes_Sheet_21
+  - first:
+      213: 5151619679556625888
+    second: Factory_Structures_Pipes_Sheet_22
+  - first:
+      213: -2693090691168691297
+    second: Factory_Structures_Pipes_Sheet_23
+  - first:
+      213: -1855171586873752483
+    second: Factory_Structures_Pipes_Sheet_24
+  - first:
+      213: 6791468306166303185
+    second: Factory_Structures_Pipes_Sheet_25
+  - first:
+      213: -2956197498943734738
+    second: Factory_Structures_Pipes_Sheet_26
+  - first:
+      213: -8783430287964911489
+    second: Factory_Structures_Pipes_Sheet_27
+  - first:
+      213: 4832296141524919846
+    second: Factory_Structures_Pipes_Sheet_28
+  - first:
+      213: -2455001106020201452
+    second: Factory_Structures_Pipes_Sheet_29
+  - first:
+      213: 2496602424389331717
+    second: Factory_Structures_Pipes_Sheet_30
+  - first:
+      213: 6502150072043040793
+    second: Factory_Structures_Pipes_Sheet_31
+  - first:
+      213: 7048005388128526726
+    second: Factory_Structures_Pipes_Sheet_32
+  - first:
+      213: 2146979767294845900
+    second: Factory_Structures_Pipes_Sheet_33
+  - first:
+      213: 6934101492077726643
+    second: Factory_Structures_Pipes_Sheet_34
+  - first:
+      213: 4596381723435147704
+    second: Factory_Structures_Pipes_Sheet_35
+  - first:
+      213: 5731770118673328842
+    second: Factory_Structures_Pipes_Sheet_36
+  - first:
+      213: -4588281414277527494
+    second: Factory_Structures_Pipes_Sheet_37
+  - first:
+      213: -7507340982294373369
+    second: Factory_Structures_Pipes_Sheet_38
+  - first:
+      213: 2335931277510389044
+    second: Factory_Structures_Pipes_Sheet_39
+  - first:
+      213: -6972152614911093900
+    second: Factory_Structures_Pipes_Sheet_40
+  - first:
+      213: 9062262895572307857
+    second: Factory_Structures_Pipes_Sheet_41
+  - first:
+      213: -7246323156818755980
+    second: Factory_Structures_Pipes_Sheet_42
+  - first:
+      213: 7612964566294519242
+    second: Factory_Structures_Pipes_Sheet_43
+  - first:
+      213: 869659365941095842
+    second: Factory_Structures_Pipes_Sheet_44
+  - first:
+      213: -1897963498794396243
+    second: Factory_Structures_Pipes_Sheet_45
+  - first:
+      213: 3516602881253530850
+    second: Factory_Structures_Pipes_Sheet_46
+  - first:
+      213: 7972951479441733258
+    second: Factory_Structures_Pipes_Sheet_47
+  - first:
+      213: -6949764488777998757
+    second: Factory_Structures_Pipes_Sheet_48
+  - first:
+      213: -1256400246264395455
+    second: Factory_Structures_Pipes_Sheet_49
+  - first:
+      213: -5400020423052038539
+    second: Factory_Structures_Pipes_Sheet_50
+  - first:
+      213: -6397760169102119310
+    second: Factory_Structures_Pipes_Sheet_51
+  - first:
+      213: 5978790016291846952
+    second: Factory_Structures_Pipes_Sheet_52
+  - first:
+      213: 2380639843598905913
+    second: Factory_Structures_Pipes_Sheet_53
+  - first:
+      213: 1674398926901299945
+    second: Factory_Structures_Pipes_Sheet_54
+  - first:
+      213: 1049275018078965224
+    second: Factory_Structures_Pipes_Sheet_55
+  - first:
+      213: -1807355174246748808
+    second: Factory_Structures_Pipes_Sheet_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Factory_Module_01
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 691
+        width: 42
+        height: 199
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a661ca5d87832ac45905158863a63502
+      internalID: -1450287955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_03
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 691
+        width: 166
+        height: 199
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a14bf4947ba34c4c9315af6f73c796d
+      internalID: 555903087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_04
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 692
+        width: 51
+        height: 198
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1e3927c4ea17447b4ad60b153b6869
+      internalID: -1522989175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_05
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 695
+        width: 113
+        height: 195
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e386678e83e9db45990976716270847
+      internalID: -22829853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_07
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 695
+        width: 30
+        height: 195
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a915f61f84a141544b06db1383dbc5cc
+      internalID: -1850707946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 695
+        width: 30
+        height: 195
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f3c5f6241ab140489f20d0ff1b1de5e
+      internalID: 142907898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_11
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 698
+        width: 170
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cddf53acd4eb1b4493020485a22db1f
+      internalID: 181375037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support_XBrace_Single
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 709
+        width: 129
+        height: 181
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f921448a50e902e478b986e40a50d513
+      internalID: -383028635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support_XBrace_Double
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 709
+        width: 222
+        height: 181
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b9453c8ac050f4790f128d61654a34
+      internalID: 1057565405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support_Truss_Slim
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 508
+        width: 84
+        height: 177
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28ffd73d9b77234389606dd2f1db33f
+      internalID: -944348882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillar_Brick_Capped
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 508
+        width: 92
+        height: 177
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 751a36882613d2c48ab96cdc4bc4ca62
+      internalID: 66554637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillar_Brick_A
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 508
+        width: 76
+        height: 177
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ded1699f449094789b584cce51fcc9
+      internalID: -1938042868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillar_Brick_B
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 508
+        width: 78
+        height: 177
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5ffa001cf2d0b4dbfa2c4a4a7daa51
+      internalID: 1356683923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Support_Brick_Bracket
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 509
+        width: 84
+        height: 176
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f6e97e249b9ee4cab15b1ab21499f9
+      internalID: 1381042671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ledge_Brick_FlatB
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 529
+        width: 120
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c7f706fd271e34fa6d33ebd2e1a489
+      internalID: -497727513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ledge_Brick_StepR
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 529
+        width: 249
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fcf175752f03ea4f9cf2ba6913a9ee4
+      internalID: -521762298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_13
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 533
+        width: 34
+        height: 152
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dafa25ae4b0eb64c9b14b4fa5021e35
+      internalID: 1317273151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_20
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 534
+        width: 46
+        height: 151
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104afc9451dc60d44b90850a1cf300b4
+      internalID: 2073725789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_14
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 535
+        width: 36
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c86087e0aa4374a45a6e2dac50130c36
+      internalID: 2114079322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_15
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 352
+        width: 207
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82ad7c2aea277824b906e00647ed58c0
+      internalID: 455066757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_18
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 352
+        width: 95
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5cae021a305fcc4bba1314acb97cb3e
+      internalID: -1380092886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_19
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 354
+        width: 34
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b9531b94377604b9c502a74836d6a2
+      internalID: 486078758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_21
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 354
+        width: 36
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a863542558fa7941bbbda2a5e4c15c2
+      internalID: -1699082775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_26
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 355
+        width: 16
+        height: 147
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39fdf59d8c44f04f839ca7e393139b5
+      internalID: -2095881710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_27
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 355
+        width: 83
+        height: 147
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87a58a0e5d51e246a83fee53aa34cf8
+      internalID: -1360894486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ledge_Brick_StepL
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 356
+        width: 129
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9550112c1ccd4484c9eef3f92422926e
+      internalID: 1992025866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ledge_Brick_FlatA
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 356
+        width: 120
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da43f3cf5ffac745871ddd65faf3add
+      internalID: 1163995879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_28
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 356
+        width: 82
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328a6f845f3102e428a27556e98a8b02
+      internalID: 1714550134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_29
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 356
+        width: 81
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3a0a6d3dc3e234585abf7ac59dc03c
+      internalID: -1894591264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 357
+        width: 28
+        height: 145
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f01943469a8d8940997808547ebb228
+      internalID: -555943668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_23
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 205
+        width: 36
+        height: 141
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c4d9d641e5ff34faef7120b68e8046
+      internalID: 465116559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_10
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 129
+        height: 138
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c123a3a647c66448ad8e12f257f8022
+      internalID: -1629406815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_00
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 220
+        width: 124
+        height: 126
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac404ac59ff3bd4bb93a1d50868a5dd
+      internalID: 72708866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_06
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 224
+        width: 40
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc30b520cc8ce624e88a4b8760d8b965
+      internalID: 1207543461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_08
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 224
+        width: 36
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3f85effc9870d42bdddaecd28a1001
+      internalID: 867998451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_09
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 224
+        width: 36
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e71b1e1d24e9df44a552ec20d273247
+      internalID: 509577501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_24
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 225
+        width: 48
+        height: 121
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449baae82e64c0a45b22258522080ed9
+      internalID: 971345037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Block_Brick_Solid
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 228
+        width: 114
+        height: 118
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c06fd9dc4620e54cbb8e58b7a51c768
+      internalID: -38694609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sewer_Grate_Module
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 228
+        width: 161
+        height: 118
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc4b97142259ca4a9fe94f716859f28
+      internalID: 823511751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck_Steel_Cap
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 236
+        width: 113
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba33bb8a4e954bd4ca7c175443aa44fa
+      internalID: -1201439821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck_Steel_Long
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 102
+        width: 514
+        height: 97
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1402a83569026439688d3b9cf21503
+      internalID: -564261763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_36
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 108
+        width: 131
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8cb0e501ffad204aba454f916644a68
+      internalID: 1654900854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_39
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 109
+        width: 110
+        height: 90
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af86e4a0856f7dc42b317508091c5460
+      internalID: -1636266624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_37
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 112
+        width: 99
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5958ce01b45813d41b1bd52c8b032cff
+      internalID: -631117825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_02
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 114
+        width: 82
+        height: 85
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 892a6918d2a56884ea97bdce5cca5399
+      internalID: 149570550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_38
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 11
+        width: 100
+        height: 85
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bba3c5375eb1ca4b9017d277888d2a6
+      internalID: -967829135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 14
+        width: 36
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c273ea21314310429cb4bf9b0bffa6a
+      internalID: 1219809765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_31
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 14
+        width: 125
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b114fa512308c5247910e5f2d65bbed2
+      internalID: -935911445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_34
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 14
+        width: 78
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db55bbd37bbcd9e458ecdb962742658c
+      internalID: 1330638021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_33
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 15
+        width: 81
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fca9fa9052e4934db61eec2c7e194b8
+      internalID: -977631675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_35
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 17
+        width: 19
+        height: 79
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecdac251141571499a918232cbf12ef
+      internalID: 2043247511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_25
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 35
+        width: 174
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3329435f79813e4883429708c407d13
+      internalID: 599147814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_16
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 46
+        width: 131
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a611864bdbb27646b221f9a29f40c08
+      internalID: -1445764212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_32
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 60
+        width: 75
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65233b033ba924849bff74330fd8f222
+      internalID: -264851328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Factory_Module_17
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 76
+        width: 82
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e786855bd48ee4e94bf54f5b140ae5
+      internalID: -1609731089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b0af8488187341b42a0634324727688e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Block_Brick_Solid: -38694609
+      Deck_Steel_Cap: -1201439821
+      Deck_Steel_Long: -564261763
+      Factory_Module_00: 72708866
+      Factory_Module_01: -1450287955
+      Factory_Module_02: 149570550
+      Factory_Module_03: 555903087
+      Factory_Module_04: -1522989175
+      Factory_Module_05: -22829853
+      Factory_Module_06: 1207543461
+      Factory_Module_07: -1850707946
+      Factory_Module_08: 867998451
+      Factory_Module_09: 509577501
+      Factory_Module_10: -1629406815
+      Factory_Module_11: 181375037
+      Factory_Module_12: 142907898
+      Factory_Module_13: 1317273151
+      Factory_Module_14: 2114079322
+      Factory_Module_15: 455066757
+      Factory_Module_16: -1445764212
+      Factory_Module_17: -1609731089
+      Factory_Module_18: -1380092886
+      Factory_Module_19: 486078758
+      Factory_Module_20: 2073725789
+      Factory_Module_21: -1699082775
+      Factory_Module_22: -555943668
+      Factory_Module_23: 465116559
+      Factory_Module_24: 971345037
+      Factory_Module_25: 599147814
+      Factory_Module_26: -2095881710
+      Factory_Module_27: -1360894486
+      Factory_Module_28: 1714550134
+      Factory_Module_29: -1894591264
+      Factory_Module_30: 1219809765
+      Factory_Module_31: -935911445
+      Factory_Module_32: -264851328
+      Factory_Module_33: -977631675
+      Factory_Module_34: 1330638021
+      Factory_Module_35: 2043247511
+      Factory_Module_36: 1654900854
+      Factory_Module_37: -631117825
+      Factory_Module_38: -967829135
+      Factory_Module_39: -1636266624
+      Factory_Structures_Pipes_Sheet_0: 6978961275161084602
+      Factory_Structures_Pipes_Sheet_1: -3408453831544879046
+      Factory_Structures_Pipes_Sheet_10: 2008706781472411799
+      Factory_Structures_Pipes_Sheet_11: -163627832471355804
+      Factory_Structures_Pipes_Sheet_12: 5789859498256860960
+      Factory_Structures_Pipes_Sheet_13: 7383596589810048395
+      Factory_Structures_Pipes_Sheet_14: -484237666217981954
+      Factory_Structures_Pipes_Sheet_15: 4761612393506356482
+      Factory_Structures_Pipes_Sheet_16: 7660081890418938487
+      Factory_Structures_Pipes_Sheet_17: -1556752537972535121
+      Factory_Structures_Pipes_Sheet_18: -4653018251812720981
+      Factory_Structures_Pipes_Sheet_19: -5733255194268195592
+      Factory_Structures_Pipes_Sheet_2: 1953308433399784958
+      Factory_Structures_Pipes_Sheet_20: 4936119478013201732
+      Factory_Structures_Pipes_Sheet_21: -4879172118216349901
+      Factory_Structures_Pipes_Sheet_22: 5151619679556625888
+      Factory_Structures_Pipes_Sheet_23: -2693090691168691297
+      Factory_Structures_Pipes_Sheet_24: -1855171586873752483
+      Factory_Structures_Pipes_Sheet_25: 6791468306166303185
+      Factory_Structures_Pipes_Sheet_26: -2956197498943734738
+      Factory_Structures_Pipes_Sheet_27: -8783430287964911489
+      Factory_Structures_Pipes_Sheet_28: 4832296141524919846
+      Factory_Structures_Pipes_Sheet_29: -2455001106020201452
+      Factory_Structures_Pipes_Sheet_3: -4123162809676590548
+      Factory_Structures_Pipes_Sheet_30: 2496602424389331717
+      Factory_Structures_Pipes_Sheet_31: 6502150072043040793
+      Factory_Structures_Pipes_Sheet_32: 7048005388128526726
+      Factory_Structures_Pipes_Sheet_33: 2146979767294845900
+      Factory_Structures_Pipes_Sheet_34: 6934101492077726643
+      Factory_Structures_Pipes_Sheet_35: 4596381723435147704
+      Factory_Structures_Pipes_Sheet_36: 5731770118673328842
+      Factory_Structures_Pipes_Sheet_37: -4588281414277527494
+      Factory_Structures_Pipes_Sheet_38: -7507340982294373369
+      Factory_Structures_Pipes_Sheet_39: 2335931277510389044
+      Factory_Structures_Pipes_Sheet_4: 6881886301852008064
+      Factory_Structures_Pipes_Sheet_40: -6972152614911093900
+      Factory_Structures_Pipes_Sheet_41: 9062262895572307857
+      Factory_Structures_Pipes_Sheet_42: -7246323156818755980
+      Factory_Structures_Pipes_Sheet_43: 7612964566294519242
+      Factory_Structures_Pipes_Sheet_44: 869659365941095842
+      Factory_Structures_Pipes_Sheet_45: -1897963498794396243
+      Factory_Structures_Pipes_Sheet_46: 3516602881253530850
+      Factory_Structures_Pipes_Sheet_47: 7972951479441733258
+      Factory_Structures_Pipes_Sheet_48: -6949764488777998757
+      Factory_Structures_Pipes_Sheet_49: -1256400246264395455
+      Factory_Structures_Pipes_Sheet_5: 1025128471237738217
+      Factory_Structures_Pipes_Sheet_50: -5400020423052038539
+      Factory_Structures_Pipes_Sheet_51: -6397760169102119310
+      Factory_Structures_Pipes_Sheet_52: 5978790016291846952
+      Factory_Structures_Pipes_Sheet_53: 2380639843598905913
+      Factory_Structures_Pipes_Sheet_54: 1674398926901299945
+      Factory_Structures_Pipes_Sheet_55: 1049275018078965224
+      Factory_Structures_Pipes_Sheet_56: -1807355174246748808
+      Factory_Structures_Pipes_Sheet_6: 6014096642785880689
+      Factory_Structures_Pipes_Sheet_7: 5251793601937768184
+      Factory_Structures_Pipes_Sheet_8: -760110886034111013
+      Factory_Structures_Pipes_Sheet_9: 8961757841650750545
+      Ledge_Brick_FlatA: 1163995879
+      Ledge_Brick_FlatB: -497727513
+      Ledge_Brick_StepL: 1992025866
+      Ledge_Brick_StepR: -521762298
+      Pillar_Brick_A: -1938042868
+      Pillar_Brick_B: 1356683923
+      Pillar_Brick_Capped: 66554637
+      Sewer_Grate_Module: 823511751
+      Support_Brick_Bracket: 1381042671
+      Support_Truss_Slim: -944348882
+      Support_XBrace_Double: 1057565405
+      Support_XBrace_Single: -383028635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
