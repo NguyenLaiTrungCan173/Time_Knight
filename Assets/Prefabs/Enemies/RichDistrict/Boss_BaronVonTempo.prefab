@@ -237,7 +237,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5675c35b90812b349bd510b886c4d177, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
-  maxHealth: 3200
+  maxHealth: 2140
   destroyOnDeath: 0
   OnHealthChanged:
     m_PersistentCalls:
@@ -297,5 +297,5 @@ MonoBehaviour:
   laserSprite: {fileID: 21300000, guid: 792fd1f6635c5ba4ea0caa08ac4b8168, type: 3}
   firePillarSprite: {fileID: 21300000, guid: a76e5f7937c0ebd4aab83eea0b258946, type: 3}
   memoryFragmentSprite: {fileID: 21300000, guid: e660a655061e0754f91f711f7d5bad26, type: 3}
-  phase2ThresholdHP: 1600
+  phase2ThresholdHP: 1070
   rewardFragments: 1000

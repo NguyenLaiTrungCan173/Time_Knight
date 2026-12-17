@@ -14,13 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: "\u0110\u1EE9c \xF4ng qu\xFD t\u1ED9c"
   enemyType: 2
-  maxHealth: 3200
+  maxHealth: 2140
   attackDamage: 2
-  moveSpeed: 5.6
-  chaseSpeed: 8.5
+  moveSpeed: 3.6
+  chaseSpeed: 5.2
   detectionRange: 22
   attackRange: 5.5
-  attackCooldown: 1.4
+  attackCooldown: 2.0
   knockbackResistance: 1
   rewardFragmentsMin: 1000
   rewardFragmentsMax: 1000

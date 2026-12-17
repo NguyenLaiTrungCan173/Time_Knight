@@ -18,10 +18,11 @@ public class TemporalStasisZone : MonoBehaviour
     private SpriteRenderer sr;
     private static Sprite cachedRingSprite;
 
-    public void Initialize(float radius = 7.0f, float duration = 4.5f, float slow = 0.50f, int heartDamage = 1, Sprite customSprite = null)
+    public void Initialize(float radius = 7.0f, float duration = 4.5f, float slow = 0.50f, int heartDamage = 1, Sprite customSprite = null, float warnTime = 0.65f)
     {
         zoneRadius = Mathf.Max(2f, radius);
         activeDuration = Mathf.Max(1f, duration);
+        warningDuration = Mathf.Max(0.25f, warnTime);
         slowMultiplier = Mathf.Clamp(slow, 0.3f, 0.9f);
         collapseHeartDamage = Mathf.Clamp(heartDamage, 1, 2);
 
